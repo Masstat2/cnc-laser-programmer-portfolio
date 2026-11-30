@@ -29,6 +29,7 @@
   <img alt="Materials" title="Stainless steel, aluminum, HRPO, and galvanized steel" src="https://img.shields.io/badge/Materials-Stainless_%7C_Aluminum_%7C_HRPO_%7C_Galvanized-d2b48c?style=for-the-badge&labelColor=1c1f24">
   <img alt="Thickness" title="Usually 22 gauge sheet up to 10 gauge" src="https://img.shields.io/badge/Thickness-10%E2%80%9322_gauge-c5d0d8?style=for-the-badge&labelColor=1c1f24">
   <img alt="Plate" title="Plate from 1/8 inch to 1 1/4 inch" src="https://img.shields.io/badge/Plate-1%2F8_in_%E2%80%93_1_1%2F4_in-c5d0d8?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Works_within_a_shop_tolerance_of_.003_inch-c5d0d8?style=for-the-badge&labelColor=1c1f24">
 </p>
 
 <p align="center">📍 Fairview, Georgia &nbsp;·&nbsp; ✉️ <a href="mailto:masstat.jv@gmail.com">masstat.jv@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/Masstat2">GitHub</a></p>
@@ -156,6 +157,7 @@ The links below go to official Amada pages so you can see the equipment. I have 
   <img alt="Galvanized" title="Galvanized steel" src="https://img.shields.io/badge/Galvanized-d2b48c?style=for-the-badge&labelColor=1c1f24">
   <img alt="Usually 22 gauge sheet up to 10 gauge" title="Usually 22 gauge sheet up to 10 gauge" src="https://img.shields.io/badge/10%E2%80%9322_gauge-c5d0d8?style=for-the-badge&labelColor=1c1f24">
   <img alt="Plate from 1/8 inch to 1 1/4 inch" title="Plate from 1/8 inch to 1 1/4 inch" src="https://img.shields.io/badge/1%2F8_in_%E2%80%93_1_1%2F4_in_plate-c5d0d8?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Works_within_a_shop_tolerance_of_.003_inch-c5d0d8?style=for-the-badge&labelColor=1c1f24">
 </p>
 <p align="center" class="skill-badges">
   <img alt="CNC laser programming" title="CNC laser programming" src="https://img.shields.io/badge/CNC_laser_programming-ff8a00?style=for-the-badge&labelColor=1c1f24">
@@ -340,6 +342,18 @@ The links below go to official Amada pages so you can see the equipment. I have 
 Photos of parts I have programmed and cut. Material and thickness are listed when I know them.
 
 <div class="photo-grid">
+
+<figure class="photo-tile">
+  <a href="projects/images/slotted-panel.jpg" title="Open the full-size photo">
+    <img src="projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><em><a href="projects/slotted-panel/">Slotted Panel in 11 Gauge HRPO</a></em>
+    <details>
+      <summary>Notes</summary>
+      <p>Laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled).</p>
+    </details>
+  </figcaption>
+</figure>
 
 <figure class="photo-tile">
   <a href="projects/images/into-the-storm-ornament.jpg" title="Open the full-size photo">
@@ -610,7 +624,7 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
 
 </div>
 
-A write-up for the [Christmas Ornament with Company Logo](./projects/christmas-ornament/) is on its own page. Write-ups for parts 01–04 are on the [projects](./projects/) page: [formed channels](./projects/#formed-channels), [formed channels with slots and cutouts](./projects/#formed-channels-with-slots-and-cutouts), [large curved panels](./projects/#large-curved-panels), and the [laser-cut bottle opener](./projects/#laser-cut-bottle-opener).
+Write-ups for the [Slotted Panel in 11 Gauge HRPO](./projects/slotted-panel/) and the [Christmas Ornament with Company Logo](./projects/christmas-ornament/) are on their own pages. Write-ups for parts 01–04 are on the [projects](./projects/) page: [formed channels](./projects/#formed-channels), [formed channels with slots and cutouts](./projects/#formed-channels-with-slots-and-cutouts), [large curved panels](./projects/#large-curved-panels), and the [laser-cut bottle opener](./projects/#laser-cut-bottle-opener).
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
