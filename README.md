@@ -1,8 +1,10 @@
 <a id="top"></a>
-<p align="center">
-  <img src="assets/laser-clip-banner.gif" alt="Stock video of a laser cutting sheet metal in a workshop" width="100%">
+<p align="center" class="hero-clip-wrap">
+  <video class="hero-clip" muted autoplay loop playsinline preload="metadata" width="100%" poster="projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
+    <source src="projects/images/amada-3015-6k-cutting.mp4" type="video/mp4">
+  </video>
   <br>
-  <sub>Stock video: <a href="https://www.pexels.com/video/precision-laser-cutting-in-industrial-workshop-30455960/">Cemrecan Yurtman / Pexels</a></sub>
+  <sub><em>Amada LCG 3015 AJ 6kW</em></sub>
 </p>
 
 <p align="center">
@@ -83,6 +85,40 @@
 <p align="center">
   <img src="assets/divider-kerf-animated.svg" alt="" width="100%">
 </p>
+
+<figure class="laser-line-wrap">
+<svg class="laser-line-drawing" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="laser-line-title">
+  <title id="laser-line-title">Original decorative drawing — not a real cutting program, and not a photo of parts or equipment.</title>
+  <style>
+    .ll {
+      fill: none;
+      stroke: #ffb000;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .ll-draw {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: ll-draw 3.2s ease forwards;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ll-draw { animation: none; stroke-dashoffset: 0; }
+    }
+    @keyframes ll-draw { to { stroke-dashoffset: 0; } }
+  </style>
+  <!-- Original decorative plate outline. Not a production part and not a cutting program. -->
+  <g class="ll ll-draw" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
+    <path pathLength="1" d="M40 44 h248 a16 16 0 0 1 16 16 v120 H220 v-40 h-56 v40 H40 Z"/>
+    <rect pathLength="1" x="64" y="72" width="80" height="22" rx="7"/>
+    <rect pathLength="1" x="64" y="108" width="80" height="22" rx="7"/>
+    <circle pathLength="1" cx="86" cy="164" r="8"/>
+    <circle pathLength="1" cx="154" cy="164" r="8"/>
+    <animate attributeName="stroke-dashoffset" from="1" to="0" dur="3.2s" fill="freeze" begin="0s"/>
+  </g>
+</svg>
+  <figcaption class="photo-caption">Original decorative drawing — not a real cutting program, and not a photo of parts or equipment.</figcaption>
+</figure>
 
 <a id="what-i-do"></a>
 ## 🔧 What I Do
@@ -335,6 +371,40 @@ The links below go to official Amada pages so you can see the equipment. I have 
 <p align="center">
   <img src="assets/divider-kerf.svg" alt="" width="100%">
 </p>
+
+## [How a Laser Job Runs](./how-it-works/)
+
+<div class="job-strip">
+
+<figure class="job-strip-item">
+  <a href="projects/images/nest-printout.jpg" title="Open the full-size photo">
+    <img src="projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><strong>The nest</strong><br><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
+    <img src="projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><strong>The cut</strong><br><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
+    <img src="projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><strong>The skeleton</strong><br><em>12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
+    <img src="projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><strong>finished parts</strong><br><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></figcaption>
+</figure>
+
+</div>
 
 <a id="project-showcase"></a>
 ## 📸 Project Showcase
