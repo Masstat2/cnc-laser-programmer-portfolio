@@ -30,6 +30,27 @@
 <div class="photo-grid">
 
 <figure class="photo-tile">
+  <a href="../projects/images/slotted-panel-on-sheet.jpg" title="Open the full-size photo">
+    <img src="../projects/images/slotted-panel-on-sheet.jpg" alt="The HRPO part still in the sheet on the laser, before the slot knockouts are removed" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><em>Slotted Panel in 11 Gauge HRPO</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="../projects/images/slotted-panel.jpg" title="Open the full-size photo">
+    <img src="../projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><em>Slotted Panel in 11 Gauge HRPO</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="../projects/images/slotted-panel-engraving.jpg" title="Open the full-size photo">
+    <img src="../projects/images/slotted-panel-engraving.jpg" alt="Close-up of the laser-engraved part number" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><em>Slotted Panel in 11 Gauge HRPO</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
   <a href="../projects/images/into-the-storm-ornament.jpg" title="Open the full-size photo">
     <img src="../projects/images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="100%" loading="lazy">
   </a>
