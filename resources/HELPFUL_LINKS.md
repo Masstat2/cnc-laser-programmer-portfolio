@@ -84,6 +84,8 @@ These are free articles and charts from other sources, shared here as links.
 - [Software products](https://www.amada.com/america/software-products) - Source: Amada America. Amada's own page listing its programming and shop software for its machines in one place.
 - [Ask the Expert: laser tech tips](https://shopmetaltech.com/fabricating/tech-tips-laser/) - Source: Shop Metalworking Technology. An Amada product manager gives simple tips for getting more good parts out of a laser.
 
+On this site: [G-Code & M-Code Quick Reference](./GCODE_CHEAT_SHEET.md), a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).
+
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
 </p>
