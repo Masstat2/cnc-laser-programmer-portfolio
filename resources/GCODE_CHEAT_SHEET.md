@@ -1,0 +1,58 @@
+# G-Code & M-Code Quick Reference
+
+This is a general reference compiled from the sources listed at the bottom of the page. It is not a machine manual, and it is not tied to any one brand of control.
+
+**Codes vary by machine and control.** The same code can behave differently from one control to another, and some machines do not use every code listed here. Always check the machine's manual before relying on a code.
+
+The sources below write these codes without a leading zero (for example, G0 or M3). This sheet also shows the two-digit form (G00, M03), which many controls treat as the same codes.
+
+## G codes
+
+| Code | Meaning |
+| --- | --- |
+| G00 (G0) | Rapid positioning move, usually at the machine's rapid rate rather than the cutting feed. |
+| G01 (G1) | Straight-line move at the programmed feed rate. |
+| G02 (G2) | Clockwise arc or helix at the feed rate. |
+| G03 (G3) | Counterclockwise arc or helix at the feed rate. |
+| G04 (G4) | Dwell: hold the axes still for a set time. In the sources below, that time is in seconds; some other controls use a different unit. |
+| G17 | Select the XY plane (the usual plane for arcs). |
+| G18 | Select the XZ plane (also called ZX). |
+| G19 | Select the YZ plane. |
+| G20 | Use inches for length units. |
+| G21 | Use millimeters for length units. |
+| G28 | Return to a predefined home position, sometimes by way of an intermediate point if one is given. |
+| G40 | Turn off cutter radius compensation. |
+| G41 | Turn on cutter radius compensation, with the tool on the left of the programmed path. |
+| G42 | Turn on cutter radius compensation, with the tool on the right of the programmed path. |
+| G90 | Absolute distance mode: axis values are positions in the current coordinate system. |
+| G91 | Incremental distance mode: axis values are distances from the current position. |
+| G92 | Set a coordinate offset so the current position reads as the values given. The machine does not move. |
+
+## M codes
+
+| Code | Meaning |
+| --- | --- |
+| M00 (M0) | Program stop: pause until the cycle is started again. |
+| M01 (M1) | Optional program stop: pause only if the optional-stop switch is on. |
+| M02 (M2) | End the program. |
+| M30 | End the program. On some controls this also does a pallet shuttle or reset. |
+| M03 (M3) | Start the spindle clockwise. |
+| M04 (M4) | Start the spindle counterclockwise. |
+| M05 (M5) | Stop the spindle. |
+| M06 (M6) | Change tools. |
+| M07 (M7) | Turn mist coolant on. |
+| M08 (M8) | Turn flood coolant on. |
+| M09 (M9) | Turn coolant off (mist and flood). |
+| M98 | Call a numbered subprogram (Fanuc-style). |
+| M99 | Return from a numbered subprogram (Fanuc-style). |
+
+M98 and M99 are covered in the LinuxCNC M-code and O-code documentation as Fanuc-style subprogram call and return. They are not in the NIST RS274/NGC M-code table (Table 7). Other controls may use different subroutine methods.
+
+## Sources
+
+- Kramer, Thomas R., Frederick M. Proctor, and Elena Messina. *The NIST RS274NGC Interpreter - Version 3*. NISTIR 6556. National Institute of Standards and Technology, August 2000. [Publication page](https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3). [PDF](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=823374).
+- LinuxCNC. *G-Codes*. [https://linuxcnc.org/docs/html/gcode/g-code.html](https://linuxcnc.org/docs/html/gcode/g-code.html).
+- LinuxCNC. *M-Codes*. [https://linuxcnc.org/docs/html/gcode/m-code.html](https://linuxcnc.org/docs/html/gcode/m-code.html).
+- LinuxCNC. *O-Codes*, section "Fanuc-Style Numbered Programs" (for M98 and M99). [https://linuxcnc.org/docs/html/gcode/o-code.html#ocode:fanuc-style-programs](https://linuxcnc.org/docs/html/gcode/o-code.html#ocode:fanuc-style-programs).
+
+[Back to the portfolio](../)
