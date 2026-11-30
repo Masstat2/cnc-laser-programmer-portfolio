@@ -78,6 +78,11 @@ These are free articles and charts from other sources, shared here as links.
 - [Blanking Automation](https://www.amada.com/america/blanking-automation) - Source: Amada America. Amada's page about the machines that load sheets onto a laser and unload the cut parts, like a load and unload tower.
 - [Considerations for designing parts for laser cutting](https://www.thefabricator.com/thefabricator/article/lasercutting/considerations-for-designing-parts-for-laser-cutting) - Source: The Fabricator. Explains where a cut should start, called the pierce, and why edges and metal thickness matter.
 - [Smart nesting for laser, plasma, oxyfuel, and waterjet cutting](https://www.thefabricator.com/thefabricator/article/cuttingweldprep/smart-nesting-for-laser-plasma-oxyfuel-and-waterjet-cutting) - Source: The Fabricator. Explains how good nesting fits more parts on one sheet and wastes less metal.
+- [Designing laser cut tab and slot parts](https://sendcutsend.com/blog/designing-laser-cut-tab-and-slot-parts/) - Source: SendCutSend. Shows how to cut small tabs and slots so parts fit together like puzzle pieces before welding.
+- [Laser Cut Quality Guide (PDF)](https://www.mate.com/wp-content/uploads/2017/03/LIT01303_Laser_Cut_Quality_Guide_Cards_RevC_LR.pdf) - Source: Mate Precision Technologies. Picture cards of bad cut edges, what caused each one, and how to fix it.
+- [Tech topic: Avoid deburring when laser cutting sheet metal](https://www.thefabricator.com/thefabricator/blog/lasercutting/tech-topic-avoid-deburring-when-laser-cutting-sheet-metal) - Source: The Fabricator. Tips for getting clean parts off the laser so nobody has to grind off burrs later.
+- [Software products](https://www.amada.com/america/software-products) - Source: Amada America. Amada's own page listing its programming and shop software for its machines in one place.
+- [Ask the Expert: laser tech tips](https://shopmetaltech.com/fabricating/tech-tips-laser/) - Source: Shop Metalworking Technology. An Amada product manager gives simple tips for getting more good parts out of a laser.
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
