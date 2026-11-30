@@ -1472,26 +1472,28 @@ html[data-theme="light"].fx-bg {
 
 /* ---------- Batch 37: compare slider, panzoom, labels, job strip, laser line ---------- */
 
-/* 1. Before/after slider (on-sheet over finished) */
+/* 1. Before/after slider (on-sheet over finished).
+   Both photos fill one 3:4 frame with object-fit: cover so neither
+   leaves a gap or shows the other underneath.
+   object-position is tuned so each crop is centered on the part:
+   - on-sheet (before): 28% 50% — keeps the engraved number in frame
+   - finished (after):  50% 47% — keeps the top tip and bottom holes */
 .ba-slider {
   position: relative;
   container-type: inline-size;
+  width: 100%;
   max-width: 520px;
   margin: 0 auto 0.75rem;
+  aspect-ratio: 3 / 4;
   background: var(--steel-ridge);
   border: 1px solid var(--steel-hairline);
   border-radius: 8px;
   overflow: hidden;
 }
-.markdown-body .ba-slider img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: auto;
-  object-fit: contain;
-  vertical-align: middle;
+.ba-slider-after {
+  position: absolute;
+  inset: 0;
 }
-.ba-slider-after { display: block; }
 .ba-slider-before {
   position: absolute;
   left: 0;
@@ -1501,6 +1503,21 @@ html[data-theme="light"].fx-bg {
   overflow: hidden;
   border-right: 2px solid #ffb000;
   box-sizing: border-box;
+  z-index: 1;
+}
+.markdown-body .ba-slider img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  vertical-align: middle;
+}
+.markdown-body .ba-slider-after img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 47%;
 }
 .markdown-body .ba-slider-before img {
   position: absolute;
@@ -1509,8 +1526,8 @@ html[data-theme="light"].fx-bg {
   width: 100cqw;
   max-width: none;
   height: 100%;
-  object-fit: contain;
-  object-position: left center;
+  object-fit: cover;
+  object-position: 28% 50%;
 }
 .ba-slider input[type="range"] {
   position: absolute;
