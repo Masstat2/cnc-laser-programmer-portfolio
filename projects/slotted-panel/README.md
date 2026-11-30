@@ -9,30 +9,27 @@
   <img src="../../assets/divider-kerf-animated.svg" alt="" width="100%">
 </p>
 
-<div class="photo-grid">
-
-<figure class="photo-tile">
-  <a href="../images/slotted-panel-on-sheet.jpg" title="Open the full-size photo">
-    <img src="../images/slotted-panel-on-sheet.jpg" alt="The HRPO part still in the sheet on the laser, before the slot knockouts are removed" width="100%">
-  </a>
-  <figcaption class="photo-caption"><em>Slotted Panel in 11 Gauge HRPO</em></figcaption>
-</figure>
-
-<figure class="photo-tile">
-  <a href="../images/slotted-panel.jpg" title="Open the full-size photo">
+<div class="ba-slider" role="group" aria-label="Slotted Panel in 11 Gauge HRPO">
+  <div class="ba-slider-after">
     <img src="../images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="100%">
-  </a>
-  <figcaption class="photo-caption"><em>Slotted Panel in 11 Gauge HRPO</em></figcaption>
-</figure>
+  </div>
+  <div class="ba-slider-before">
+    <img src="../images/slotted-panel-on-sheet.jpg" alt="The HRPO part still in the sheet on the laser, before the slot knockouts are removed" width="100%">
+  </div>
+  <input type="range" min="0" max="100" value="50" aria-label="Compare the part in the sheet with the finished panel" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+</div>
+<p class="ba-slider-links">
+  <a class="zoom-full" href="../images/slotted-panel-on-sheet.jpg" title="Open the full-size photo">The HRPO part still in the sheet on the laser, before the slot knockouts are removed</a>
+  &nbsp;·&nbsp;
+  <a class="zoom-full" href="../images/slotted-panel.jpg" title="Open the full-size photo">Finished laser-cut 11 gauge HRPO slotted panel</a>
+</p>
 
-<figure class="photo-tile">
+<figure class="photo-tile" style="max-width: 520px; margin: 0 auto 1.5rem;">
   <a href="../images/slotted-panel-engraving.jpg" title="Open the full-size photo">
     <img src="../images/slotted-panel-engraving.jpg" alt="Close-up of the laser-engraved part number" width="100%">
   </a>
   <figcaption class="photo-caption"><em>Slotted Panel in 11 Gauge HRPO</em></figcaption>
 </figure>
-
-</div>
 
 <p>Laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled).</p>
 
