@@ -56,6 +56,8 @@ These are common, general practices for laser programming and nesting:
 - **Spacing and heat.** Leave enough gap between parts for the kerf and for heat. Crowding thin stainless or aluminum can cause warping or edge burn.
 - **Review the nest before it runs.** Check quantity, material, thickness, grain, lead-ins, tabs, and that no part hangs off the sheet.
 
+Also see: [G-Code & M-Code Quick Reference](../resources/GCODE_CHEAT_SHEET.md), a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).
+
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
 </p>
