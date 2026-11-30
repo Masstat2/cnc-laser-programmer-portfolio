@@ -19,6 +19,25 @@
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
 </p>
 
+<a id="slotted-panel"></a>
+## 🔩 [Slotted Panel in 11 Gauge HRPO](slotted-panel/)
+
+Laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled).
+
+**How I did it:** I laser engraved the part number first, then cut the part out. I put a .001" micro tab in each slot so the knockouts stay in place while the sheet is cut, so they can't tip up and hit the cutting head. After cutting, I knocked them out with an air hammer.
+
+**The result:** Every slot came out clean, even and the same size from row to row.
+
+I work within a shop tolerance of .003 inch.
+
+<a href="images/slotted-panel.jpg" title="Open the full-size photo">
+  <img src="images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="100%">
+</a>
+
+<p align="center">
+  <img src="../assets/divider-kerf.svg" alt="" width="100%">
+</p>
+
 <a id="christmas-ornament"></a>
 ## 🔩 [Christmas Ornament with Company Logo](christmas-ornament/)
 
