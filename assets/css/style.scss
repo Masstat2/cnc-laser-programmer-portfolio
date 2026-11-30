@@ -1137,6 +1137,22 @@ html[data-theme="light"] .theme-toggle-moon {
   }
 }
 
+/* Hero: Jason's Amada LCG 3015 AJ 6kW cutting clip (portrait).
+   Constrained so a 9:16 video does not fill a wide desktop page. */
+.markdown-body .hero-clip-wrap {
+  max-width: 22.5rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.markdown-body video.hero-clip {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+  background: #111;
+  vertical-align: middle;
+}
+
 /* ---------- How a Laser Job Runs: numbered step cards ---------- */
 .steps-intro,
 .steps-outro {
@@ -1452,4 +1468,225 @@ html[data-theme="light"].fx-bg {
 /* In-page anchors: leave a gap above the target when jumping to #id links (every page) */
 [id] {
   scroll-margin-top: 24px;
+}
+
+/* ---------- Batch 37: compare slider, panzoom, labels, job strip, laser line ---------- */
+
+/* 1. Before/after slider (on-sheet over finished) */
+.ba-slider {
+  position: relative;
+  container-type: inline-size;
+  max-width: 520px;
+  margin: 0 auto 0.75rem;
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-hairline);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.markdown-body .ba-slider img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  vertical-align: middle;
+}
+.ba-slider-after { display: block; }
+.ba-slider-before {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  overflow: hidden;
+  border-right: 2px solid #ffb000;
+  box-sizing: border-box;
+}
+.markdown-body .ba-slider-before img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100cqw;
+  max-width: none;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+}
+.ba-slider input[type="range"] {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 44px;
+  margin: 0;
+  z-index: 2;
+  cursor: ew-resize;
+  background: transparent;
+  accent-color: #ffb000;
+}
+.ba-slider-links {
+  text-align: center;
+  margin: 0 0 1.25rem;
+  font-size: 0.9rem;
+}
+
+/* 3. Decorative laser-line drawing */
+.laser-line-wrap {
+  max-width: 400px;
+  margin: 0 auto 1.25rem;
+  text-align: center;
+}
+.laser-line-wrap svg,
+.markdown-body .laser-line-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.laser-line-wrap .photo-caption,
+.laser-line-caption {
+  margin: 0.35rem 0 0;
+  color: var(--muted-bright);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+/* 4. Panzoom viewport for the nest printout */
+.panzoom-wrap {
+  margin: 0 0 1rem;
+}
+.panzoom-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin: 0 0 8px;
+}
+.panzoom-btn {
+  box-sizing: border-box;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--steel-edge);
+  border-radius: 6px;
+  background: var(--steel-plate);
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.panzoom-btn:focus {
+  outline: 2px solid #ffb000;
+  outline-offset: 2px;
+}
+.panzoom-viewport {
+  overflow: hidden;
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-hairline);
+  border-radius: 8px;
+  touch-action: none;
+  max-height: 80vh;
+}
+.markdown-body .panzoom-viewport img {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: grab;
+}
+
+/* 5. Tappable labels on machine photos (44px targets, always visible) */
+.machine-card .machine-photos .machine-photo {
+  position: relative;
+  display: block;
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-hairline);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.machine-card .machine-photos .machine-photo a {
+  display: block;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+.machine-label {
+  position: absolute;
+  left: 6px;
+  bottom: 6px;
+  z-index: 2;
+  box-sizing: border-box;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 4px;
+  background: rgba(18, 21, 26, 0.86);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+}
+.machine-label:focus {
+  outline: 2px solid #ffb000;
+  outline-offset: 2px;
+}
+.machine-label-full {
+  display: none;
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  bottom: 54px;
+  z-index: 2;
+  padding: 8px 10px;
+  border-radius: 4px;
+  background: rgba(18, 21, 26, 0.92);
+  color: #fff;
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+.machine-photo.is-label-on .machine-label-full {
+  display: block;
+}
+
+/* Lone last photo in a 2-col card: span the row (now wrapped in .machine-photo) */
+.machine-card .machine-photos:not(.machine-photos-3):not(.machine-photos-natural) > .machine-photo:last-child:nth-child(odd):not(:first-child) {
+  grid-column: 1 / -1;
+}
+.markdown-body .machine-card .machine-photos:not(.machine-photos-3):not(.machine-photos-natural) > .machine-photo:last-child:nth-child(odd):not(:first-child) img {
+  aspect-ratio: 8 / 3;
+}
+
+/* 6. Four-photo nest / cut / skeleton / finished strip; stacks on phones */
+.job-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 0 0 1.5rem;
+}
+.job-strip .job-strip-item {
+  margin: 0;
+}
+.markdown-body .job-strip .job-strip-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-hairline);
+  border-radius: 6px;
+}
+@media (max-width: 600px) {
+  .job-strip {
+    grid-template-columns: 1fr;
+  }
+  .markdown-body .job-strip .job-strip-item img {
+    aspect-ratio: auto;
+  }
 }
