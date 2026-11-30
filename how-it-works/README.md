@@ -22,6 +22,38 @@
 <div class="steps-intro">
   <p>I work at <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a>. I do CNC laser programming, and I run the lasers too, including machines with full automation. CNC means the machine follows a computer program. I cut stainless steel, aluminum, HRPO, which is hot rolled pickled and oiled steel, and galvanized steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. Gauge is a number that stands for how thick the sheet is.</p>
   <p>A laser job usually follows four steps: the nest, the cut, the skeleton, and, on a machine with a tower, the loading and unloading that keeps the job moving.</p>
+<div class="job-strip">
+
+<figure class="job-strip-item">
+  <a href="../projects/images/nest-printout.jpg" title="Open the full-size photo">
+    <img src="../projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><strong>The nest</strong><br><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="../projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
+    <img src="../projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><strong>The cut</strong><br><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="../projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
+    <img src="../projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><strong>The skeleton</strong><br><em>12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="../projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
+    <img src="../projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="100%" loading="lazy">
+  </a>
+  <figcaption class="photo-caption"><strong>finished parts</strong><br><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></figcaption>
+</figure>
+
+</div>
+
   <p class="steps-hint"><em>Click any photo to zoom in.</em></p>
 </div>
 
@@ -57,10 +89,19 @@
   <p>If you want a longer explanation of how a nest is laid out, <a href="https://www.thefabricator.com/thefabricator/article/lasercutting/nesting-fundamentals-for-laser-cutting-stability">The Fabricator has an article on nesting fundamentals</a>, by Tim Heston. It is already on my <a href="../resources/HELPFUL_LINKS.html">Helpful Links</a> page.</p>
   <div class="step-photos">
     <figure class="photo-tile">
-      <a href="../projects/images/nest-printout.jpg" title="Open the full-size photo">
-        <img src="../projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="100%" loading="lazy">
-      </a>
-      <figcaption class="photo-caption"><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></figcaption>
+      <div class="panzoom-wrap">
+        <div class="panzoom-toolbar">
+          <button type="button" class="panzoom-btn panzoom-in" aria-label="Zoom in">+</button>
+          <button type="button" class="panzoom-btn panzoom-out" aria-label="Zoom out">−</button>
+          <button type="button" class="panzoom-btn panzoom-reset" aria-label="Reset zoom">Reset</button>
+        </div>
+        <div class="panzoom-viewport">
+          <img src="../projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="100%" loading="lazy">
+        </div>
+        <p class="photo-caption"><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em>
+          <a class="zoom-full" href="../projects/images/nest-printout.jpg" title="Open the full-size photo">Open the full-size photo</a>
+        </p>
+      </div>
     </figure>
     <figure class="photo-tile">
       <a href="../projects/images/nest-control-screen.jpg" title="Open the full-size photo">
