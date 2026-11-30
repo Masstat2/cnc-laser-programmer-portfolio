@@ -77,8 +77,10 @@
     document.querySelectorAll('.markdown-body a[href]').forEach(function (anchor) {
       var href = anchor.getAttribute('href') || '';
       if (!media.test(href)) return;
-      if (!anchor.querySelector('img')) return;
-      if (anchor.closest('.skill-badges, .site-header-bar, .stock-photo')) return;
+      var hasImg = !!anchor.querySelector('img');
+      var isFull = anchor.classList.contains('zoom-full');
+      if (!hasImg && !isFull) return;
+      if (anchor.closest('.skill-badges, .site-header-bar, .stock-photo, .panzoom-viewport, .ba-slider')) return;
 
       anchor.classList.add('glightbox');
       anchor.setAttribute('data-gallery', 'site-photos');
@@ -106,13 +108,41 @@
     });
   }
 
+  /* Pause the home hero clip (or show its poster) when the visitor
+     has asked for reduced motion. */
+  function initHeroClip() {
+    var clips = document.querySelectorAll('video.hero-clip');
+    if (!clips.length) return;
+    var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function apply() {
+      clips.forEach(function (v) {
+        if (mq.matches) {
+          v.removeAttribute('autoplay');
+          v.pause();
+          try { v.currentTime = 0; } catch (e) {}
+          /* Reload so the poster image shows instead of a frozen frame. */
+          try { v.load(); } catch (e) {}
+        } else {
+          v.setAttribute('autoplay', '');
+          var p = v.play();
+          if (p && p.catch) p.catch(function () {});
+        }
+      });
+    }
+    apply();
+    if (mq.addEventListener) mq.addEventListener('change', apply);
+    else if (mq.addListener) mq.addListener(apply);
+  }
+
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function () {
       initTheme();
       initLightbox();
+      initHeroClip();
     });
   } else {
     initTheme();
     initLightbox();
+    initHeroClip();
   }
 })();
