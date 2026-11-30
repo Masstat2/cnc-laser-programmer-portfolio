@@ -1,0 +1,90 @@
+/* Batch 37 site helpers (self-hosted, no tracking, no CDN).
+   1. Before/after compare slider
+   3. Laser-line drawing respects prefers-reduced-motion
+   4. Panzoom on the How It Works nest printout (Panzoom 4.6.2, MIT)
+   5. Tappable labels on machine photos
+*/
+(function () {
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+  function reduceOn() {
+    return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+
+  /* 1. Compare slider: a range input clips the on-sheet photo over the finished photo. */
+  function initCompareSliders() {
+    document.querySelectorAll('.ba-slider').forEach(function (root) {
+      var range = root.querySelector('input[type="range"]');
+      var before = root.querySelector('.ba-slider-before');
+      if (!range || !before) return;
+      function set(val) {
+        var v = Math.max(0, Math.min(100, Number(val)));
+        before.style.width = v + '%';
+        range.value = String(v);
+        range.setAttribute('aria-valuenow', String(Math.round(v)));
+      }
+      range.addEventListener('input', function () { set(range.value); });
+      range.addEventListener('change', function () { set(range.value); });
+      set(range.value || 50);
+    });
+  }
+
+  /* 3. If the visitor asked to reduce motion, show the decoration fully drawn. */
+  function initLaserLine() {
+    if (!reduceOn()) return;
+    document.querySelectorAll('.laser-line-drawing .ll-draw, .laser-line-drawing [pathLength]').forEach(function (el) {
+      el.style.animation = 'none';
+      el.style.strokeDashoffset = '0';
+    });
+  }
+
+  /* 4. Panzoom on .panzoom-wrap (nest printout). Pinch, wheel, and 44px buttons. */
+  function initPanzoom() {
+    if (typeof Panzoom !== 'function') return;
+    document.querySelectorAll('.panzoom-wrap').forEach(function (wrap) {
+      var img = wrap.querySelector('.panzoom-viewport img');
+      if (!img) return;
+      var viewport = wrap.querySelector('.panzoom-viewport');
+      var pz = Panzoom(img, {
+        maxScale: 6,
+        minScale: 1,
+        contain: 'outside',
+        canvas: false,
+        step: 0.4
+      });
+      viewport.addEventListener('wheel', function (e) {
+        e.preventDefault();
+        pz.zoomWithWheel(e);
+      }, { passive: false });
+      function bind(sel, fn) {
+        var btn = wrap.querySelector(sel);
+        if (btn) btn.addEventListener('click', fn);
+      }
+      bind('.panzoom-in', function () { pz.zoomIn(); });
+      bind('.panzoom-out', function () { pz.zoomOut(); });
+      bind('.panzoom-reset', function () { pz.reset(); });
+    });
+  }
+
+  /* 5. Tappable labels: toggle the existing caption on the photo. */
+  function initMachineLabels() {
+    document.querySelectorAll('.machine-photo .machine-label').forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var photo = btn.closest('.machine-photo');
+        var on = photo.classList.toggle('is-label-on');
+        btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+      });
+    });
+  }
+
+  ready(function () {
+    initCompareSliders();
+    initLaserLine();
+    initPanzoom();
+    initMachineLabels();
+  });
+})();
