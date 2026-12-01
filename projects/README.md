@@ -41,9 +41,7 @@ Laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled).
 
 I work within a shop tolerance of .003 inch.
 
-<a href="images/slotted-panel.jpg" title="Open the full-size photo">
-  <img src="images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="100%">
-</a>
+<a href="images/slotted-panel.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/slotted-panel-800.webp 800w, images/slotted-panel.webp 997w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="997" height="1600"></picture></a>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
@@ -58,9 +56,7 @@ Cut from 3/16" stainless steel on the laser, then run through the Costa for a te
 
 **The result:** Sharp, even letters and a clean bison outline, with a finish that's ready to hang.
 
-<a href="images/into-the-storm-ornament.jpg" title="Open the full-size photo">
-  <img src="images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="100%">
-</a>
+<a href="images/into-the-storm-ornament.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/into-the-storm-ornament-800.webp 800w, images/into-the-storm-ornament.webp 1075w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="1075" height="1440" loading="lazy" decoding="async"></picture></a>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
@@ -73,9 +69,7 @@ Cut from 3/16" stainless steel on the laser, then run through the Costa for a te
 
 Formed channels with laser-cut holes, slots, and notches.
 
-<a href="images/part-01.jpg" title="Open the full-size photo">
-  <img src="images/part-01.jpg" alt="Formed channels with laser-cut holes, slots, and notches — 14 ga HRPO" width="100%">
-</a>
+<a href="images/part-01.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-01-800.webp 800w, images/part-01.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-01.jpg" alt="Formed channels with laser-cut holes, slots, and notches — 14 ga HRPO" width="1600" height="666" loading="lazy" decoding="async"></picture></a>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
@@ -88,9 +82,7 @@ Formed channels with laser-cut holes, slots, and notches.
 
 Formed channels with laser-cut slots and cutouts.
 
-<a href="images/part-02.jpg" title="Open the full-size photo">
-  <img src="images/part-02.jpg" alt="Formed channels with laser-cut slots and cutouts — 14 ga HRPO" width="100%">
-</a>
+<a href="images/part-02.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-02-800.webp 800w, images/part-02.webp 1200w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-02.jpg" alt="Formed channels with laser-cut slots and cutouts — 14 ga HRPO" width="1200" height="1600" loading="lazy" decoding="async"></picture></a>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
@@ -103,9 +95,7 @@ Formed channels with laser-cut slots and cutouts.
 
 Large curved panels.
 
-<a href="images/part-03.jpg" title="Open the full-size photo">
-  <img src="images/part-03.jpg" alt="Large curved panels — 14 ga HRPO" width="100%">
-</a>
+<a href="images/part-03.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-03-800.webp 800w, images/part-03.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-03.jpg" alt="Large curved panels — 14 ga HRPO" width="1600" height="1200" loading="lazy" decoding="async"></picture></a>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
@@ -118,9 +108,7 @@ Large curved panels.
 
 Laser-cut bottle opener with an animal cutout.
 
-<a href="images/part-04.jpg" title="Open the full-size photo">
-  <img src="images/part-04.jpg" alt="Laser-cut bottle opener — 11 ga stainless steel" width="100%">
-</a>
+<a href="images/part-04.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-04-800.webp 800w, images/part-04.webp 1031w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-04.jpg" alt="Laser-cut bottle opener — 11 ga stainless steel" width="1031" height="1600" loading="lazy" decoding="async"></picture></a>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
