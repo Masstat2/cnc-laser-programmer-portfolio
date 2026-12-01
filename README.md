@@ -34,7 +34,7 @@
   <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Works_within_a_shop_tolerance_of_.003_inch-c5d0d8?style=for-the-badge&labelColor=1c1f24">
 </p>
 
-<p align="center">📍 Fairview, Georgia &nbsp;·&nbsp; ✉️ <a href="mailto:masstat.jv@gmail.com">masstat.jv@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/Masstat2">GitHub</a></p>
+<p align="center">📍 Fairview, Georgia &nbsp;·&nbsp; ✉️ <a href="mailto:masstat.jv@gmail.com">masstat.jv@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/Masstat2">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jason-vines-cnc/">LinkedIn</a></p>
 
 <p align="center">
   <a href="https://github.com/Masstat2"><img alt="View my GitHub profile" title="View my GitHub profile" src="https://img.shields.io/badge/View_my_GitHub_profile-E60012?style=for-the-badge&labelColor=1c1f24"></a>
@@ -723,6 +723,7 @@ Write-ups for the [Slotted Panel in 11 Gauge HRPO](./projects/slotted-panel/) an
 
 - **Email:** [masstat.jv@gmail.com](mailto:masstat.jv@gmail.com)
 - **GitHub:** [github.com/Masstat2](https://github.com/Masstat2)
+- **LinkedIn:** [linkedin.com/in/jason-vines-cnc](https://www.linkedin.com/in/jason-vines-cnc/)
 - **Location:** Fairview, Georgia
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
