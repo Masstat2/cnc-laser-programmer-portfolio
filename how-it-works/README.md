@@ -97,7 +97,9 @@
     </figure>
     <figure class="photo-tile">
       <a href="../projects/images/amada-3015-6k-cutting.mp4" title="Play the video (MP4)">
-        <img src="../projects/images/amada-3015-6k-cutting.gif" alt="Short looping clip of the Amada 3015 6kW laser cutting sheet metal, with sparks under the cutting head" width="100%" loading="lazy">
+        <video class="hero-clip" muted autoplay loop playsinline preload="metadata" width="100%" poster="../projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
+          <source src="../projects/images/amada-3015-6k-cutting.mp4" type="video/mp4">
+        </video>
       </a>
       <figcaption class="photo-caption"><em>Amada 3015 6kW laser cutting.</em></figcaption>
     </figure>
