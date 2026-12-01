@@ -1,8 +1,8 @@
 <a id="top"></a>
 <aside class="hire-strip" aria-label="Looking for work and contact links">
   <div class="hire-strip-text">
-    <p class="hire-strip-title">Seeking a CNC Programmer role</p>
-    <p class="hire-strip-sub"><span class="hire-strip-line">CNC Laser Programmer &amp; Operator</span> <span class="hire-strip-line">at Metalworking Solutions &nbsp;·&nbsp; Fairview, Georgia</span></p>
+    <p class="hire-strip-title">CNC Laser Programmer &amp; Operator</p>
+    <p class="hire-strip-sub"><span class="hire-strip-line">at Metalworking Solutions &nbsp;·&nbsp; Chattanooga, Tennessee</span></p>
   </div>
   <div class="hire-strip-links">
     <a class="hire-btn hire-btn-primary" href="./resume/">See my resume</a>
