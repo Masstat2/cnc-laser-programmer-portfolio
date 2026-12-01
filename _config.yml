@@ -15,6 +15,11 @@ relative_links:
   collections: false
 
 
+# Use a large photo when the site is shared. The photo is already
+# published on the site (Amada FOL 3015 AJ 4kW laser with automation).
+twitter:
+  card: summary_large_image
+
 # Use the custom default layout (theme toggle, GLightbox, site.js)
 # on every page, including Markdown files with no front matter.
 defaults:
@@ -22,3 +27,8 @@ defaults:
       path: ""
     values:
       layout: default
+      image:
+        path: /assets/machine-3015-4k.jpg
+        width: 1600
+        height: 688
+        alt: Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)
