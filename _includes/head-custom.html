@@ -4,3 +4,35 @@
 <link rel="icon" href="{{ "/assets/favicon.svg" | relative_url }}" type="image/svg+xml">
 <link rel="icon" href="{{ "/assets/favicon.ico" | relative_url }}" sizes="32x32">
 <link rel="apple-touch-icon" href="{{ "/assets/apple-touch-icon.png" | relative_url }}">
+
+{%- if page.url == '/' or page.url == '/index.html' %}
+<!-- Structured data (schema.org Person) for the home page only. It uses
+     only facts already shown on this site. jekyll-seo-tag adds its own
+     WebSite block, so this one is a separate Person with its own @id.
+     The two blocks use different types, so they do not conflict. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "{{ site.url | default: 'https://masstat2.github.io' }}{{ site.baseurl }}/#jason-vines",
+  "name": "Jason Vines",
+  "jobTitle": "CNC Laser Programmer & Operator",
+  "url": "{{ site.url | default: 'https://masstat2.github.io' }}{{ site.baseurl }}/",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Metalworking Solutions",
+    "url": "https://www.metalworkingsolutions.com/"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Fairview",
+    "addressRegion": "Georgia",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://github.com/Masstat2",
+    "https://www.linkedin.com/in/jason-vines-cnc/"
+  ]
+}
+</script>
+{%- endif %}
