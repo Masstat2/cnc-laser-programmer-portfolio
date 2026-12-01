@@ -1,6 +1,6 @@
 ---
 title: "Resume"
-description: "I am a CNC Laser Programmer and Operator with 3+ years of CNC experience, and I am seeking a CNC Programmer role."
+description: "I am a CNC Laser Programmer and Operator with 3+ years of CNC experience."
 permalink: /resume/
 ---
 
@@ -11,7 +11,7 @@ permalink: /resume/
 
 <h1 align="center">📄 Resume</h1>
 
-<p align="center">I am a CNC Laser Programmer and Operator with 3+ years of CNC experience, and I am seeking a CNC Programmer role. I currently do CNC laser programming and run the lasers at Metalworking Solutions, in a precision metal fabrication shop. You can also download the full PDF.</p>
+<p align="center">I am a CNC Laser Programmer and Operator with 3+ years of CNC experience. I currently do CNC laser programming and run the lasers at Metalworking Solutions, in a precision metal fabrication shop. You can also download the full PDF.</p>
 
 <p align="center">
   <a class="btn-resume" href="Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
@@ -40,7 +40,7 @@ permalink: /resume/
 ## 👤 Professional Summary
 
 <div class="resume-block">
-  <p>CNC Laser Programmer &amp; Operator with 3+ years of CNC experience. Currently handle CNC laser programming at Metalworking Solutions. Previously did CAD/CAM programming and machine setup at Victory Sign Industries, cutting production time by 20% through efficient setups and improving part accuracy by 15%. Also experienced in manual machining, quality control, training new operators, and leading production teams. Seeking a CNC Programmer role.</p>
+  <p>CNC Laser Programmer &amp; Operator with 3+ years of CNC experience. Currently handle CNC laser programming at Metalworking Solutions. Previously did CAD/CAM programming and machine setup at Victory Sign Industries, cutting production time by 20% through efficient setups and improving part accuracy by 15%. Also experienced in manual machining, quality control, training new operators, and leading production teams.</p>
 </div>
 
 <a id="skills"></a>
