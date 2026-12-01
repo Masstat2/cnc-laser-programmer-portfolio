@@ -1,3 +1,8 @@
+---
+title: "Helpful Links"
+description: "Free resources I find useful for laser cutting, nesting, and shop safety"
+---
+
 <a id="top"></a>
 <p align="center">
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">
