@@ -77,6 +77,7 @@
   <a href="./machines/">Machines</a> &nbsp;·&nbsp;
   <a href="./resume/">Resume</a> &nbsp;·&nbsp;
   <a href="./how-it-works/">How It Works</a> &nbsp;·&nbsp;
+  <a href="./sheet-calculator/">Sheet Calculator</a> &nbsp;·&nbsp;
   <a href="./tips/">Quick Reference</a> &nbsp;·&nbsp;
   <a href="./resources/HELPFUL_LINKS.html">Helpful Links</a> &nbsp;·&nbsp;
   <a href="#contact">Contact</a>
