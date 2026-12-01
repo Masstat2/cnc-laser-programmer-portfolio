@@ -2,6 +2,11 @@
 title: "Photo Gallery"
 description: "These are photos of parts I have programmed and cut, and of the Amada lasers I run at work. Material and thickness are listed when I know them."
 permalink: /gallery/
+image:
+  path: /assets/share/gallery.jpg
+  width: 1200
+  height: 630
+  alt: "Large curved panels, 14 ga HRPO"
 ---
 
 <a id="top"></a>

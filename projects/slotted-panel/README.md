@@ -2,6 +2,11 @@
 title: "Slotted Panel in 11 Gauge HRPO"
 description: "Laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled)."
 permalink: /projects/slotted-panel/
+image:
+  path: /assets/share/slotted-panel.jpg
+  width: 997
+  height: 523
+  alt: "Finished laser-cut 11 gauge HRPO slotted panel"
 ---
 
 <a id="top"></a>

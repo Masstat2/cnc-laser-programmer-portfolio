@@ -2,6 +2,11 @@
 title: "Machines I Run"
 description: "Amada lasers: 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation"
 permalink: /machines/
+image:
+  path: /assets/share/machines.jpg
+  width: 1200
+  height: 630
+  alt: "Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left"
 ---
 
 <a id="top"></a>

@@ -2,6 +2,11 @@
 title: "Project Showcase"
 description: "Photos of parts I have programmed and cut."
 permalink: /projects/
+image:
+  path: /assets/share/projects.jpg
+  width: 1269
+  height: 666
+  alt: "Formed channels with laser-cut holes, slots, and notches, 14 ga HRPO"
 ---
 
 <a id="top"></a>
