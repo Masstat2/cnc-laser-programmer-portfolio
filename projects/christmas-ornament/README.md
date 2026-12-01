@@ -2,6 +2,11 @@
 title: "Christmas Ornament with Company Logo"
 description: "Cut from 3/16\" stainless steel on the laser, then run through the Costa for a textured finish."
 permalink: /projects/christmas-ornament/
+image:
+  path: /assets/share/christmas-ornament.jpg
+  width: 1075
+  height: 564
+  alt: "Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM"
 ---
 
 <a id="top"></a>
