@@ -1,3 +1,9 @@
+---
+title: "Machines I Run"
+description: "Amada lasers: 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation"
+permalink: /machines/
+---
+
 <a id="top"></a>
 <p align="center">
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">
