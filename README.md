@@ -79,20 +79,20 @@
   </div>
 </div>
 
-<p align="center">
-  <a href="#what-i-do">What I Do</a> &nbsp;·&nbsp;
-  <a href="#equipment-i-run">Equipment</a> &nbsp;·&nbsp;
-  <a href="#core-skills">Skills</a> &nbsp;·&nbsp;
-  <a href="#work-experience">Experience</a> &nbsp;·&nbsp;
-  <a href="./projects/">Projects</a> &nbsp;·&nbsp;
-  <a href="./gallery/">Gallery</a> &nbsp;·&nbsp;
-  <a href="./machines/">Machines</a> &nbsp;·&nbsp;
-  <a href="./resume/">Resume</a> &nbsp;·&nbsp;
-  <a href="./how-it-works/">How It Works</a> &nbsp;·&nbsp;
-  <a href="./sheet-calculator/">Sheet Calculator</a> &nbsp;·&nbsp;
-  <a href="./tips/">Quick Reference</a> &nbsp;·&nbsp;
-  <a href="./resources/HELPFUL_LINKS.html">Helpful Links</a> &nbsp;·&nbsp;
-  <a href="#contact">Contact</a>
+<p align="center" class="home-nav">
+  <a href="#what-i-do"><span class="menu-icon" aria-hidden="true">🔧</span> What I Do</a> &nbsp;·&nbsp;
+  <a href="#equipment-i-run"><span class="menu-icon" aria-hidden="true">🏭</span> Equipment</a> &nbsp;·&nbsp;
+  <a href="#core-skills"><span class="menu-icon" aria-hidden="true">🛠️</span> Skills</a> &nbsp;·&nbsp;
+  <a href="#work-experience"><span class="menu-icon" aria-hidden="true">💼</span> Experience</a> &nbsp;·&nbsp;
+  <a href="./projects/"><span class="menu-icon" aria-hidden="true">🛠️</span> Projects</a> &nbsp;·&nbsp;
+  <a href="./gallery/"><span class="menu-icon" aria-hidden="true">📸</span> Gallery</a> &nbsp;·&nbsp;
+  <a href="./machines/"><span class="menu-icon" aria-hidden="true">🏭</span> Machines</a> &nbsp;·&nbsp;
+  <a href="./resume/"><span class="menu-icon" aria-hidden="true">📄</span> Resume</a> &nbsp;·&nbsp;
+  <a href="./how-it-works/"><span class="menu-icon" aria-hidden="true">⚙️</span> How It Works</a> &nbsp;·&nbsp;
+  <a href="./sheet-calculator/"><span class="menu-icon" aria-hidden="true">🧮</span> Sheet Calculator</a> &nbsp;·&nbsp;
+  <a href="./tips/"><span class="menu-icon" aria-hidden="true">📐</span> Quick Reference</a> &nbsp;·&nbsp;
+  <a href="./resources/HELPFUL_LINKS.html"><span class="menu-icon" aria-hidden="true">🔗</span> Helpful Links</a> &nbsp;·&nbsp;
+  <a href="#contact"><span class="menu-icon" aria-hidden="true">📬</span> Contact</a>
 </p>
 
 <p align="center">

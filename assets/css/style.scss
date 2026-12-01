@@ -937,6 +937,15 @@ html[data-theme="light"] .theme-toggle-moon {
   font-size: 0.95rem;
 }
 
+/* Menu links keep their icon and label together, so a wrap never leaves an icon alone. */
+.page-nav a,
+.home-nav a {
+  white-space: nowrap;
+}
+.menu-icon {
+  display: inline-block;
+}
+
 /* Gallery filters: hidden until JS reveals the bar. All photos stay visible with JS off. */
 .gallery-filters {
   display: flex;
