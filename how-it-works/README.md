@@ -83,7 +83,10 @@ image:
     </figure>
     <figure class="photo-tile">
       <a href="../projects/images/nest-control-screen.jpg" title="Open the full-size photo">
-        <img src="../projects/images/nest-control-screen.jpg" alt="The laser&#x27;s control screen showing the cutting program next to the nest layout, with the program name blurred" width="100%" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/nest-control-screen-800.webp">
+          <img src="../projects/images/nest-control-screen.jpg" alt="The laser&#x27;s control screen showing the cutting program next to the nest layout, with the program name blurred" width="1600" height="1124" loading="lazy" decoding="async">
+        </picture>
       </a>
       <figcaption class="photo-caption"><em>The cutting program and nest layout on the laser&#x27;s control screen.</em></figcaption>
     </figure>
@@ -102,7 +105,10 @@ image:
   <div class="step-photos">
     <figure class="photo-tile">
       <a href="../projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
-        <img src="../projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="100%" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/amada-4020-laser-head-800.webp">
+          <img src="../projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" height="1600" loading="lazy" decoding="async">
+        </picture>
       </a>
       <figcaption class="photo-caption"><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></figcaption>
     </figure>
@@ -116,13 +122,19 @@ image:
     </figure>
     <figure class="photo-tile">
       <a href="../projects/images/amada-4020-output-side.jpg" title="Open the full-size photo">
-        <img src="../projects/images/amada-4020-output-side.jpg" alt="Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table" width="100%" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/amada-4020-output-side-800.webp">
+          <img src="../projects/images/amada-4020-output-side.jpg" alt="Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table" width="1253" height="1600" loading="lazy" decoding="async">
+        </picture>
       </a>
       <figcaption class="photo-caption"><em>Output side of the Amada FO 4020NT, with a fresh sheet on the shuttle table.</em></figcaption>
     </figure>
     <figure class="photo-tile">
       <a href="../projects/images/amada-4020-operator-console.jpg" title="Open the full-size photo">
-        <img src="../projects/images/amada-4020-operator-console.jpg" alt="Amada operator console on the FO 4020NT, with its touch screen, control buttons, and keyboard" width="100%" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/amada-4020-operator-console-800.webp">
+          <img src="../projects/images/amada-4020-operator-console.jpg" alt="Amada operator console on the FO 4020NT, with its touch screen, control buttons, and keyboard" width="1160" height="1600" loading="lazy" decoding="async">
+        </picture>
       </a>
       <figcaption class="photo-caption"><em>Operator console on the Amada FO 4020NT.</em></figcaption>
     </figure>
@@ -141,19 +153,28 @@ image:
   <div class="step-photos">
     <figure class="photo-tile">
       <a href="../projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
-        <img src="../projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="100%" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/skeleton-12ga-hrpo-800.webp">
+          <img src="../projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" height="1054" loading="lazy" decoding="async">
+        </picture>
       </a>
       <figcaption class="photo-caption"><em>12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></figcaption>
     </figure>
     <figure class="photo-tile">
       <a href="../projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
-        <img src="../projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="100%" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/slider-door-latch-12ga-800.webp">
+          <img src="../projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="1448" height="1600" loading="lazy" decoding="async">
+        </picture>
       </a>
       <figcaption class="photo-caption"><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></figcaption>
     </figure>
     <figure class="photo-tile">
       <a href="../projects/images/galvanized-strips-16ga.jpg" title="Open the full-size photo">
-        <img src="../projects/images/galvanized-strips-16ga.jpg" alt="Strips of 16 gauge galvanized sheet metal cut on the laser" width="100%" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/galvanized-strips-16ga-800.webp">
+          <img src="../projects/images/galvanized-strips-16ga.jpg" alt="Strips of 16 gauge galvanized sheet metal cut on the laser" width="968" height="1600" loading="lazy" decoding="async">
+        </picture>
       </a>
       <figcaption class="photo-caption"><em>16 gauge galvanized strips cut on the laser.</em></figcaption>
     </figure>
@@ -171,19 +192,28 @@ image:
   <div class="step-photos">
     <figure class="photo-tile">
       <a href="../assets/tower-as-lul.jpg" title="Open the full-size photo">
-        <img src="../assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 tower automation (photo I took at work)" width="100%" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="../assets/tower-as-lul-800.webp">
+          <img src="../assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 tower automation (photo I took at work)" width="1600" height="1200" loading="lazy" decoding="async">
+        </picture>
       </a>
       <figcaption class="photo-caption"><em>Amada AS LUL 3015 tower automation (photo I took at work)</em></figcaption>
     </figure>
     <figure class="photo-tile">
       <a href="../projects/images/amada-as-lul-3015-table-clearing.jpg" title="Open the full-size photo">
-        <img src="../projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="100%" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/amada-as-lul-3015-table-clearing-800.webp">
+          <img src="../projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="1200" height="1600" loading="lazy" decoding="async">
+        </picture>
       </a>
       <figcaption class="photo-caption"><em>Amada AS LUL 3015 load/unload tower waiting for table clearing.</em></figcaption>
     </figure>
     <figure class="photo-tile">
       <a href="../assets/machine-3015-4k.jpg" title="Open the full-size photo">
-        <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)" width="100%" loading="lazy">
+        <picture>
+          <source type="image/webp" srcset="../assets/machine-3015-4k-800.webp 800w, ../assets/machine-3015-4k.webp 1600w" sizes="(max-width: 600px) 50vw, 320px">
+          <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)" width="1600" height="688" loading="lazy" decoding="async">
+        </picture>
       </a>
       <figcaption class="photo-caption"><em>Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)</em></figcaption>
     </figure>
