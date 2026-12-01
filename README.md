@@ -706,7 +706,7 @@ Write-ups for the [Slotted Panel in 11 Gauge HRPO](./projects/slotted-panel/) an
 
 - [📐 Laser Cutting Quick Reference](./tips/README.md) — a gauge-to-thickness chart and general programming and nesting tips
 - [🔗 Helpful Links](./resources/HELPFUL_LINKS.md) — free laser cutting, nesting, and safety resources from other sources, with credit to each one
-- [G-Code & M-Code Quick Reference](./resources/GCODE_CHEAT_SHEET.md) — a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual)
+- [📋 G-Code & M-Code Quick Reference](./resources/GCODE_CHEAT_SHEET.md) — a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual)
 - [📸 Photo Gallery](./gallery/) — every part and machine photo in one place
 - [🏭 Machines I Run](./machines/) — the Amada lasers and automation I run, with photos
 - [📄 Resume](./resume/) — my resume on one page · [PDF](./resume/Jason_Vines_Resume.pdf)

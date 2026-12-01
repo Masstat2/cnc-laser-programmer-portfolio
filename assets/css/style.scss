@@ -1707,3 +1707,146 @@ html[data-theme="light"].fx-bg {
     aspect-ratio: auto;
   }
 }
+
+/* G-Code & M-Code Quick Reference (resources/GCODE_CHEAT_SHEET).
+   Scoped to this page via body.gcode-sheet-page (set in front matter).
+   Table cell text is unchanged; this only styles the frame. */
+body.gcode-sheet-page .markdown-body > h1 {
+  text-align: center;
+}
+body.gcode-sheet-page .markdown-body > table {
+  display: table;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 1.35rem;
+  overflow: hidden;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--steel-edge);
+  border-radius: 8px;
+  background: var(--steel-plate);
+}
+body.gcode-sheet-page .markdown-body > table th,
+body.gcode-sheet-page .markdown-body > table td {
+  padding: 11px 16px;
+  vertical-align: top;
+  border-color: var(--steel-hairline);
+}
+body.gcode-sheet-page .markdown-body > table th {
+  background: var(--steel-ridge);
+  color: var(--ember-hot);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border-bottom-color: var(--steel-edge);
+}
+body.gcode-sheet-page .markdown-body > table td:first-child,
+body.gcode-sheet-page .markdown-body > table th:first-child {
+  width: 7.5em;
+  font-family: var(--font-mono);
+  font-size: 0.95em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--ember-hot);
+}
+body.gcode-sheet-page .markdown-body > table th:first-child {
+  color: var(--tan);
+}
+body.gcode-sheet-page .markdown-body > table tr {
+  background: var(--steel-plate);
+}
+body.gcode-sheet-page .markdown-body > table tbody tr:nth-child(2n),
+body.gcode-sheet-page .markdown-body > table tr:nth-child(2n) {
+  background: var(--steel-stripe);
+}
+body.gcode-sheet-page .markdown-body > table tbody tr:nth-child(2n) td,
+body.gcode-sheet-page .markdown-body > table tr:nth-child(2n) td {
+  background: var(--steel-stripe);
+}
+
+/* On phones, stack each row into a card so the page does not scroll sideways. */
+@media (max-width: 600px) {
+  body.gcode-sheet-page .markdown-body > table,
+  body.gcode-sheet-page .markdown-body > table thead,
+  body.gcode-sheet-page .markdown-body > table tbody,
+  body.gcode-sheet-page .markdown-body > table th,
+  body.gcode-sheet-page .markdown-body > table td,
+  body.gcode-sheet-page .markdown-body > table tr {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  body.gcode-sheet-page .markdown-body > table {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    overflow: visible;
+  }
+  body.gcode-sheet-page .markdown-body > table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+  }
+  body.gcode-sheet-page .markdown-body > table tr {
+    margin: 0 0 10px;
+    background: var(--steel-plate);
+    border: 1px solid var(--steel-edge);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  body.gcode-sheet-page .markdown-body > table tbody tr:nth-child(2n),
+  body.gcode-sheet-page .markdown-body > table tr:nth-child(2n) {
+    background: var(--steel-plate);
+  }
+  body.gcode-sheet-page .markdown-body > table td {
+    padding: 10px 14px;
+    border: 0;
+    border-top: 1px solid var(--steel-hairline);
+    background: transparent;
+  }
+  body.gcode-sheet-page .markdown-body > table td:first-child {
+    width: auto;
+    white-space: normal;
+    border-top: 0;
+    background: var(--steel-ridge);
+    color: var(--ember-hot);
+  }
+  body.gcode-sheet-page .markdown-body > table tbody tr:nth-child(2n) td,
+  body.gcode-sheet-page .markdown-body > table tr:nth-child(2n) td {
+    background: transparent;
+  }
+  body.gcode-sheet-page .markdown-body > table tbody tr:nth-child(2n) td:first-child,
+  body.gcode-sheet-page .markdown-body > table tr:nth-child(2n) td:first-child {
+    background: var(--steel-ridge);
+  }
+  body.gcode-sheet-page .markdown-body > table td:nth-child(2)::before {
+    content: "Meaning";
+    display: block;
+    margin: 0 0 0.2em;
+    color: var(--tan);
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+}
+
+/* Cross-link callout on Tips and Helpful Links (wording unchanged). */
+.markdown-body .sheet-ref {
+  margin: 1rem 0 1.35rem;
+  padding: 12px 16px;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-hairline);
+  border-left: 3px solid var(--ember);
+  border-radius: 8px;
+}
+.markdown-body .sheet-ref a {
+  color: var(--ember-hot);
+  font-weight: 600;
+}
