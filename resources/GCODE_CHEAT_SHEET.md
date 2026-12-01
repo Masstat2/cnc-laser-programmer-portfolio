@@ -1,3 +1,13 @@
+---
+layout: default
+title: "G-Code & M-Code Quick Reference"
+body_class: gcode-sheet-page
+---
+<a id="top"></a>
+<p align="center">
+  <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">
+</p>
+
 # G-Code & M-Code Quick Reference
 
 This is a general reference compiled from the sources listed at the bottom of the page. It is not a machine manual, and it is not tied to any one brand of control.
@@ -56,3 +66,7 @@ M98 and M99 are covered in the LinuxCNC M-code and O-code documentation as Fanuc
 - LinuxCNC. *O-Codes*, section "Fanuc-Style Numbered Programs" (for M98 and M99). [https://linuxcnc.org/docs/html/gcode/o-code.html#ocode:fanuc-style-programs](https://linuxcnc.org/docs/html/gcode/o-code.html#ocode:fanuc-style-programs).
 
 [Back to the portfolio](../)
+
+<p align="center">
+  <img src="../assets/footer-wave.svg" alt="Fairview, Georgia" width="100%">
+</p>
