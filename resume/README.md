@@ -29,7 +29,7 @@ permalink: /resume/
 
 <div class="resume-head">
   <p class="resume-name">JASON VINES</p>
-  <p class="resume-contact">Fairview, Georgia &nbsp;·&nbsp; <a href="mailto:masstat.jv@gmail.com">masstat.jv@gmail.com</a> &nbsp;·&nbsp; GitHub: <a href="https://github.com/Masstat2">github.com/Masstat2</a></p>
+  <p class="resume-contact">Fairview, Georgia &nbsp;·&nbsp; <a href="mailto:masstat.jv@gmail.com">masstat.jv@gmail.com</a> &nbsp;·&nbsp; GitHub: <a href="https://github.com/Masstat2">github.com/Masstat2</a> &nbsp;·&nbsp; LinkedIn: <a href="https://www.linkedin.com/in/jason-vines-cnc/">linkedin.com/in/jason-vines-cnc</a></p>
   <p class="resume-contact"><a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/">Portfolio website</a></p>
 </div>
 
