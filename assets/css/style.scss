@@ -825,6 +825,49 @@ html[data-theme="light"] .theme-toggle-moon {
   font-size: 0.95rem;
 }
 
+/* Gallery filters: hidden until JS reveals the bar. All photos stay visible with JS off. */
+.gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 0 1.25rem;
+}
+.gallery-filters[hidden] {
+  display: none !important;
+}
+.gallery-filters [role="group"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.gallery-filters button {
+  box-sizing: border-box;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--steel-edge);
+  border-radius: 6px;
+  background: var(--steel-plate);
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+}
+.gallery-filters button[aria-pressed="true"] {
+  border-color: var(--ember);
+  background: var(--steel-ridge);
+  color: var(--text);
+}
+.gallery-filters button:focus {
+  outline: 2px solid #ffb000;
+  outline-offset: 2px;
+}
+
 /* ---------- Photo Gallery grid ---------- */
 .photo-grid {
   display: grid;

@@ -99,7 +99,7 @@
       }
     });
 
-    GLightbox({
+    window.siteLightbox = GLightbox({
       selector: '.glightbox',
       touchNavigation: true,
       loop: false,
