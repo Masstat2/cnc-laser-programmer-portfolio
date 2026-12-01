@@ -88,6 +88,11 @@ These are free articles and charts from other sources, shared here as links.
 - [Tech topic: Avoid deburring when laser cutting sheet metal](https://www.thefabricator.com/thefabricator/blog/lasercutting/tech-topic-avoid-deburring-when-laser-cutting-sheet-metal) - Source: The Fabricator. Tips for getting clean parts off the laser so nobody has to grind off burrs later.
 - [Software products](https://www.amada.com/america/software-products) - Source: Amada America. Amada's own page listing its programming and shop software for its machines in one place.
 - [Ask the Expert: laser tech tips](https://shopmetaltech.com/fabricating/tech-tips-laser/) - Source: Shop Metalworking Technology. An Amada product manager gives simple tips for getting more good parts out of a laser.
+- [Laser cutting thick plate? Check the surface](https://www.thefabricator.com/thefabricator/article/lasercutting/laser-cutting-thick-plate-check-the-surface) - Source: The Fabricator. Explains why pickled and oiled steel, like HRPO, cuts cleaner than steel with scale on it.
+- [Laser cutting guidelines](https://portal.dumaco.com/knowledgebase/en/operations/lasercutting/guidelines/) - Source: Dumaco. Design do's and don'ts, with pictures, for parts that cut well.
+- [The laser cutting process (PDF)](https://static.prd.echannel.linde.com/wcsstore/FI_REN_Industrial_Gas_Store/pdf/FI/Laser_cutting_process_EN_web_tcm634-668992.pdf) - Source: Linde. A free PDF on how the laser, focus, nozzle, and assist gas work together.
+- [Lead-ins and lead-outs](https://www.camdraw.com/en/blog/lead-ins-lead-outs) - Source: CamDRAW. Explains why the cut starts off the finished edge.
+- [Design rules for laser and bent parts](https://mvg-frankfurt.de/en/design-rules) - Source: MVG Frankfurt. A chart of the smallest hole, slot, and part sizes by sheet thickness.
 
 On this site: [G-Code & M-Code Quick Reference](./GCODE_CHEAT_SHEET.md), a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).
 {:.sheet-ref}
