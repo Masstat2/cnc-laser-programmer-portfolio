@@ -1617,7 +1617,8 @@ html[data-theme="light"].fx-bg {
 /* 5. Tappable labels on machine photos (44px targets, always visible) */
 .machine-card .machine-photos .machine-photo {
   position: relative;
-  display: block;
+  display: flex;
+  flex-direction: column;
   background: var(--steel-ridge);
   border: 1px solid var(--steel-hairline);
   border-radius: 6px;
@@ -1631,17 +1632,16 @@ html[data-theme="light"].fx-bg {
   overflow: visible;
 }
 .machine-label {
-  position: absolute;
-  left: 6px;
-  bottom: 6px;
-  z-index: 2;
+  position: static;
   box-sizing: border-box;
+  width: 100%;
   min-width: 44px;
   min-height: 44px;
   padding: 8px 10px;
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  border-radius: 4px;
-  background: rgba(18, 21, 26, 0.86);
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 0;
+  background: rgba(18, 21, 26, 0.92);
   color: #fff;
   font-size: 0.78rem;
   font-weight: 700;
@@ -1655,13 +1655,9 @@ html[data-theme="light"].fx-bg {
 }
 .machine-label-full {
   display: none;
-  position: absolute;
-  left: 6px;
-  right: 6px;
-  bottom: 54px;
-  z-index: 2;
+  position: static;
   padding: 8px 10px;
-  border-radius: 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
   background: rgba(18, 21, 26, 0.92);
   color: #fff;
   font-size: 0.82rem;
