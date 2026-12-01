@@ -2,6 +2,11 @@
 title: "How a Laser Job Runs"
 description: "This page is a simple walk-through for shop bosses and recruiters who have never stood next to a laser."
 permalink: /how-it-works/
+image:
+  path: /assets/share/how-it-works.jpg
+  width: 1200
+  height: 630
+  alt: "Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table"
 ---
 
 <a id="top"></a>
