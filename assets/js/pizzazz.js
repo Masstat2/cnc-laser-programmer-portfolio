@@ -81,10 +81,78 @@
     });
   }
 
+  /* Gallery filters: All / Parts / Machines / Shop equipment.
+     Hidden in the markup until this runs, so every photo shows if JS is off. */
+  function initGalleryFilters() {
+    var bar = document.querySelector('.gallery-filters');
+    if (!bar) return;
+    var buttons = bar.querySelectorAll('button[data-filter]');
+    var tiles = document.querySelectorAll('.photo-tile[data-gallery-group]');
+    if (!buttons.length || !tiles.length) return;
+    bar.removeAttribute('hidden');
+
+    function syncSections() {
+      document.querySelectorAll('.photo-grid').forEach(function (grid) {
+        var any = false;
+        grid.querySelectorAll('.photo-tile').forEach(function (tile) {
+          if (!tile.hidden) any = true;
+        });
+        grid.hidden = !any;
+        var el = grid.previousElementSibling;
+        while (el) {
+          if (el.classList && el.classList.contains('photo-grid')) break;
+          if (el.tagName === 'H2' || (el.id === 'parts') || (el.id === 'machines') || (el.tagName === 'A' && el.id)) {
+            el.hidden = !any;
+          }
+          if (el.tagName === 'H2') break;
+          el = el.previousElementSibling;
+        }
+      });
+    }
+
+    function refreshLightbox() {
+      if (typeof GLightbox !== 'function') return;
+      if (window.siteLightbox && typeof window.siteLightbox.destroy === 'function') {
+        window.siteLightbox.destroy();
+      }
+      window.siteLightbox = GLightbox({
+        selector: '.glightbox',
+        touchNavigation: true,
+        loop: false,
+        openEffect: 'fade',
+        closeEffect: 'fade'
+      });
+    }
+
+    function apply(filter) {
+      buttons.forEach(function (btn) {
+        var on = btn.getAttribute('data-filter') === filter;
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      tiles.forEach(function (tile) {
+        var show = filter === 'all' || tile.getAttribute('data-gallery-group') === filter;
+        tile.hidden = !show;
+        tile.querySelectorAll('a.glightbox, a[data-gallery]').forEach(function (anchor) {
+          if (show) anchor.classList.add('glightbox');
+          else anchor.classList.remove('glightbox');
+        });
+      });
+      syncSections();
+      refreshLightbox();
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        apply(btn.getAttribute('data-filter'));
+      });
+    });
+  }
+
   ready(function () {
     initCompareSliders();
     initLaserLine();
     initPanzoom();
     initMachineLabels();
+    initGalleryFilters();
   });
 })();
