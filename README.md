@@ -1,4 +1,16 @@
 <a id="top"></a>
+<aside class="hire-strip" aria-label="Looking for work and contact links">
+  <div class="hire-strip-text">
+    <p class="hire-strip-title">Seeking a CNC Programmer role</p>
+    <p class="hire-strip-sub"><span class="hire-strip-line">CNC Laser Programmer &amp; Operator</span> <span class="hire-strip-line">at Metalworking Solutions &nbsp;·&nbsp; Fairview, Georgia</span></p>
+  </div>
+  <div class="hire-strip-links">
+    <a class="hire-btn hire-btn-primary" href="./resume/">See my resume</a>
+    <a class="hire-btn" href="mailto:masstat.jv@gmail.com">Email me</a>
+    <a class="hire-btn" href="https://www.linkedin.com/in/jason-vines-cnc/">LinkedIn</a>
+  </div>
+</aside>
+
 <p align="center" class="hero-clip-wrap">
   <video class="hero-clip" muted autoplay loop playsinline preload="metadata" width="100%" poster="projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
     <source src="projects/images/amada-3015-6k-cutting.mp4" type="video/mp4">
