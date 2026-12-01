@@ -51,6 +51,8 @@ When ordering or programming, it is safest to call out both the material and the
 
 ## 🧩 Programming and nesting tips
 
+Want to see how many rectangular parts fit on a sheet? Try the [Sheet Calculator](../sheet-calculator/). It is a simple estimate that uses only the numbers you type.
+
 These are common, general practices for laser programming and nesting:
 
 - **Lead-ins and lead-outs.** Start the cut on a lead-in away from a finished edge or sharp corner, so the pierce mark is less likely to show on the part.
