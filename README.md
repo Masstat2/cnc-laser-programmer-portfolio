@@ -81,8 +81,8 @@
 
 <p align="center" class="home-nav">
   <a href="#what-i-do"><span class="menu-icon" aria-hidden="true">🔧</span> What I Do</a> &nbsp;·&nbsp;
-  <a href="#equipment-i-run"><span class="menu-icon" aria-hidden="true">🏭</span> Equipment</a> &nbsp;·&nbsp;
-  <a href="#core-skills"><span class="menu-icon" aria-hidden="true">🛠️</span> Skills</a> &nbsp;·&nbsp;
+  <a href="#equipment-i-run"><span class="menu-icon" aria-hidden="true">🔥</span> Equipment</a> &nbsp;·&nbsp;
+  <a href="#core-skills"><span class="menu-icon" aria-hidden="true">🧰</span> Skills</a> &nbsp;·&nbsp;
   <a href="#work-experience"><span class="menu-icon" aria-hidden="true">💼</span> Experience</a> &nbsp;·&nbsp;
   <a href="./projects/"><span class="menu-icon" aria-hidden="true">🛠️</span> Projects</a> &nbsp;·&nbsp;
   <a href="./gallery/"><span class="menu-icon" aria-hidden="true">📸</span> Gallery</a> &nbsp;·&nbsp;
@@ -147,7 +147,7 @@ Previously, I did CAD/CAM programming and machine setup at Victory Sign Industri
 </p>
 
 <a id="equipment-i-run"></a>
-## 🏭 Equipment I Run
+## 🔥 Equipment I Run
 
 <div class="equip-row">
 
@@ -194,7 +194,7 @@ The links below go to official Amada pages so you can see the equipment. I have 
 </p>
 
 <a id="core-skills"></a>
-## 🛠️ Core Skills
+## 🧰 Core Skills
 
 <p align="center" class="skill-badges">
   <img alt="Amada 3015" title="Amada 3015" src="https://img.shields.io/badge/Amada-3015-ff8a00?style=for-the-badge&labelColor=1c1f24">
