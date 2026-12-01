@@ -18,7 +18,10 @@ permalink: /resume/
 </p>
 
 <figure class="stock-photo stock-banner">
-  <img src="../assets/stock/stock-perforated-metal-closeup.jpg" alt="Stock photo: close-up of perforated metal" width="100%" loading="lazy">
+  <picture>
+    <source type="image/webp" srcset="../assets/stock/stock-perforated-metal-closeup-800.webp 800w, ../assets/stock/stock-perforated-metal-closeup.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px">
+    <img src="../assets/stock/stock-perforated-metal-closeup.jpg" alt="Stock photo: close-up of perforated metal" width="1600" height="500">
+  </picture>
   <span class="stock-tag" aria-hidden="true">Stock photo</span>
   <figcaption class="stock-credit">Stock photo: close-up of perforated metal. <a href="https://www.pexels.com/photo/close-up-photo-of-a-metal-2798152/">Photo by Brett Sayles on Pexels</a></figcaption>
 </figure>
