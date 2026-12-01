@@ -77,7 +77,8 @@
     document.querySelectorAll('.markdown-body a[href]').forEach(function (anchor) {
       var href = anchor.getAttribute('href') || '';
       if (!media.test(href)) return;
-      var hasImg = !!anchor.querySelector('img');
+      var mediaEl = anchor.querySelector('img, video');
+      var hasImg = !!mediaEl;
       var isFull = anchor.classList.contains('zoom-full');
       if (!hasImg && !isFull) return;
       if (anchor.closest('.skill-badges, .site-header-bar, .stock-photo, .panzoom-viewport, .ba-slider')) return;
@@ -88,8 +89,10 @@
         anchor.setAttribute('data-type', 'video');
       }
 
-      var img = anchor.querySelector('img');
-      var caption = (img && img.getAttribute('alt')) || '';
+      var caption = '';
+      if (mediaEl) {
+        caption = mediaEl.getAttribute('alt') || mediaEl.getAttribute('aria-label') || '';
+      }
       /* Use the photo alt as the lightbox title. Leave the existing
          title="Open the full-size photo" tooltip alone for no-JS visitors. */
       if (caption) {
