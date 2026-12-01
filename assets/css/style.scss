@@ -1908,3 +1908,210 @@ body.gcode-sheet-page .markdown-body > table tr:nth-child(2n) td {
   color: var(--ember-hot);
   font-weight: 600;
 }
+
+
+/* ---------- Print: Resume page ----------
+   Prints the resume as a clean black-on-white document on Letter paper.
+   The rules are scoped to the page that has the .resume-head block, so no
+   other page changes. Nothing on screen changes. */
+@page {
+  size: letter;
+  margin: 0.55in 0.6in;
+}
+
+@media print {
+  html,
+  body {
+    background: #fff !important;
+  }
+
+  /* Remove the screen-only backgrounds, sparks, sheen and scroll fades. */
+  html.fx-bg body::before,
+  html.fx-bg body::after {
+    display: none !important;
+  }
+
+  .markdown-body:has(.resume-head),
+  .markdown-body:has(.resume-head) * {
+    color: #000 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .container-lg:has(.resume-head) {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .markdown-body:has(.resume-head) {
+    font-family: var(--font-sans);
+    font-size: 10pt;
+    line-height: 1.4;
+  }
+
+  /* Hide everything that is for the screen only: theme button and site header,
+     site menu, wordmark and dividers, page title and intro, download buttons,
+     stock photo, back links, footer wave and the footer. */
+  .container-lg:has(.resume-head) .site-header-bar,
+  .container-lg:has(.resume-head) nav,
+  .container-lg:has(.resume-head) .footer,
+  .markdown-body:has(.resume-head) > p[align],
+  .markdown-body:has(.resume-head) > h1,
+  .markdown-body:has(.resume-head) .stock-photo,
+  .markdown-body:has(.resume-head) .btn-resume,
+  .markdown-body:has(.resume-head) .timeline-dot,
+  .markdown-body:has(.resume-head) .anchorjs-link,
+  .markdown-body:has(.resume-head) video,
+  .markdown-body:has(.resume-head) svg,
+  .markdown-body:has(.resume-head) h2::after {
+    display: none !important;
+  }
+
+  /* Name and contact line */
+  .markdown-body:has(.resume-head) .resume-head {
+    margin: 0 0 10pt;
+    padding-bottom: 6pt;
+    border-bottom: 1.5pt solid #000;
+  }
+
+  .markdown-body:has(.resume-head) .resume-head .resume-name {
+    font-size: 20pt;
+    letter-spacing: 0.1em;
+  }
+
+  .markdown-body:has(.resume-head) .resume-head .resume-contact {
+    margin-top: 3pt;
+    font-size: 9pt;
+  }
+
+  .markdown-body:has(.resume-head) .resume-head .resume-contact a {
+    white-space: nowrap;
+  }
+
+  /* Section headings */
+  .markdown-body:has(.resume-head) h2 {
+    margin: 12pt 0 5pt;
+    padding: 0 0 2pt;
+    font-size: 12.5pt;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border-bottom: 0.75pt solid #000 !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .markdown-body:has(.resume-head) h3 {
+    margin: 0;
+    font-size: 10.5pt;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .markdown-body:has(.resume-head) p,
+  .markdown-body:has(.resume-head) li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  /* Summary and education blocks */
+  .markdown-body:has(.resume-head) .resume-block {
+    margin: 0 0 6pt;
+    padding: 0;
+    border: 0 !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .markdown-body:has(.resume-head) .resume-block p {
+    margin: 0;
+  }
+
+  /* Skills: two columns, plain cells with thin rules */
+  .markdown-body:has(.resume-head) table.skill-cards {
+    width: 100%;
+    margin: 0 0 4pt;
+    border-collapse: collapse;
+    border-spacing: 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .markdown-body:has(.resume-head) table.skill-cards td {
+    padding: 4pt 8pt 4pt 0;
+    border: 0 !important;
+    border-radius: 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .markdown-body:has(.resume-head) table.skill-cards .skill-label {
+    margin: 0 0 1pt;
+    font-size: 10pt;
+    font-weight: 700;
+  }
+
+  .markdown-body:has(.resume-head) table.skill-cards p {
+    font-size: 9.5pt;
+  }
+
+  /* Work history: no timeline line or dots; keep each job together */
+  .markdown-body:has(.resume-head) .timeline {
+    margin: 0;
+    padding: 0;
+  }
+
+  .markdown-body:has(.resume-head) .timeline::before {
+    display: none !important;
+  }
+
+  .markdown-body:has(.resume-head) .timeline-item {
+    margin: 0 0 7pt;
+    padding: 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .markdown-body:has(.resume-head) .timeline-card {
+    margin: 0;
+    padding: 0;
+    border: 0 !important;
+  }
+
+  .markdown-body:has(.resume-head) .timeline-card p {
+    margin: 0;
+    font-size: 10pt;
+  }
+
+  .markdown-body:has(.resume-head) .timeline-card .timeline-dates {
+    margin-bottom: 2pt;
+    font-size: 9.5pt;
+  }
+
+  .markdown-body:has(.resume-head) .timeline-card ul {
+    margin: 2pt 0 0;
+    padding-left: 15pt;
+  }
+
+  .markdown-body:has(.resume-head) .timeline-card li {
+    margin: 0 0 1.5pt;
+  }
+
+  /* Links print as plain black text; show the address when the text is not the address */
+  .markdown-body:has(.resume-head) a {
+    text-decoration: none !important;
+  }
+
+  .markdown-body:has(.resume-head) .resume-contact a[href^="https://masstat2.github.io"]::after,
+  .markdown-body:has(.resume-head) .resume-block a[href^="http"]::after,
+  .markdown-body:has(.resume-head) .timeline-card a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.9em;
+    word-break: break-all;
+  }
+}
