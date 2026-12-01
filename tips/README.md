@@ -1,3 +1,9 @@
+---
+title: "Laser Cutting Quick Reference"
+description: "A short reference for sheet-metal gauges and everyday laser programming and nesting habits."
+permalink: /tips/
+---
+
 <a id="top"></a>
 <p align="center">
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">
