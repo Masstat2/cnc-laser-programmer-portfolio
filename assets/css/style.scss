@@ -1697,10 +1697,21 @@ html[data-theme="light"].fx-bg {
 }
 @media (max-width: 600px) {
   .job-strip {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .job-strip .job-strip-item:first-child {
+    grid-column: 1 / -1;
   }
   .markdown-body .job-strip .job-strip-item img {
     aspect-ratio: auto;
+  }
+  .markdown-body .job-strip .job-strip-item:first-child img {
+    width: 100%;
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
+  .markdown-body .job-strip .job-strip-item a {
+    cursor: zoom-in;
   }
 }
 
