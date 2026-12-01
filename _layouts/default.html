@@ -20,16 +20,19 @@
         try {
           var t = localStorage.getItem('site-theme');
           if (t === 'light' || t === 'dark') {
-            document.documentElement.setAttribute('data-theme', t);
+            document.documentElement.dataset.theme = t;
           }
-        } catch (e) {}
+        } catch (e) {
+          /* localStorage can throw in private browsing; leave the default dark theme. */
+        }
       })();
     </script>
 
-{% seo %}
+<title>{% if page.title and page.title != site.title %}{{ page.title | escape }} | {{ site.title | escape }}{% elsif site.description %}{{ site.title | escape }} | {{ site.description | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
+    {% seo title=false %}
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     <!-- GLightbox 3.3.1, MIT License, Copyright 2018 Biati Digital. The CDN file carries the license notice. -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/css/glightbox.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/css/glightbox.min.css" integrity="sha384-GPAzSuZc0kFvdIev6wm9zg8gnafE8tLso7rsAYQfc9hAdWCpOcpcNI5W9lWkYcsd" crossorigin="anonymous">
     <style>
       /* Compact, on-theme GLightbox captions (overrides the CDN stylesheet). */
       .glightbox-container .gslide-description {
@@ -63,6 +66,7 @@
         height: auto !important;
         background: #000 !important;
       }
+      .page-nav { text-align: center; }
     </style>
     {% include head-custom.html %}
   </head>
@@ -96,7 +100,7 @@
       {%- endcomment -%}
       {%- capture site_menu -%}
       <nav aria-label="Site menu">
-        <p align="center" class="page-nav">
+        <p class="page-nav">
           <a href="{{ "/" | relative_url }}">🏠 Home</a> &nbsp;·&nbsp;
           <a href="{{ "/projects/" | relative_url }}">Projects</a> &nbsp;·&nbsp;
           <a href="{{ "/gallery/" | relative_url }}">Gallery</a> &nbsp;·&nbsp;
@@ -139,7 +143,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
     <script>anchors.add();</script>
     <!-- GLightbox 3.3.1, MIT License, Copyright 2018 Biati Digital. The CDN file carries the license notice. -->
-    <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/js/glightbox.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/js/glightbox.min.js" integrity="sha384-MZZbZ6RXJudK43v1qY1zOWKOU2yfeBPatuFoKyHAaAgHTUZhwblRTc9CphTt4IGQ" crossorigin="anonymous"></script>
     <script src="{{ "/assets/js/site.js?v=" | append: site.github.build_revision | relative_url }}"></script>
     <script src="{{ "/assets/js/fx.js?v=" | append: site.github.build_revision | relative_url }}"></script>
     <!-- Panzoom 4.6.2, MIT License, Copyright Timmy Willison. Self-hosted; see assets/vendor/panzoom/LICENSE. -->
