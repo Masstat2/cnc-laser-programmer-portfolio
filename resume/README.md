@@ -1,3 +1,9 @@
+---
+title: "Resume"
+description: "I am a CNC Laser Programmer and Operator with 3+ years of CNC experience, and I am seeking a CNC Programmer role."
+permalink: /resume/
+---
+
 <a id="top"></a>
 <p align="center">
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">

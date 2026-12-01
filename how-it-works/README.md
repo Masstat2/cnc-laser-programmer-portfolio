@@ -1,3 +1,9 @@
+---
+title: "How a Laser Job Runs"
+description: "This page is a simple walk-through for shop bosses and recruiters who have never stood next to a laser."
+permalink: /how-it-works/
+---
+
 <a id="top"></a>
 <p align="center">
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">

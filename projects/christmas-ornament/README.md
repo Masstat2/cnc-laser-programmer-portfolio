@@ -1,3 +1,9 @@
+---
+title: "Christmas Ornament with Company Logo"
+description: "Cut from 3/16\" stainless steel on the laser, then run through the Costa for a textured finish."
+permalink: /projects/christmas-ornament/
+---
+
 <a id="top"></a>
 <p align="center">
   <img src="../../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">

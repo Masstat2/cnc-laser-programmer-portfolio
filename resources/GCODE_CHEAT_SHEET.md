@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "G-Code & M-Code Quick Reference"
+description: "This is a general reference compiled from the sources listed at the bottom of the page. It is not a machine manual, and it is not tied to any one brand of control."
 body_class: gcode-sheet-page
 ---
 <a id="top"></a>

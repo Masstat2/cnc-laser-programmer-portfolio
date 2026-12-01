@@ -1,3 +1,9 @@
+---
+title: "Photo Gallery"
+description: "These are photos of parts I have programmed and cut, and of the Amada lasers I run at work. Material and thickness are listed when I know them."
+permalink: /gallery/
+---
+
 <a id="top"></a>
 <p align="center">
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">

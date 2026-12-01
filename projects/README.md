@@ -1,3 +1,9 @@
+---
+title: "Project Showcase"
+description: "Photos of parts I have programmed and cut."
+permalink: /projects/
+---
+
 <a id="top"></a>
 <p align="center">
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">
