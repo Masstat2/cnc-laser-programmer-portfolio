@@ -1,5 +1,5 @@
 <a id="top"></a>
-<aside class="hire-strip" aria-label="Looking for work and contact links">
+<aside class="hire-strip" aria-label="Contact links">
   <div class="hire-strip-text">
     <p class="hire-strip-title">CNC Laser Programmer &amp; Operator</p>
     <p class="hire-strip-sub"><span class="hire-strip-line">at Metalworking Solutions &nbsp;·&nbsp; Chattanooga, Tennessee</span></p>
