@@ -1,0 +1,60 @@
+---
+layout: null
+sitemap: false
+---
+{%- comment -%}
+  Search index for the Ctrl+K search box. Built at Jekyll build time from the
+  site's own pages: title, address and the headings on each page. No outside service.
+{%- endcomment -%}
+{%- capture nl %}
+{% endcapture -%}
+[
+{%- assign first = true -%}
+{%- for p in site.pages -%}
+  {%- assign ext = p.path | split: '.' | last -%}
+  {%- if ext != 'md' and ext != 'html' -%}{%- continue -%}{%- endif -%}
+  {%- if p.url contains '404' or p.name == 'search.json' or p.layout == nil -%}{%- continue -%}{%- endif -%}
+  {%- if p.url == '/' or p.url == '/index.html' -%}{%- assign ptitle = 'Home' -%}
+  {%- elsif p.title -%}{%- assign ptitle = p.title -%}
+  {%- else -%}{%- assign ptitle = p.url | split: '/' | last | replace: '_', ' ' | replace: '-', ' ' | replace: '.html', '' | capitalize -%}{%- endif -%}
+  {%- unless first -%},{%- endunless -%}
+  {%- assign first = false %}
+{"t":{{ ptitle | jsonify }},"u":{{ p.url | replace: 'index.html', '' | relative_url | jsonify }},"d":{{ p.description | default: '' | jsonify }},"h":[
+  {%- assign hfirst = true -%}
+  {%- comment -%} Pages not yet converted: headings are Markdown lines like "## Title". {%- endcomment -%}
+  {%- assign lines = p.content | split: nl -%}
+  {%- for line in lines -%}
+    {%- assign mark = line | slice: 0, 3 -%}
+    {%- if mark == '## ' or mark == '###' -%}
+      {%- assign htxt = line | remove: '#' | strip -%}
+      {%- if htxt contains '](' -%}{%- assign htxt = htxt | split: '](' | first | remove: '[' -%}{%- endif -%}
+      {%- assign htxt = htxt | strip_html -%}
+      {%- if htxt == '' -%}{%- continue -%}{%- endif -%}
+      {%- unless hfirst -%},{%- endunless -%}
+      {%- assign hfirst = false -%}
+      {%- assign hid = htxt | remove: "'" | remove: '’' | slugify -%}
+      {%- assign hlead = htxt | slice: 0, 1 | slugify -%}
+      {%- if hlead == '' -%}{%- assign hid = hid | prepend: '-' -%}{%- endif -%}
+      {%- if htxt contains '️' -%}{%- assign hid = '' -%}{%- endif -%}
+      {"t":{{ htxt | replace: '&amp;', '&' | jsonify }},"a":{{ hid | jsonify }}}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- comment -%} Pages already converted to HTML: headings are <h2 id="...">Title</h2>. {%- endcomment -%}
+  {%- assign segs = p.content | split: '<h' -%}
+  {%- for seg in segs offset: 1 -%}
+    {%- assign lvl = seg | slice: 0, 1 -%}
+    {%- if lvl == '2' or lvl == '3' -%}
+      {%- assign pre = seg | split: '</h' | first -%}
+      {%- assign tagpart = pre | split: '>' | first -%}
+      {%- assign htxt = pre | remove_first: tagpart | remove_first: '>' | strip_html | strip -%}
+      {%- if htxt == '' -%}{%- continue -%}{%- endif -%}
+      {%- assign hid = '' -%}
+      {%- if tagpart contains 'id="' -%}{%- assign hid = tagpart | split: 'id="' | last | split: '"' | first -%}{%- endif -%}
+      {%- unless hfirst -%},{%- endunless -%}
+      {%- assign hfirst = false -%}
+      {"t":{{ htxt | replace: '&amp;', '&' | jsonify }},"a":{{ hid | jsonify }}}
+    {%- endif -%}
+  {%- endfor -%}
+]}
+{%- endfor %}
+]
