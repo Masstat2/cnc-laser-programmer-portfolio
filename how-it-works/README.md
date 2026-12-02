@@ -74,7 +74,10 @@ image:
           <button type="button" class="panzoom-btn panzoom-reset" aria-label="Reset zoom">Reset</button>
         </div>
         <div class="panzoom-viewport">
-          <img src="../projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="100%" loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="../projects/images/nest-printout.webp">
+            <img src="../projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="1600" height="1236" loading="lazy" decoding="async">
+          </picture>
         </div>
         <p class="photo-caption"><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em>
           <a class="zoom-full" href="../projects/images/nest-printout.jpg" title="Open the full-size photo">Open the full-size photo</a>
