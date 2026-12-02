@@ -130,7 +130,8 @@
         btn.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
       tiles.forEach(function (tile) {
-        var show = filter === 'all' || tile.getAttribute('data-gallery-group') === filter;
+        var metals = (tile.getAttribute('data-metal') || '').split(' ');
+        var show = filter === 'all' || tile.getAttribute('data-gallery-group') === filter || metals.indexOf(filter) !== -1;
         tile.hidden = !show;
         tile.querySelectorAll('a.glightbox, a[data-gallery]').forEach(function (anchor) {
           if (show) anchor.classList.add('glightbox');
