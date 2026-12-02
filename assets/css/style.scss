@@ -2236,3 +2236,86 @@ body.gcode-sheet-page .markdown-body > table tr:nth-child(2n) td {
     word-break: break-all;
   }
 }
+
+/* ---------- Quick fixes: skip link, main landmark, underlined in-text links, video tile ---------- */
+/* Skip link: off-screen until a keyboard user tabs to it. */
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: -9999px;
+  z-index: 10000;
+  padding: 10px 16px;
+  background: var(--steel-plate);
+  color: var(--text);
+  border: 2px solid var(--ember);
+  border-radius: 0 0 8px 0;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.skip-link:visited {
+  color: var(--text);
+}
+.skip-link:focus {
+  left: 0;
+  color: var(--text);
+}
+/* The skip link lands here (just under the header bar); no focus ring on the empty target. */
+#main-content:focus {
+  outline: none;
+}
+main.markdown-body {
+  display: block;
+}
+
+/* Links inside sentences and lists get an underline, so color is not the only cue.
+   Menus, badges, buttons, photo links and the resume header keep their look. */
+.markdown-body p a,
+.markdown-body li a,
+.markdown-body td a,
+.markdown-body figcaption a,
+.markdown-body .footer a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.markdown-body .page-nav a,
+.markdown-body .home-nav a,
+.markdown-body .resume-head a,
+.markdown-body a.btn-resume,
+.markdown-body a.hire-btn,
+.markdown-body a.anchorjs-link {
+  text-decoration: none;
+}
+/* Separate rule: a browser without :has() would drop a whole shared rule. */
+.markdown-body a:has(img, svg) {
+  text-decoration: none;
+}
+.markdown-body .page-nav a:hover,
+.markdown-body .page-nav a:focus,
+.markdown-body .home-nav a:hover,
+.markdown-body .home-nav a:focus {
+  text-decoration: underline;
+}
+
+/* The nest printout zoom image sits in a <picture>; keep it a block so Panzoom measures it correctly. */
+.panzoom-viewport picture {
+  display: block;
+}
+
+/* Home Project Showcase video tile: a still poster with a "Play" cue; the clip loads only when opened. */
+.photo-tile.video-tile a {
+  position: relative;
+}
+.photo-tile.video-tile a::after {
+  content: "\25B6  Play";
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 6px 12px;
+  background: rgba(0, 0, 0, 0.72);
+  color: #fff;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
