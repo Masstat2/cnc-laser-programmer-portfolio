@@ -1,0 +1,97 @@
+# Weekly check of links on the live GitHub Pages site.
+# If a link is broken, this opens (or updates) a GitHub issue.
+# It does not change any pages on the website.
+name: Weekly broken-link check
+
+on:
+  schedule:
+    # Monday 8:00 AM US Eastern during standard time
+    # (9:00 AM Eastern during daylight time). GitHub cron uses UTC.
+    - cron: "0 13 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  link-check:
+    name: Check links on the live site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7.0.1
+
+      - name: List published pages from the sitemap
+        env:
+          SITE: https://masstat2.github.io/cnc-laser-programmer-portfolio
+        run: |
+          set -euo pipefail
+          pages="${RUNNER_TEMP}/site-pages.txt"
+          if ! curl -fsSL "${SITE}/sitemap.xml" -o "${RUNNER_TEMP}/sitemap.xml"; then
+            echo "Could not fetch the live sitemap; using the copy in the repo."
+            cp sitemap.xml "${RUNNER_TEMP}/sitemap.xml"
+          fi
+          grep -oE 'https://masstat2\.github\.io/[^<]+' "${RUNNER_TEMP}/sitemap.xml" > "$pages"
+          if [ ! -s "$pages" ]; then
+            echo "No pages found in the sitemap." >&2
+            exit 1
+          fi
+          echo "Pages to check:"
+          cat "$pages"
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          # Do not fail this step; the later steps open an issue, then fail the run.
+          fail: false
+          lycheeVersion: v0.24.2
+          args: >-
+            --verbose
+            --no-progress
+            --max-concurrency 6
+            --timeout 20
+            --retry-wait-time 2
+            --files-from ${{ runner.temp }}/site-pages.txt
+
+      - name: Open or update a GitHub issue if links failed
+        if: steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_TITLE: Broken links on the website
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          report="lychee/out.md"
+          if [ ! -f "$report" ]; then
+            echo "Lychee did not write a report at $report" >&2
+            exit 1
+          fi
+          body="$(mktemp)"
+          {
+            echo "The weekly link check found broken links on the live website."
+            echo
+            echo "If this issue was already open, this run updated it instead of opening a new one."
+            echo
+            echo "Workflow run: ${RUN_URL}"
+            echo
+            cat "$report"
+          } > "$body"
+
+          existing="$(gh issue list --state open --json number,title \
+            | jq -r --arg title "$ISSUE_TITLE" \
+              '.[] | select(.title == $title) | .number' \
+            | head -n 1)"
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --body-file "$body"
+            echo "Updated existing issue #${existing}"
+          else
+            gh issue create --title "$ISSUE_TITLE" --body-file "$body"
+          fi
+
+      - name: Fail the run so a broken link is visible
+        if: steps.lychee.outputs.exit_code != 0
+        run: |
+          echo "Broken links were found. An issue was opened or updated."
+          exit 1
