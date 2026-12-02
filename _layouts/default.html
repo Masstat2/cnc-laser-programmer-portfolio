@@ -77,7 +77,8 @@
     {% include head-custom.html %}
   </head>
   <body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
-    <div class="container-lg px-3 my-5 markdown-body">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <main class="container-lg px-3 my-5 markdown-body">
       <div class="site-header-bar">
         {% if site.title and site.title != page.title %}
         <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
@@ -97,6 +98,7 @@
           <span class="theme-toggle-text">Light</span>
         </button>
       </div>
+      <div id="main-content" tabindex="-1"></div>
 
       {%- comment -%}
         One shared site menu for every page except home. Each page starts with its
@@ -113,7 +115,12 @@
           <a href="{{ "/machines/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🏭</span> Machines</a> &nbsp;·&nbsp;
           <a href="{{ "/resume/" | relative_url }}"><span class="menu-icon" aria-hidden="true">📄</span> Resume</a> &nbsp;·&nbsp;
           <a href="{{ "/how-it-works/" | relative_url }}"><span class="menu-icon" aria-hidden="true">⚙️</span> How It Works</a> &nbsp;·&nbsp;
-          <a href="{{ "/sheet-calculator/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🧮</span> Sheet Calculator</a>
+          <a href="{{ "/sheet-calculator/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🧮</span> Sheet Calculator</a> &nbsp;·&nbsp;
+          <a href="{{ "/tips/" | relative_url }}"><span class="menu-icon" aria-hidden="true">📐</span> Quick Reference</a> &nbsp;·&nbsp;
+          <a href="{{ "/materials/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🧱</span> Materials I Cut</a> &nbsp;·&nbsp;
+          <a href="{{ "/resources/SHOP_WORDS.html" | relative_url }}"><span class="menu-icon" aria-hidden="true">📖</span> Shop Words Explained</a> &nbsp;·&nbsp;
+          <a href="{{ "/resources/HELPFUL_LINKS.html" | relative_url }}"><span class="menu-icon" aria-hidden="true">🔗</span> Helpful Links</a> &nbsp;·&nbsp;
+          <a href="{{ "/resources/GCODE_CHEAT_SHEET.html" | relative_url }}"><span class="menu-icon" aria-hidden="true">📋</span> G-Code Reference</a>
         </p>
       </nav>
       {%- endcapture -%}
@@ -146,7 +153,7 @@
         This site is open source. {% github_edit_link "Improve this page" %}.
       </div>
       {% endif %}
-    </div>
+    </main>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
     <script>anchors.add();</script>
     <!-- GLightbox 3.3.1, MIT License, Copyright 2018 Biati Digital. The CDN file carries the license notice. -->
