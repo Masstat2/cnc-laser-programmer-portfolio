@@ -638,6 +638,56 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
 </figure>
 
 <figure class="photo-tile">
+  <a href="projects/images/galvanized-part-14ga-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/galvanized-part-14ga-dec2-800.webp">
+      <img src="projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="1452" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/galvanized-part-in-sheet-14ga-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/galvanized-part-in-sheet-14ga-dec2-800.webp">
+      <img src="projects/images/galvanized-part-in-sheet-14ga-dec2.jpg" alt="The same 14 gauge galvanized part still in the sheet, on the laser shuttle table." width="1600" height="1064" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>The same 14 gauge galvanized part still in the sheet, on the laser shuttle table.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/galvanized-knockouts-14ga-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/galvanized-knockouts-14ga-dec2-800.webp">
+      <img src="projects/images/galvanized-knockouts-14ga-dec2.jpg" alt="Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer&#x27;s request." width="1600" height="1200" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer&#x27;s request.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/galvanized-plate-holes-14ga-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/galvanized-plate-holes-14ga-dec2-800.webp">
+      <img src="projects/images/galvanized-plate-holes-14ga-dec2.jpg" alt="14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet." width="1600" height="1227" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/galvanized-etch-closeup-14ga-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/galvanized-etch-closeup-14ga-dec2-800.webp">
+      <img src="projects/images/galvanized-etch-closeup-14ga-dec2.jpg" alt="Close-up of the small laser-etched marking on the 14 gauge galvanized plate." width="1143" height="1440" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Close-up of the small laser-etched marking on the 14 gauge galvanized plate.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
   <a href="projects/images/amada-as-lul-3015-table-clearing.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/amada-as-lul-3015-table-clearing-800.webp">
