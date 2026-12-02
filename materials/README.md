@@ -11,17 +11,16 @@ permalink: /materials/
 
 # Materials I Cut
 
-This page lists the metals and thicknesses already shown on this site. The [home page](../) says I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, and galvanized steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. The same range is also stated on [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and my [Resume](../resume/).
+This page lists the metals and thicknesses already shown on this site. The [home page](../) says I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, and galvanized steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. The same range is also stated on [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and my [Resume](../resume/). The grades I cut include 304 stainless steel and 5052 aluminum.
 
 The table below lists only the specific gauges and thicknesses that appear in photo captions, file names, or project write-ups. A gauge-to-thickness chart is on the [Laser Cutting Quick Reference](../tips/) page.
 
 | Material | Gauges/thickness shown on this site | Example photos/pages |
 | --- | --- | --- |
-| HRPO (hot rolled, pickled and oiled steel) | 11 gauge, 12 gauge, and 14 gauge | [Slotted Panel in 11 Gauge HRPO](../projects/slotted-panel/); [12 gauge skeleton](../projects/images/skeleton-12ga-hrpo-800.webp); [14 ga formed channels, curved panels](../projects/) |
-| Stainless steel | 11 gauge, and 3/16 inch plate | [11 ga bottle opener](../projects/#laser-cut-bottle-opener); [Christmas Ornament with Company Logo](../projects/christmas-ornament/) (3/16 inch) |
+| HRPO (hot rolled, pickled and oiled steel) | 11 gauge, 12 gauge, and 14 gauge | [Slotted Panel in 11 Gauge HRPO](../projects/slotted-panel/); [12 gauge skeleton](../projects/images/skeleton-12ga-hrpo-800.webp); [12 gauge slider door latch](../projects/images/slider-door-latch-12ga-800.webp); [14 ga formed channels, curved panels](../projects/) |
+| Stainless steel (grades I cut include 304) | 11 gauge, and 3/16 inch plate | [11 ga bottle opener](../projects/#laser-cut-bottle-opener); [Christmas Ornament with Company Logo](../projects/christmas-ornament/) (3/16 inch) |
 | Galvanized steel | 14 gauge and 16 gauge | [16 gauge strips](../projects/images/galvanized-strips-16ga-800.webp); [14 gauge parts](../gallery/) |
-| Steel (called "12 gauge steel" on the site; the grade is not named) | 12 gauge | [Slider door latch](../projects/images/slider-door-latch-12ga-800.webp) on the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase) |
-| Aluminum | The site says I cut aluminum in the usual range above. No aluminum part photos, and no specific aluminum gauges or thicknesses, are shown on the site yet. | Stated on the [home page](../), [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and [Resume](../resume/) |
+| Aluminum (grades I cut include 5052) | The site says I cut aluminum in the usual range above. No aluminum part photos, and no specific aluminum gauges or thicknesses, are shown on the site yet. | Stated on the [home page](../), [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and [Resume](../resume/) |
 
 The usual range of 22 gauge up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch, is stated on the pages above. The photos on this site show 11, 12, 14, and 16 gauge, plus 3/16 inch stainless plate. There are not yet photos labeled 10 gauge, 22 gauge, 1/8 inch plate, or 1 1/4 inch plate.
 
@@ -45,6 +44,10 @@ Thumbnails below use the smaller photos already on the site. Click a photo to op
 <a href="../projects/images/part-03.jpg"><img src="../projects/images/part-03-800.webp" alt="Large curved panels — 14 ga HRPO" width="280"></a>
 
 14 ga HRPO: [formed channels](../projects/#formed-channels), [formed channels with slots and cutouts](../projects/#formed-channels-with-slots-and-cutouts), and [large curved panels](../projects/#large-curved-panels). Write-ups are on the [projects](../projects/) page.
+
+<a href="../projects/images/slider-door-latch-12ga.jpg"><img src="../projects/images/slider-door-latch-12ga-800.webp" alt="Laser-cut slider door latch part made from 12 gauge HRPO steel, cut on the Amada FO 4020NT" width="280"></a>
+
+Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
 
 ### Stainless steel
 
@@ -70,11 +73,5 @@ Thumbnails below use the smaller photos already on the site. Click a photo to op
 <a href="../projects/images/galvanized-etch-closeup-14ga-dec2.jpg"><img src="../projects/images/galvanized-etch-closeup-14ga-dec2-800.webp" alt="Close-up of the small laser-etched marking on the 14 gauge galvanized plate." width="280"></a>
 
 14 gauge galvanized parts, including photos added on Dec 2, 2026. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
-
-### Steel (grade not named)
-
-<a href="../projects/images/slider-door-latch-12ga.jpg"><img src="../projects/images/slider-door-latch-12ga-800.webp" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="280"></a>
-
-Slider door latch cut from 12 gauge steel on the Amada FO 4020NT. The captions call this "12 gauge steel" and do not name a grade such as HRPO. Also on the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
