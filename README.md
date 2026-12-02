@@ -1,5 +1,5 @@
 <a id="top"></a>
-<aside class="hire-strip" aria-label="Looking for work and contact links">
+<aside class="hire-strip" aria-label="Contact links">
   <div class="hire-strip-text">
     <p class="hire-strip-title">CNC Laser Programmer &amp; Operator</p>
     <p class="hire-strip-sub"><span class="hire-strip-line">at Metalworking Solutions &nbsp;·&nbsp; Chattanooga, Tennessee</span></p>
@@ -138,7 +138,7 @@
 
 At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I do CNC laser programming and I run the lasers, including machines with full automation. I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, and galvanized steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.
 
-CNC Laser Programmer &amp; Operator with 3+ years of CNC experience. I am seeking a CNC Programmer role.
+CNC Laser Programmer &amp; Operator with 3+ years of CNC experience.
 
 Previously, I did CAD/CAM programming and machine setup at Victory Sign Industries, cutting production time by 20% through efficient setups and improving part accuracy by 15%. I also have experience in manual machining, quality control, training new operators, and leading production teams.
 
