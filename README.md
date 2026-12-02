@@ -133,6 +133,15 @@
   <figcaption class="photo-caption">Original decorative drawing — not a real cutting program, and not a photo of parts or equipment.</figcaption>
 </figure>
 
+<a id="whats-new"></a>
+## 🆕 What's New
+
+- **Dec 2, 2026** — New: [Materials I Cut](./materials/) — a chart of the metals and thicknesses shown on this site, with links to the photos
+- **Dec 2, 2026** — New: [Shop Words Explained](./resources/SHOP_WORDS.md) — simple definitions of shop terms used on this site
+- **Dec 2, 2026** — Added 5 new 14 gauge galvanized part photos to the [Gallery](./gallery/) and the [Project Showcase](#project-showcase)
+- **Dec 2, 2026** and **Dec 1, 2026** — Added new guides to [Helpful Links](./resources/HELPFUL_LINKS.md) (3 links on Dec 2, and 5 links on Dec 1)
+- **Nov 30, 2026** — New: [G-Code & M-Code Quick Reference](./resources/GCODE_CHEAT_SHEET.md)
+
 <a id="what-i-do"></a>
 ## 🔧 What I Do
 
@@ -890,6 +899,8 @@ Write-ups for the [Slotted Panel in 11 Gauge HRPO](./projects/slotted-panel/) an
 ## 📚 Resources
 
 - [📐 Laser Cutting Quick Reference](./tips/README.md) — a gauge-to-thickness chart and general programming and nesting tips
+- [🧱 Materials I Cut](./materials/) — the metals and thicknesses shown on this site, with links to the photos
+- [📖 Shop Words Explained](./resources/SHOP_WORDS.md) — simple definitions of shop terms used on this site
 - [🔗 Helpful Links](./resources/HELPFUL_LINKS.md) — free laser cutting, nesting, and safety resources from other sources, with credit to each one
 - [📋 G-Code & M-Code Quick Reference](./resources/GCODE_CHEAT_SHEET.md) — a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual)
 - [📸 Photo Gallery](./gallery/) — every part and machine photo in one place
