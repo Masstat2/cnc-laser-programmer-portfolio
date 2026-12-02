@@ -1,0 +1,5 @@
+# Sites that block automated checkers (403, 429, or LinkedIn's 999)
+# so the weekly link check does not open a false-alarm issue.
+# These pages can still be opened in a browser.
+linkedin\.com
+osha\.gov
