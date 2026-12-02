@@ -91,6 +91,8 @@
   <a href="./how-it-works/"><span class="menu-icon" aria-hidden="true">⚙️</span> How It Works</a> &nbsp;·&nbsp;
   <a href="./sheet-calculator/"><span class="menu-icon" aria-hidden="true">🧮</span> Sheet Calculator</a> &nbsp;·&nbsp;
   <a href="./tips/"><span class="menu-icon" aria-hidden="true">📐</span> Quick Reference</a> &nbsp;·&nbsp;
+  <a href="./materials/"><span class="menu-icon" aria-hidden="true">🧱</span> Materials I Cut</a> &nbsp;·&nbsp;
+  <a href="./resources/SHOP_WORDS.html"><span class="menu-icon" aria-hidden="true">📖</span> Shop Words Explained</a> &nbsp;·&nbsp;
   <a href="./resources/HELPFUL_LINKS.html"><span class="menu-icon" aria-hidden="true">🔗</span> Helpful Links</a> &nbsp;·&nbsp;
   <a href="#contact"><span class="menu-icon" aria-hidden="true">📬</span> Contact</a>
 </p>
@@ -587,9 +589,9 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
   <figcaption class="photo-caption"><em>Output side of the Amada FO 4020NT, with a fresh sheet on the shuttle table.</em></figcaption>
 </figure>
 
-<figure class="photo-tile">
+<figure class="photo-tile video-tile">
   <a href="projects/images/amada-3015-6k-cutting.mp4" title="Play the video (MP4)">
-    <video class="hero-clip" muted autoplay loop playsinline preload="metadata" width="100%" poster="projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
+    <video muted playsinline preload="none" width="100%" poster="projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
       <source src="projects/images/amada-3015-6k-cutting.mp4" type="video/mp4">
     </video>
   </a>
