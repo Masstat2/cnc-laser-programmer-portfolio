@@ -93,6 +93,9 @@ These are free articles and charts from other sources, shared here as links.
 - [The laser cutting process (PDF)](https://static.prd.echannel.linde.com/wcsstore/FI_REN_Industrial_Gas_Store/pdf/FI/Laser_cutting_process_EN_web_tcm634-668992.pdf) - Source: Linde. A free PDF on how the laser, focus, nozzle, and assist gas work together.
 - [Lead-ins and lead-outs](https://www.camdraw.com/en/blog/lead-ins-lead-outs) - Source: CamDRAW. Explains why the cut starts off the finished edge.
 - [Design rules for laser and bent parts](https://mvg-frankfurt.de/en/design-rules) - Source: MVG Frankfurt. A chart of the smallest hole, slot, and part sizes by sheet thickness.
+- [4 ways to a better laser-cut edge](https://www.thefabricator.com/thefabricator/article/lasercutting/4-ways-to-a-better-laser-cut-edge) - Source: The Fabricator. Covers four things that make a cleaner cut edge: the beam, the nozzle, the settings, and the metal itself.
+- [Guide to designing bend reliefs](https://sendcutsend.com/blog/guide-to-designing-bend-reliefs/) - Source: SendCutSend. Explains the small notches at the end of a bend line that keep metal from tearing when it is bent.
+- [Common line cutting](https://lasernest.co.uk/common-line-cutting/) - Source: LaserNest. Shows how two parts that share a straight edge can be cut in one pass, which saves metal and time.
 
 On this site: [G-Code & M-Code Quick Reference](./GCODE_CHEAT_SHEET.md), a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).
 {:.sheet-ref}
