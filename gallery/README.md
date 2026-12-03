@@ -59,7 +59,27 @@ image:
 
 <div class="photo-grid">
 
-<figure class="photo-tile is-new" data-gallery-group="parts" data-metal="cold-rolled">
+<figure class="photo-tile is-wide is-new" data-gallery-group="parts" data-metal="hrpo">
+  <a href="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/hrpo-bar-three-quarter-inch-top-dec2-480.webp 480w, ../projects/images/hrpo-bar-three-quarter-inch-top-dec2-800.webp 800w" sizes="(max-width: 600px) 100vw, 952px">
+      <img src="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" alt="A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser." width="1600" height="573" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser.</em></figcaption>
+</figure>
+
+<figure class="photo-tile is-wide is-new" data-gallery-group="parts" data-metal="hrpo">
+  <a href="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-480.webp 480w, ../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-800.webp 800w" sizes="(max-width: 600px) 100vw, 952px">
+      <img src="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg" alt="Side view of the same 3/4 inch HRPO part, showing the laser-cut edge." width="1600" height="389" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Side view of the same 3/4 inch HRPO part, showing the laser-cut edge.</em></figcaption>
+</figure>
+
+<figure class="photo-tile" data-gallery-group="parts" data-metal="cold-rolled">
   <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-480.webp 480w, ../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -69,7 +89,7 @@ image:
   <figcaption class="photo-caption"><em>1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box.</em></figcaption>
 </figure>
 
-<figure class="photo-tile is-new" data-gallery-group="parts" data-metal="cold-rolled">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="cold-rolled">
   <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-480.webp 480w, ../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -79,7 +99,7 @@ image:
   <figcaption class="photo-caption"><em>Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners.</em></figcaption>
 </figure>
 
-<figure class="photo-tile is-new" data-gallery-group="parts" data-metal="stainless">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="stainless">
   <a href="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/stainless-304-washer-eighth-inch-dec2-480.webp 480w, ../projects/images/stainless-304-washer-eighth-inch-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -89,7 +109,7 @@ image:
   <figcaption class="photo-caption"><em>A 1/8 inch 304 stainless steel washer on a roller table.</em></figcaption>
 </figure>
 
-<figure class="photo-tile is-new" data-gallery-group="parts" data-metal="stainless">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="stainless">
   <a href="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2-480.webp 480w, ../projects/images/stainless-304-washer-sheet-eighth-inch-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -299,6 +319,26 @@ image:
 ## 🏭 Machines
 
 <div class="photo-grid">
+
+<figure class="photo-tile is-wide is-new" data-gallery-group="machines">
+  <a href="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-480.webp 480w, ../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-800.webp 800w, ../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-1600.webp 1600w" sizes="(max-width: 600px) 100vw, 952px">
+      <img src="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop." width="2400" height="850" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop.</em></figcaption>
+</figure>
+
+<figure class="photo-tile is-wide is-new" data-gallery-group="machines">
+  <a href="../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2-480.webp 480w, ../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2-800.webp 800w, ../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2-1600.webp 1600w" sizes="(max-width: 600px) 100vw, 952px">
+      <img src="../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2.jpg" alt="Inside the cutting area of the Amada LCG 3015 AJ 6kW, with the cutting head and a sheet on the pallet." width="2400" height="576" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Inside the cutting area of the Amada LCG 3015 AJ 6kW, with the cutting head and a sheet on the pallet.</em></figcaption>
+</figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
   <a href="../assets/machine-3015-4k.jpg" title="Open the full-size photo">

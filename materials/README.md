@@ -17,13 +17,13 @@ The table below lists only the specific gauges and thicknesses that appear in ph
 
 | Material | Gauges/thickness shown on this site | Example photos/pages |
 | --- | --- | --- |
-| HRPO (hot rolled, pickled and oiled steel) | 11 gauge, 12 gauge, and 14 gauge | [Slotted Panel in 11 Gauge HRPO](../projects/slotted-panel/); [12 gauge skeleton](../projects/images/skeleton-12ga-hrpo-800.webp); [12 gauge slider door latch](../projects/images/slider-door-latch-12ga-800.webp); [14 ga formed channels, curved panels](../projects/) |
+| HRPO (hot rolled, pickled and oiled steel) | 11 gauge, 12 gauge, and 14 gauge. Photos added Dec 2, 2026 also show 3/4 inch HRPO. | [Slotted Panel in 11 Gauge HRPO](../projects/slotted-panel/); [12 gauge skeleton](../projects/images/skeleton-12ga-hrpo-800.webp); [12 gauge slider door latch](../projects/images/slider-door-latch-12ga-800.webp); [14 ga formed channels, curved panels](../projects/); [3/4 inch HRPO part](../projects/images/hrpo-bar-three-quarter-inch-top-dec2-800.webp) |
 | Stainless steel (grades I cut include 304) | 11 gauge, and 3/16 inch plate. Photos added Dec 2, 2026 also show 1/8 inch 304 stainless steel. | [11 ga bottle opener](../projects/#laser-cut-bottle-opener); [Christmas Ornament with Company Logo](../projects/christmas-ornament/) (3/16 inch); [1/8 inch 304 stainless steel washers](../projects/images/stainless-304-washer-eighth-inch-dec2-800.webp) |
 | Galvanized steel | 14 gauge and 16 gauge | [16 gauge strips](../projects/images/galvanized-strips-16ga-800.webp); [14 gauge parts](../gallery/) |
 | Cold rolled steel | 1/4 inch (photos added Dec 2, 2026) | [1/4 inch cold rolled steel plates with slots and chamfered corners](../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp) |
 | Aluminum (grades I cut include 5052) | The site says I cut aluminum in the usual range above. No aluminum part photos, and no specific aluminum gauges or thicknesses, are shown on the site yet. | Stated on the [home page](../), [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and [Resume](../resume/) |
 
-The usual range of 22 gauge up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch, is stated on the pages above. The photos on this site show 11, 12, 14, and 16 gauge, plus 3/16 inch stainless plate. There are not yet photos labeled 10 gauge, 22 gauge, 1/8 inch plate, or 1 1/4 inch plate. Photos added Dec 2, 2026 also show 1/8 inch 304 stainless steel (washers) and 1/4 inch cold rolled steel.
+The usual range of 22 gauge up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch, is stated on the pages above. The photos on this site show 11, 12, 14, and 16 gauge, plus 3/16 inch stainless plate. There are not yet photos labeled 10 gauge, 22 gauge, 1/8 inch plate, or 1 1/4 inch plate. Photos added Dec 2, 2026 also show 1/8 inch 304 stainless steel (washers), 1/4 inch cold rolled steel, and a 3/4 inch HRPO steel part.
 
 ## Photos
 
@@ -49,6 +49,11 @@ Thumbnails below use the smaller photos already on the site. Click a photo to op
 <a href="../projects/images/slider-door-latch-12ga.jpg"><img src="../projects/images/slider-door-latch-12ga-800.webp" alt="Laser-cut slider door latch part made from 12 gauge HRPO steel, cut on the Amada FO 4020NT" width="280"></a>
 
 Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
+
+<a href="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg"><img src="../projects/images/hrpo-bar-three-quarter-inch-top-dec2-800.webp" alt="A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser." width="280" loading="lazy" decoding="async"></a>
+<a href="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg"><img src="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-800.webp" alt="Side view of the same 3/4 inch HRPO part, showing the laser-cut edge." width="280" loading="lazy" decoding="async"></a>
+
+3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser. Photos added Dec 2, 2026. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
 
 ### Stainless steel
 

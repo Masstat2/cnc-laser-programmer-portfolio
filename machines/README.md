@@ -127,12 +127,36 @@ image:
     <span class="machine-label-full">Camfil dust collector that pulls smoke and dust out of the Amada LCG 3015 AJ 6kW laser.</span>
   </div>
   </div>
+  <div class="machine-photos machine-photos-natural">
+    <div class="machine-photo">
+    <a href="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" title="Open the full-size photo">
+      <picture>
+        <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-480.webp 480w, ../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-800.webp 800w, ../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 340px">
+        <img src="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop." width="2400" height="850" loading="lazy" decoding="async">
+      </picture>
+    </a>
+    <button type="button" class="machine-label" aria-expanded="false" aria-label="Amada LCG 3015 AJ 6kW">Amada LCG 3015 AJ 6kW</button>
+    <span class="machine-label-full">Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop.</span>
+  </div>
+    <div class="machine-photo">
+    <a href="../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2.jpg" title="Open the full-size photo">
+      <picture>
+        <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2-480.webp 480w, ../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2-800.webp 800w, ../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2-1600.webp 1600w" sizes="(max-width: 700px) 100vw, 340px">
+        <img src="../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2.jpg" alt="Inside the cutting area of the Amada LCG 3015 AJ 6kW, with the cutting head and a sheet on the pallet." width="2400" height="576" loading="lazy" decoding="async">
+      </picture>
+    </a>
+    <button type="button" class="machine-label" aria-expanded="false" aria-label="Amada LCG 3015 AJ 6kW">Amada LCG 3015 AJ 6kW</button>
+    <span class="machine-label-full">Inside the cutting area of the Amada LCG 3015 AJ 6kW, with the cutting head and a sheet on the pallet.</span>
+  </div>
+  </div>
   <div class="machine-text">
     <p><em>Amada LCG 3015 AJ 6kW laser cutter.</em></p>
     <p><em>Amada 3015 6kW laser cutting.</em></p>
     <p><em>AMNC 3i control on the Amada 3015 6kW laser.</em></p>
     <p><em>Amada X-direction conveyor, which carries scrap and small parts out of the machine.</em></p>
     <p><em>Camfil dust collector that pulls smoke and dust out of the Amada LCG 3015 AJ 6kW laser.</em></p>
+    <p><em>Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop.</em></p>
+    <p><em>Inside the cutting area of the Amada LCG 3015 AJ 6kW, with the cutting head and a sheet on the pallet.</em></p>
   </div>
 </div>
 

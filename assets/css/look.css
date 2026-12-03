@@ -294,3 +294,7 @@ html.search-lock { overflow: hidden; }
   line-height: 1;
   pointer-events: none;
 }
+
+/* ---------- 9. Wide photos (Dec 2): bars and panoramas get a full row so they stay readable, tap opens the full photo ---------- */
+.photo-grid > .photo-tile.is-wide { grid-column: 1 / -1; }
+.markdown-body .photo-tile.is-wide img { height: auto; aspect-ratio: auto; }
