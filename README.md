@@ -138,6 +138,7 @@
 <a id="whats-new"></a>
 ## 🆕 What's New
 
+- **Dec 2, 2026** — Added 4 new photos (1/4 inch cold rolled steel plates and 1/8 inch 304 stainless steel washers) to the [Gallery](./gallery/), the [Project Showcase](#project-showcase) and [Materials I Cut](./materials/)
 - **Dec 2, 2026** — New: [Materials I Cut](./materials/) — a chart of the metals and thicknesses shown on this site, with links to the photos
 - **Dec 2, 2026** — New: [Shop Words Explained](./resources/SHOP_WORDS.md) — simple definitions of shop terms used on this site
 - **Dec 2, 2026** — Added 5 new 14 gauge galvanized part photos to the [Gallery](./gallery/) and the [Project Showcase](#project-showcase)
@@ -455,6 +456,46 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
 
 <div class="photo-grid">
 
+<figure class="photo-tile is-new">
+  <a href="projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-480.webp 480w, projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" alt="1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box." width="1293" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box.</em></figcaption>
+</figure>
+
+<figure class="photo-tile is-new">
+  <a href="projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-480.webp 480w, projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" alt="Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners." width="932" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners.</em></figcaption>
+</figure>
+
+<figure class="photo-tile is-new">
+  <a href="projects/images/stainless-304-washer-eighth-inch-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/stainless-304-washer-eighth-inch-dec2-480.webp 480w, projects/images/stainless-304-washer-eighth-inch-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="projects/images/stainless-304-washer-eighth-inch-dec2.jpg" alt="A 1/8 inch 304 stainless steel washer on a roller table." width="1536" height="1440" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>A 1/8 inch 304 stainless steel washer on a roller table.</em></figcaption>
+</figure>
+
+<figure class="photo-tile is-new">
+  <a href="projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/stainless-304-washer-sheet-eighth-inch-dec2-480.webp 480w, projects/images/stainless-304-washer-sheet-eighth-inch-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" alt="A sheet of 1/8 inch 304 stainless steel washers, still in the sheet." width="1463" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>A sheet of 1/8 inch 304 stainless steel washers, still in the sheet.</em></figcaption>
+</figure>
+
 <figure class="photo-tile">
   <a href="projects/images/slotted-panel.jpg" title="Open the full-size photo">
     <picture>
@@ -648,7 +689,7 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
   <figcaption class="photo-caption"><em>14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background.</em></figcaption>
 </figure>
 
-<figure class="photo-tile is-new">
+<figure class="photo-tile">
   <a href="projects/images/galvanized-part-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/galvanized-part-14ga-dec2-800.webp">
@@ -658,7 +699,7 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
   <figcaption class="photo-caption"><em>Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table.</em></figcaption>
 </figure>
 
-<figure class="photo-tile is-new">
+<figure class="photo-tile">
   <a href="projects/images/galvanized-part-in-sheet-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/galvanized-part-in-sheet-14ga-dec2-800.webp">
@@ -668,7 +709,7 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
   <figcaption class="photo-caption"><em>The same 14 gauge galvanized part still in the sheet, on the laser shuttle table.</em></figcaption>
 </figure>
 
-<figure class="photo-tile is-new">
+<figure class="photo-tile">
   <a href="projects/images/galvanized-knockouts-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/galvanized-knockouts-14ga-dec2-800.webp">
@@ -678,7 +719,7 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
   <figcaption class="photo-caption"><em>Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer&#x27;s request.</em></figcaption>
 </figure>
 
-<figure class="photo-tile is-new">
+<figure class="photo-tile">
   <a href="projects/images/galvanized-plate-holes-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/galvanized-plate-holes-14ga-dec2-800.webp">
@@ -688,7 +729,7 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
   <figcaption class="photo-caption"><em>14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet.</em></figcaption>
 </figure>
 
-<figure class="photo-tile is-new">
+<figure class="photo-tile">
   <a href="projects/images/galvanized-etch-closeup-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/galvanized-etch-closeup-14ga-dec2-800.webp">
