@@ -53,6 +53,7 @@ html[data-theme="light"] .home-hero ~ .container-lg .site-header-bar h1 a { text
 
 /* ---------- 2. Sticky menu ---------- */
 html { scroll-padding-top: 4.25rem; }
+@media (min-width: 701px) { html { scroll-padding-top: 6.5rem; } } /* desktop menu can be 3 lines tall */
 nav:has(> .page-nav),
 nav:has(> .home-nav),
 .home-nav {
