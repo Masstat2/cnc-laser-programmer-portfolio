@@ -138,6 +138,7 @@
 <a id="whats-new"></a>
 ## 🆕 What's New
 
+- **Dec 3, 2026** — Added a photo of the Metalworking Solutions sign to [What I Do](#what-i-do) and the [Gallery](./gallery/)
 - **Dec 2, 2026** — Added 4 new photos (a 3/4 inch HRPO steel part and the Amada LCG 3015 AJ 6kW laser) to the [Gallery](./gallery/), [Machines I Run](./machines/), the [Project Showcase](#project-showcase) and [Materials I Cut](./materials/)
 - **Dec 2, 2026** — Added 4 new photos (1/4 inch cold rolled steel plates and 1/8 inch 304 stainless steel washers) to the [Gallery](./gallery/), the [Project Showcase](#project-showcase) and [Materials I Cut](./materials/)
 - **Dec 2, 2026** — New: [Materials I Cut](./materials/) — a chart of the metals and thicknesses shown on this site, with links to the photos
@@ -150,6 +151,20 @@
 ## 🔧 What I Do
 
 At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I do CNC laser programming and I run the lasers, including machines with full automation. I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, and galvanized steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.
+
+<div class="photo-grid" style="grid-template-columns: minmax(0, 300px);">
+
+<figure class="photo-tile is-new">
+  <a href="projects/images/mws-shop-sign-front-dec3.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/mws-shop-sign-front-dec3-480.webp 480w, projects/images/mws-shop-sign-front-dec3-800.webp 800w" sizes="(max-width: 600px) 80vw, 300px">
+      <img src="projects/images/mws-shop-sign-front-dec3.jpg" alt="The Metalworking Solutions sign on the front of the shop where I work." width="1333" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>The Metalworking Solutions sign on the front of the shop where I work.</em></figcaption>
+</figure>
+
+</div>
 
 CNC Laser Programmer &amp; Operator with 3+ years of CNC experience.
 
