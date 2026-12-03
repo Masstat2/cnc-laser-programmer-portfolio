@@ -18,11 +18,12 @@ The table below lists only the specific gauges and thicknesses that appear in ph
 | Material | Gauges/thickness shown on this site | Example photos/pages |
 | --- | --- | --- |
 | HRPO (hot rolled, pickled and oiled steel) | 11 gauge, 12 gauge, and 14 gauge | [Slotted Panel in 11 Gauge HRPO](../projects/slotted-panel/); [12 gauge skeleton](../projects/images/skeleton-12ga-hrpo-800.webp); [12 gauge slider door latch](../projects/images/slider-door-latch-12ga-800.webp); [14 ga formed channels, curved panels](../projects/) |
-| Stainless steel (grades I cut include 304) | 11 gauge, and 3/16 inch plate | [11 ga bottle opener](../projects/#laser-cut-bottle-opener); [Christmas Ornament with Company Logo](../projects/christmas-ornament/) (3/16 inch) |
+| Stainless steel (grades I cut include 304) | 11 gauge, and 3/16 inch plate. Photos added Dec 2, 2026 also show 1/8 inch 304 stainless steel. | [11 ga bottle opener](../projects/#laser-cut-bottle-opener); [Christmas Ornament with Company Logo](../projects/christmas-ornament/) (3/16 inch); [1/8 inch 304 stainless steel washers](../projects/images/stainless-304-washer-eighth-inch-dec2-800.webp) |
 | Galvanized steel | 14 gauge and 16 gauge | [16 gauge strips](../projects/images/galvanized-strips-16ga-800.webp); [14 gauge parts](../gallery/) |
+| Cold rolled steel | 1/4 inch (photos added Dec 2, 2026) | [1/4 inch cold rolled steel plates with slots and chamfered corners](../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp) |
 | Aluminum (grades I cut include 5052) | The site says I cut aluminum in the usual range above. No aluminum part photos, and no specific aluminum gauges or thicknesses, are shown on the site yet. | Stated on the [home page](../), [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and [Resume](../resume/) |
 
-The usual range of 22 gauge up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch, is stated on the pages above. The photos on this site show 11, 12, 14, and 16 gauge, plus 3/16 inch stainless plate. There are not yet photos labeled 10 gauge, 22 gauge, 1/8 inch plate, or 1 1/4 inch plate.
+The usual range of 22 gauge up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch, is stated on the pages above. The photos on this site show 11, 12, 14, and 16 gauge, plus 3/16 inch stainless plate. There are not yet photos labeled 10 gauge, 22 gauge, 1/8 inch plate, or 1 1/4 inch plate. Photos added Dec 2, 2026 also show 1/8 inch 304 stainless steel (washers) and 1/4 inch cold rolled steel.
 
 ## Photos
 
@@ -59,6 +60,11 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 
 [Christmas Ornament with Company Logo](../projects/christmas-ornament/). Cut from 3/16" stainless steel on the laser, then run through the Costa for a textured finish.
 
+<a href="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg"><img src="../projects/images/stainless-304-washer-eighth-inch-dec2-800.webp" alt="A 1/8 inch 304 stainless steel washer on a roller table." width="280" loading="lazy" decoding="async"></a>
+<a href="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg"><img src="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2-800.webp" alt="A sheet of 1/8 inch 304 stainless steel washers, still in the sheet." width="280" loading="lazy" decoding="async"></a>
+
+1/8 inch 304 stainless steel washers, photos added Dec 2, 2026. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
+
 ### Galvanized steel
 
 <a href="../projects/images/galvanized-strips-16ga.jpg"><img src="../projects/images/galvanized-strips-16ga-800.webp" alt="Strips of 16 gauge galvanized sheet metal cut on the laser" width="280"></a>
@@ -73,5 +79,12 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 <a href="../projects/images/galvanized-etch-closeup-14ga-dec2.jpg"><img src="../projects/images/galvanized-etch-closeup-14ga-dec2-800.webp" alt="Close-up of the small laser-etched marking on the 14 gauge galvanized plate." width="280"></a>
 
 14 gauge galvanized parts, including photos added on Dec 2, 2026. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
+
+### Cold rolled steel
+
+<a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg"><img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp" alt="1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box." width="280" loading="lazy" decoding="async"></a>
+<a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg"><img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-800.webp" alt="Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners." width="280" loading="lazy" decoding="async"></a>
+
+1/4 inch cold rolled steel plates with slots and chamfered corners, photos added Dec 2, 2026. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
