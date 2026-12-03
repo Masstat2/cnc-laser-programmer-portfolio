@@ -648,7 +648,7 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
   <figcaption class="photo-caption"><em>14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background.</em></figcaption>
 </figure>
 
-<figure class="photo-tile">
+<figure class="photo-tile is-new">
   <a href="projects/images/galvanized-part-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/galvanized-part-14ga-dec2-800.webp">
@@ -658,7 +658,7 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
   <figcaption class="photo-caption"><em>Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table.</em></figcaption>
 </figure>
 
-<figure class="photo-tile">
+<figure class="photo-tile is-new">
   <a href="projects/images/galvanized-part-in-sheet-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/galvanized-part-in-sheet-14ga-dec2-800.webp">
@@ -668,7 +668,7 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
   <figcaption class="photo-caption"><em>The same 14 gauge galvanized part still in the sheet, on the laser shuttle table.</em></figcaption>
 </figure>
 
-<figure class="photo-tile">
+<figure class="photo-tile is-new">
   <a href="projects/images/galvanized-knockouts-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/galvanized-knockouts-14ga-dec2-800.webp">
@@ -678,7 +678,7 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
   <figcaption class="photo-caption"><em>Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer&#x27;s request.</em></figcaption>
 </figure>
 
-<figure class="photo-tile">
+<figure class="photo-tile is-new">
   <a href="projects/images/galvanized-plate-holes-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/galvanized-plate-holes-14ga-dec2-800.webp">
@@ -688,7 +688,7 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
   <figcaption class="photo-caption"><em>14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet.</em></figcaption>
 </figure>
 
-<figure class="photo-tile">
+<figure class="photo-tile is-new">
   <a href="projects/images/galvanized-etch-closeup-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/galvanized-etch-closeup-14ga-dec2-800.webp">
