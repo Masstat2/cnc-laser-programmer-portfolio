@@ -79,6 +79,16 @@ image:
   <figcaption class="photo-caption"><em>Side view of the same 3/4 inch HRPO part, showing the laser-cut edge.</em></figcaption>
 </figure>
 
+<figure class="photo-tile is-new" data-gallery-group="parts">
+  <a href="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, ../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></figcaption>
+</figure>
+
 <figure class="photo-tile" data-gallery-group="parts" data-metal="cold-rolled">
   <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" title="Open the full-size photo">
     <picture>
