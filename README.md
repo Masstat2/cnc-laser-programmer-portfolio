@@ -138,6 +138,7 @@
 <a id="whats-new"></a>
 ## 🆕 What's New
 
+- **Dec 3, 2026** — Added a photo of finished sheet metal parts, wrapped and stacked on a pallet, ready to ship, to the [Gallery](./gallery/) and the [Project Showcase](#project-showcase). [How a Laser Job Runs](./how-it-works/) now has seven steps (drawing, nest, cut, skeleton, tower, check, and ready to ship) on its page and on the home page
 - **Dec 3, 2026** — Added a photo of the Metalworking Solutions sign to [What I Do](#what-i-do) and the [Gallery](./gallery/)
 - **Dec 2, 2026** — Added 4 new photos (a 3/4 inch HRPO steel part and the Amada LCG 3015 AJ 6kW laser) to the [Gallery](./gallery/), [Machines I Run](./machines/), the [Project Showcase](#project-showcase) and [Materials I Cut](./materials/)
 - **Dec 2, 2026** — Added 4 new photos (1/4 inch cold rolled steel plates and 1/8 inch 304 stainless steel washers) to the [Gallery](./gallery/), the [Project Showcase](#project-showcase) and [Materials I Cut](./materials/)
@@ -423,6 +424,11 @@ The links below go to official Amada pages so you can see the equipment. I have 
 
 <div class="job-strip">
 
+<figure class="job-strip-item job-strip-text">
+  <a href="how-it-works/#the-drawing" title="See this step on How a Laser Job Runs"><span class="job-strip-box" aria-hidden="true">1</span></a>
+  <figcaption class="photo-caption"><strong>The drawing</strong><br><em>A laser job starts from the drawing of the part. The nest is lined up with the print or the forming plan.</em></figcaption>
+</figure>
+
 <figure class="job-strip-item">
   <a href="projects/images/nest-printout.jpg" title="Open the full-size photo">
     <picture>
@@ -454,13 +460,42 @@ The links below go to official Amada pages so you can see the equipment. I have 
 </figure>
 
 <figure class="job-strip-item">
+  <a href="assets/tower-as-lul.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="assets/tower-as-lul-800.webp">
+      <img src="assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 tower automation (photo I took at work)" width="1600" height="1200" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><strong>The tower</strong><br><em>Amada AS LUL 3015 tower automation (photo I took at work)</em></figcaption>
+</figure>
+
+<figure class="job-strip-item job-strip-text">
+  <a href="how-it-works/#the-check" title="See this step on How a Laser Job Runs"><span class="job-strip-box" aria-hidden="true">6</span></a>
+  <figcaption class="photo-caption"><strong>The check</strong><br><em>Checking is part of the job. Quality control is one of my skills.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
+      <img src="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><strong>Ready to ship</strong><br><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></figcaption>
+</figure>
+
+</div>
+
+<div class="job-strip job-strip-extra">
+
+<figure class="job-strip-item">
   <a href="projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/slider-door-latch-12ga-800.webp">
       <img src="projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="1448" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><strong>finished parts</strong><br><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></figcaption>
+  <figcaption class="photo-caption"><strong>Finished part</strong><br><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></figcaption>
 </figure>
 
 </div>
@@ -490,6 +525,16 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
     </picture>
   </a>
   <figcaption class="photo-caption"><em>Side view of the same 3/4 inch HRPO part, showing the laser-cut edge.</em></figcaption>
+</figure>
+
+<figure class="photo-tile is-new">
+  <a href="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></figcaption>
 </figure>
 
 <figure class="photo-tile">
