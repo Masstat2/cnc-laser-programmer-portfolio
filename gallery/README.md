@@ -340,6 +340,16 @@ image:
   <figcaption class="photo-caption"><em>Inside the cutting area of the Amada LCG 3015 AJ 6kW, with the cutting head and a sheet on the pallet.</em></figcaption>
 </figure>
 
+<figure class="photo-tile is-new" data-gallery-group="shop">
+  <a href="../projects/images/mws-shop-sign-front-dec3.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/mws-shop-sign-front-dec3-480.webp 480w, ../projects/images/mws-shop-sign-front-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="../projects/images/mws-shop-sign-front-dec3.jpg" alt="The Metalworking Solutions sign on the front of the shop where I work." width="1333" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>The Metalworking Solutions sign on the front of the shop where I work.</em></figcaption>
+</figure>
+
 <figure class="photo-tile" data-gallery-group="machines">
   <a href="../assets/machine-3015-4k.jpg" title="Open the full-size photo">
     <picture>
