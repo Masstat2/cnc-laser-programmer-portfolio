@@ -1,0 +1,10 @@
+{%- comment -%}
+  "New look" upgrades (Dec 2): head part. Loads look.css and, on the home page only,
+  preloads the big machine photo so it paints early. Phones get a smaller crop of
+  the same photo (machine-3015-hero-mobile.webp, cut from machine-3015-4k.jpg).
+{%- endcomment -%}
+{%- if page.url == '/' or page.url == '/index.html' %}
+<link rel="preload" as="image" type="image/webp" media="(max-width: 700px)" href="{{ "/assets/machine-3015-hero-mobile.webp" | relative_url }}" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" media="(min-width: 701px)" href="{{ "/assets/machine-3015-4k.webp" | relative_url }}" fetchpriority="high">
+{%- endif %}
+<link rel="stylesheet" href="{{ "/assets/css/look.css?v=" | append: site.github.build_revision | relative_url }}">

@@ -45,6 +45,12 @@ image:
     <button type="button" data-filter="machines" aria-pressed="false">Machines</button>
     <button type="button" data-filter="shop" aria-pressed="false">Shop equipment</button>
   </div>
+  <div role="group" aria-label="Filter photos by metal">
+    <span class="filter-label" aria-hidden="true">Metal:</span>
+    <button type="button" data-filter="galvanized" aria-pressed="false">Galvanized</button>
+    <button type="button" data-filter="stainless" aria-pressed="false">Stainless</button>
+    <button type="button" data-filter="hrpo" aria-pressed="false">HRPO</button>
+  </div>
 </div>
 
 <a id="parts"></a>
@@ -52,7 +58,7 @@ image:
 
 <div class="photo-grid">
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="hrpo">
   <a href="../projects/images/slotted-panel-on-sheet.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/slotted-panel-on-sheet-480.webp 480w, ../projects/images/slotted-panel-on-sheet-800.webp 800w, ../projects/images/slotted-panel-on-sheet.webp 1517w" sizes="(max-width: 600px) 50vw, 320px">
@@ -62,7 +68,7 @@ image:
   <figcaption class="photo-caption"><em>Slotted Panel in 11 Gauge HRPO</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="hrpo">
   <a href="../projects/images/slotted-panel.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/slotted-panel-480.webp 480w, ../projects/images/slotted-panel-800.webp 800w, ../projects/images/slotted-panel.webp 997w" sizes="(max-width: 600px) 50vw, 320px">
@@ -72,7 +78,7 @@ image:
   <figcaption class="photo-caption"><em>Slotted Panel in 11 Gauge HRPO</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="hrpo">
   <a href="../projects/images/slotted-panel-engraving.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/slotted-panel-engraving-480.webp 480w, ../projects/images/slotted-panel-engraving-800.webp 800w, ../projects/images/slotted-panel-engraving.webp 1536w" sizes="(max-width: 600px) 50vw, 320px">
@@ -82,7 +88,7 @@ image:
   <figcaption class="photo-caption"><em>Slotted Panel in 11 Gauge HRPO</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="stainless">
   <a href="../projects/images/into-the-storm-ornament.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/into-the-storm-ornament-480.webp 480w, ../projects/images/into-the-storm-ornament-800.webp 800w, ../projects/images/into-the-storm-ornament.webp 1075w" sizes="(max-width: 600px) 50vw, 320px">
@@ -92,7 +98,7 @@ image:
   <figcaption class="photo-caption"><em>Christmas Ornament with Company Logo</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="hrpo">
   <a href="../projects/images/part-01.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/part-01-480.webp 480w, ../projects/images/part-01-800.webp 800w, ../projects/images/part-01.webp 1600w" sizes="(max-width: 600px) 50vw, 320px">
@@ -102,7 +108,7 @@ image:
   <figcaption class="photo-caption"><em>Formed channels — 14 ga HRPO</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="hrpo">
   <a href="../projects/images/part-02.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/part-02-480.webp 480w, ../projects/images/part-02-800.webp 800w, ../projects/images/part-02.webp 1200w" sizes="(max-width: 600px) 50vw, 320px">
@@ -112,7 +118,7 @@ image:
   <figcaption class="photo-caption"><em>Formed channels with slots and cutouts — 14 ga HRPO</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="hrpo">
   <a href="../projects/images/part-03.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/part-03-480.webp 480w, ../projects/images/part-03-800.webp 800w, ../projects/images/part-03.webp 1600w" sizes="(max-width: 600px) 50vw, 320px">
@@ -122,7 +128,7 @@ image:
   <figcaption class="photo-caption"><em>Large curved panels — 14 ga HRPO</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="stainless">
   <a href="../projects/images/part-04.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/part-04-480.webp 480w, ../projects/images/part-04-800.webp 800w, ../projects/images/part-04.webp 1031w" sizes="(max-width: 600px) 50vw, 320px">
@@ -132,7 +138,7 @@ image:
   <figcaption class="photo-caption"><em>Laser-cut bottle opener — 11 ga stainless steel</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="hrpo">
   <a href="../projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/skeleton-12ga-hrpo-480.webp 480w, ../projects/images/skeleton-12ga-hrpo-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -152,7 +158,7 @@ image:
   <figcaption class="photo-caption"><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-strips-16ga.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-strips-16ga-480.webp 480w, ../projects/images/galvanized-strips-16ga-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -162,7 +168,7 @@ image:
   <figcaption class="photo-caption"><em>16 gauge galvanized strips cut on the laser.</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-plate-14ga.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-plate-14ga-480.webp 480w, ../projects/images/galvanized-plate-14ga-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -172,7 +178,7 @@ image:
   <figcaption class="photo-caption"><em>14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background.</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile is-new" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-part-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-part-14ga-dec2-480.webp 480w, ../projects/images/galvanized-part-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -182,7 +188,7 @@ image:
   <figcaption class="photo-caption"><em>Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table.</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile is-new" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-part-in-sheet-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-part-in-sheet-14ga-dec2-480.webp 480w, ../projects/images/galvanized-part-in-sheet-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -192,7 +198,7 @@ image:
   <figcaption class="photo-caption"><em>The same 14 gauge galvanized part still in the sheet, on the laser shuttle table.</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile is-new" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-knockouts-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-knockouts-14ga-dec2-480.webp 480w, ../projects/images/galvanized-knockouts-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -202,7 +208,7 @@ image:
   <figcaption class="photo-caption"><em>Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer&#x27;s request.</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile is-new" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-plate-holes-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-plate-holes-14ga-dec2-480.webp 480w, ../projects/images/galvanized-plate-holes-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -212,7 +218,7 @@ image:
   <figcaption class="photo-caption"><em>14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet.</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts">
+<figure class="photo-tile is-new" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-etch-closeup-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-etch-closeup-14ga-dec2-480.webp 480w, ../projects/images/galvanized-etch-closeup-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
@@ -463,9 +469,9 @@ image:
   <figcaption class="photo-caption"><em>Amada AMS 4020 CL automation with its ROS table.</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="machines">
+<figure class="photo-tile video-tile" data-gallery-group="machines">
   <a href="../projects/images/amada-3015-6k-cutting.mp4" title="Play the video (MP4)">
-    <video class="hero-clip" muted autoplay loop playsinline preload="metadata" width="100%" poster="../projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
+    <video muted playsinline preload="none" width="100%" poster="../projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
       <source src="../projects/images/amada-3015-6k-cutting.mp4" type="video/mp4">
     </video>
   </a>

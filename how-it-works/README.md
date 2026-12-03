@@ -115,9 +115,9 @@ image:
       </a>
       <figcaption class="photo-caption"><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></figcaption>
     </figure>
-    <figure class="photo-tile">
+    <figure class="photo-tile video-tile">
       <a href="../projects/images/amada-3015-6k-cutting.mp4" title="Play the video (MP4)">
-        <video class="hero-clip" muted autoplay loop playsinline preload="metadata" width="100%" poster="../projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
+        <video muted playsinline preload="none" width="100%" poster="../projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
           <source src="../projects/images/amada-3015-6k-cutting.mp4" type="video/mp4">
         </video>
       </a>

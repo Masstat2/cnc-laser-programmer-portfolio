@@ -1,0 +1,31 @@
+{%- comment -%}
+  "New look" upgrades (Dec 2): end-of-body part.
+  - Home hero photo (decorative, sits behind the top of the page; see look.css .home-hero)
+  - Search dialog (opened by the Search button or Ctrl+K / Cmd+K)
+  - look.js (back-to-top arrow) and search.js (search dialog)
+  Nothing here needs an outside service.
+{%- endcomment -%}
+{%- if page.url == '/' or page.url == '/index.html' %}
+<div class="home-hero" aria-hidden="true">
+  <picture>
+    <source type="image/webp" media="(max-width: 700px)" srcset="{{ "/assets/machine-3015-hero-mobile.webp" | relative_url }}">
+    <source type="image/webp" srcset="{{ "/assets/machine-3015-4k.webp" | relative_url }}">
+    <img src="{{ "/assets/machine-3015-4k.jpg" | relative_url }}" alt="" width="1600" height="688" fetchpriority="high" decoding="async">
+  </picture>
+</div>
+{%- endif %}
+<div class="site-search" id="site-search" role="dialog" aria-modal="true" aria-labelledby="site-search-title" hidden>
+  <div class="site-search-box">
+    <div class="site-search-head">
+      <div id="site-search-title" class="site-search-title" role="heading" aria-level="2">Search this site</div>
+      <button type="button" class="site-search-close" aria-label="Close search">&times;</button>
+    </div>
+    <label class="site-search-label" for="site-search-input">Type a word, like resume, galvanized or lasers</label>
+    <input type="search" id="site-search-input" class="site-search-input" autocomplete="off" spellcheck="false" aria-controls="site-search-results" aria-autocomplete="list">
+    <ul class="site-search-results" id="site-search-results" role="listbox" aria-label="Search results"></ul>
+    <p class="site-search-status" id="site-search-status" role="status" aria-live="polite"></p>
+    <p class="site-search-hint">↑ ↓ to choose, Enter to open, Esc to close</p>
+  </div>
+</div>
+<script src="{{ "/assets/js/look.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
+<script src="{{ "/assets/js/search.js?v=" | append: site.github.build_revision | relative_url }}" data-index="{{ "/search.json" | relative_url }}" defer></script>

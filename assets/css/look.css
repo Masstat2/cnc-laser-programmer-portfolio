@@ -1,0 +1,295 @@
+/* "New look" upgrades (Dec 2): original CSS written for this site.
+   Kept in its own file so it is easy to find, change or remove.
+   Uses the color variables from style.scss, so dark and light themes both work.
+   Sections: 1 home hero photo, 2 sticky menu, 3 back-to-top, 4 NEW tag,
+             5 metal filter row, 6 search button and dialog. */
+
+/* ---------- 1. Home hero photo (big, darkened, behind the top of the home page) ---------- */
+body { position: relative; }
+.container-lg { position: relative; z-index: 1; }
+.home-hero {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 460px;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  /* fade out at the bottom so there is no hard edge */
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 55%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 55%, transparent 100%);
+}
+.home-hero picture { display: block; width: 100%; height: 100%; }
+.home-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 62%;
+  filter: brightness(0.78) saturate(0.95);
+}
+/* extra dark layer: strongest where the name and title sit, so text stays easy to read */
+.home-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(10, 12, 15, 0.72) 0%, rgba(10, 12, 15, 0.45) 45%, rgba(10, 12, 15, 0.2) 100%),
+    linear-gradient(180deg, rgba(10, 12, 15, 0.35) 0%, rgba(10, 12, 15, 0) 60%);
+}
+@media (max-width: 700px) {
+  .home-hero { height: 420px; }
+  .home-hero img { object-position: 24% 50%; }
+}
+/* light theme: a pale wash instead of a dark one, so the dark text stays readable */
+html[data-theme="light"] .home-hero img { filter: saturate(0.6); opacity: 0.45; }
+html[data-theme="light"] .home-hero::after {
+  background: linear-gradient(180deg, rgba(243, 239, 230, 0.55), rgba(243, 239, 230, 0.35) 60%, rgba(243, 239, 230, 0.6));
+}
+/* keep the title text crisp on top of the photo */
+.home-hero ~ .container-lg .site-header-bar h1 a { text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+html[data-theme="light"] .home-hero ~ .container-lg .site-header-bar h1 a { text-shadow: none; }
+
+/* ---------- 2. Sticky menu ---------- */
+html { scroll-padding-top: 4.25rem; }
+nav:has(> .page-nav),
+nav:has(> .home-nav),
+.home-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  margin-left: -8px;
+  margin-right: -8px;
+  padding: 0.4rem 8px 0.1rem;
+  background: color-mix(in srgb, var(--steel-night) 92%, transparent);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--steel-hairline);
+}
+nav:has(> .page-nav) .page-nav,
+nav:has(> .home-nav) .home-nav { margin-bottom: 0.35rem; }
+.markdown-body .home-nav { margin-bottom: 1rem; }
+@media (max-width: 700px) {
+  /* phones: one scrollable line, so the menu does not cover half the screen */
+  nav:has(> .page-nav) .page-nav,
+  .home-nav {
+    white-space: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    text-align: left;
+    padding-bottom: 0.3rem;
+    -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent);
+    mask-image: linear-gradient(90deg, #000 88%, transparent);
+  }
+  nav:has(> .page-nav) .page-nav::-webkit-scrollbar,
+  .home-nav::-webkit-scrollbar { display: none; }
+  .home-nav { margin-bottom: 0.75rem; }
+  nav:has(> .page-nav) .page-nav a,
+  .home-nav a { display: inline-block; padding: 0.55rem 0.2rem; }
+}
+
+/* ---------- 3. Back-to-top arrow ---------- */
+.back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 60;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #12151a;
+  border-radius: 50%;
+  background: #ff8a00;
+  color: #12151a;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+  transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.15s ease;
+}
+.back-to-top[hidden] { display: none; }
+.back-to-top:hover { background: #ffb000; }
+.back-to-top:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; box-shadow: 0 0 0 6px #12151a; }
+.back-to-top svg { display: block; }
+@media (prefers-reduced-motion: reduce) {
+  .back-to-top { transition: none; }
+  html { scroll-behavior: auto !important; }
+}
+
+/* ---------- 4. NEW corner tag (add class "is-new" to a photo-tile; remove it to move the tag) ---------- */
+.photo-tile.is-new { position: relative; }
+.photo-tile.is-new::after {
+  content: "NEW";
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 2;
+  padding: 3px 9px 4px;
+  border-radius: 0 0 0 8px;
+  background: #ff8a00;
+  color: #12151a;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
+/* ---------- 5. Metal filter row (second group inside .gallery-filters) ---------- */
+.gallery-filters .filter-label {
+  color: var(--muted-bright);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.gallery-filters [role="group"] + [role="group"] {
+  padding-left: 12px;
+  border-left: 1px solid var(--steel-edge);
+}
+@media (max-width: 700px) {
+  .gallery-filters [role="group"] + [role="group"] {
+    padding-left: 0;
+    border-left: 0;
+    flex-basis: 100%;
+  }
+}
+
+/* ---------- 6. Search button and dialog ---------- */
+.site-header-bar .search-open { margin-left: auto; }
+.search-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 12px;
+  justify-content: center;
+  border: 1px solid var(--steel-edge);
+  border-radius: 999px;
+  background: var(--steel-plate);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.search-open:hover { border-color: var(--ember); }
+.search-open:focus-visible { outline: 2px solid #ffb000; outline-offset: 2px; }
+.search-open kbd {
+  padding: 1px 6px;
+  border: 1px solid var(--steel-edge);
+  border-radius: 4px;
+  color: var(--muted-bright);
+  font: inherit;
+  font-size: 0.72rem;
+}
+@media (max-width: 700px) {
+  .search-open .search-open-text,
+  .search-open kbd { display: none; }
+}
+@media (hover: none) { .search-open kbd { display: none; } }
+
+html.search-lock { overflow: hidden; }
+.site-search[hidden] { display: none; }
+.site-search {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 8vh 12px 12px;
+  background: rgba(0, 0, 0, 0.72);
+}
+.site-search-box {
+  width: 100%;
+  max-width: 600px;
+  max-height: 84vh;
+  overflow: auto;
+  padding: 16px 18px 12px;
+  background: var(--steel-plate);
+  color: var(--text);
+  border: 1px solid var(--steel-edge);
+  border-top: 3px solid var(--ember);
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+.site-search-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.site-search .site-search-title {
+  margin: 0;
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 700;
+  border: 0;
+  padding: 0;
+}
+.site-search-close {
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--steel-edge);
+  border-radius: 6px;
+  background: var(--steel-ridge);
+  color: var(--text);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.site-search-close:focus-visible,
+.site-search-input:focus { outline: 2px solid #ffb000; outline-offset: 2px; }
+.site-search-label { display: block; margin: 4px 0 6px; color: var(--muted-bright); font-size: 0.85rem; }
+.site-search-input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  padding: 8px 12px;
+  border: 1px solid var(--steel-edge);
+  border-radius: 6px;
+  background: var(--steel-night);
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+}
+.site-search-results { list-style: none; margin: 10px 0 0; padding: 0; }
+.site-search-results li { margin: 0; padding: 0; }
+.site-search .site-search-results a {
+  display: block;
+  padding: 9px 10px;
+  border-radius: 6px;
+  color: var(--text);
+  text-decoration: none;
+}
+.site-search-results li[aria-selected="true"] a,
+.site-search .site-search-results a:hover {
+  background: var(--steel-ridge);
+  box-shadow: inset 3px 0 0 var(--ember);
+}
+.site-search-r-title { display: block; font-weight: 600; }
+.site-search-r-sub { display: block; color: var(--muted-bright); font-size: 0.82rem; line-height: 1.35; }
+.site-search-status { margin: 8px 2px 0; min-height: 1.2em; color: var(--muted-bright); font-size: 0.85rem; }
+.site-search-hint { margin: 4px 2px 0; color: var(--muted); font-size: 0.75rem; }
+@media (hover: none) { .site-search-hint { display: none; } }
+
+/* Keep Search and the theme toggle together on the right side of the header bar. */
+.site-header-bar .search-open ~ .theme-toggle { margin-left: 0; }
+
+/* ---------- 7. Video tiles on Machines: same poster + "Play" pill the quick-fixes PR gave the home and
+   Gallery tiles (.photo-tile.video-tile). Machines uses a plain link, so it gets its own class. ---------- */
+.machine-photos a.video-link { position: relative; }
+.machine-photos a.video-link::after {
+  content: "\25B6  Play";
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 6px 12px;
+  background: rgba(0, 0, 0, 0.72);
+  color: #fff;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
