@@ -19,7 +19,14 @@
   var active = -1;
   var shown = [];
 
-  function norm(s) { return String(s || '').toLowerCase(); }
+  /* Lower-case, drop apostrophes and quotes (straight or curly) and turn other punctuation into
+     spaces, so "whats new", "what's new" and "what\u2019s new" all match, and "g-code" matches "G-Code". */
+  function norm(s) {
+    return String(s || '').toLowerCase()
+      .replace(/[\u0027\u2018\u2019\u201A\u201B\u0060\u00B4\u0022\u201C\u201D\u201E]/g, '')
+      .replace(/[\u2010-\u2015&\/_.,:;!?()\[\]{}\-]+/g, ' ')
+      .replace(/\s+/g, ' ');
+  }
   /* Drop emoji and symbols from headings so "Lasers" matches a heading written "🔆 Lasers". */
   function clean(s) { return String(s || '').replace(/[^\u0000-\u024F\u2010-\u2015]/g, '').replace(/\s+/g, ' ').trim(); }
 
@@ -140,8 +147,33 @@
     if (dialog.hidden) return;
     dialog.hidden = true;
     document.documentElement.classList.remove('search-lock');
-    if (opener && opener.focus && document.contains(opener)) opener.focus();
+    if (opener && opener.focus && document.contains(opener)) opener.focus({ preventScroll: true });
     opener = null;
+  }
+
+  /* Open a result. Another page: just go there. Same page: close the box like Esc does, then
+     jump to the heading (the page's scroll-padding keeps it below the sticky menu). */
+  function go(url) {
+    var dest;
+    try { dest = new URL(url, window.location.href); } catch (e) { window.location.href = url; return; }
+    var same = dest.origin === window.location.origin &&
+      dest.pathname.replace(/index\.html$/, '') === window.location.pathname.replace(/index\.html$/, '');
+    if (!same) { window.location.href = dest.href; return; }
+    var from = opener;
+    close();
+    var id = decodeURIComponent(dest.hash.replace(/^#/, ''));
+    var target = id ? document.getElementById(id) : null;
+    if (target) {
+      if (window.history && history.pushState) history.pushState(null, '', dest.hash);
+      target.scrollIntoView({ block: 'start', behavior: 'auto' });
+      if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+      target.focus({ preventScroll: true });
+    } else if (id) {
+      window.location.hash = dest.hash;
+    } else {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      if (from && from.focus) from.focus({ preventScroll: true });
+    }
   }
 
   input.addEventListener('input', search);
@@ -158,7 +190,7 @@
       return;
     }
     if (ev.key === 'Enter' && ev.target === input) {
-      if (active > -1 && shown[active]) { ev.preventDefault(); window.location.href = shown[active].url; }
+      if (active > -1 && shown[active]) { ev.preventDefault(); go(shown[active].url); }
       return;
     }
     if (ev.key === 'Tab') {
@@ -175,7 +207,13 @@
 
   dialog.addEventListener('mousedown', function (ev) { if (ev.target === dialog) close(); });
   closeBtn.addEventListener('click', close);
-  list.addEventListener('click', function () { document.documentElement.classList.remove('search-lock'); });
+  list.addEventListener('click', function (ev) {
+    var a = ev.target.closest ? ev.target.closest('a') : null;
+    if (!a) return;
+    if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button === 1) { return; }
+    ev.preventDefault();
+    go(a.getAttribute('href'));
+  });
 
   document.addEventListener('site-search:open', function (ev) { open(ev.detail && ev.detail.opener); });
   document.addEventListener('keydown', function (ev) {
