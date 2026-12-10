@@ -61,7 +61,7 @@ M98 and M99 are covered in the LinuxCNC M-code and O-code documentation as Fanuc
 
 ## Sources
 
-- Kramer, Thomas R., Frederick M. Proctor, and Elena Messina. *The NIST RS274NGC Interpreter - Version 3*. NISTIR 6556. National Institute of Standards and Technology, August 2000. [Publication page](https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3). [PDF](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=823374).
+- Kramer, Thomas R., Frederick M. Proctor, and Elena Messina. *The NIST RS274NGC Interpreter - Version 3*. NISTIR 6556. National Institute of Standards and Technology, August 2000. [Publication page](https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3).
 - LinuxCNC. *G-Codes*. [https://linuxcnc.org/docs/html/gcode/g-code.html](https://linuxcnc.org/docs/html/gcode/g-code.html).
 - LinuxCNC. *M-Codes*. [https://linuxcnc.org/docs/html/gcode/m-code.html](https://linuxcnc.org/docs/html/gcode/m-code.html).
 - LinuxCNC. *O-Codes*, section "Fanuc-Style Numbered Programs" (for M98 and M99). [https://linuxcnc.org/docs/html/gcode/o-code.html#ocode:fanuc-style-programs](https://linuxcnc.org/docs/html/gcode/o-code.html#ocode:fanuc-style-programs).
