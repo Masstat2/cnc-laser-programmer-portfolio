@@ -1,7 +1,6 @@
 ---
-title: "Resume"
-description: "I am a CNC Laser Programmer and Operator with 3+ years of CNC experience."
-permalink: /resume/
+title: "Helpful Links"
+description: "Free resources I find useful for laser cutting, nesting, and shop safety"
 ---
 
 <a id="top"></a>
@@ -9,196 +8,101 @@ permalink: /resume/
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">
 </p>
 
-<h1 align="center">📄 Resume</h1>
+<h1 align="center">🔗 Helpful Links</h1>
 
-<p align="center">I am a CNC Laser Programmer and Operator with 3+ years of CNC experience. I currently do CNC laser programming and run the lasers at Metalworking Solutions, in a precision metal fabrication shop. You can also download the full PDF.</p>
+<p align="center"><strong>Free resources I find useful for laser cutting, nesting, and shop safety</strong></p>
 
 <p align="center">
-  <a class="btn-resume" href="Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
+  <img alt="Machines and Automation" title="Machines and Automation" src="https://img.shields.io/badge/Machines-Automation-e8edf2?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Nesting" title="Nesting" src="https://img.shields.io/badge/Nesting-Layout_Tips-ff8a00?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Safety" title="Safety" src="https://img.shields.io/badge/Safety-First-8a9ba8?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Free Files to Cut" title="Free Files to Cut" src="https://img.shields.io/badge/Free_Files-To_Cut-8a9ba8?style=for-the-badge&labelColor=1c1f24">
 </p>
 
-<figure class="stock-photo stock-banner">
-  <picture>
-    <source type="image/webp" srcset="../assets/stock/stock-perforated-metal-closeup-800.webp 800w, ../assets/stock/stock-perforated-metal-closeup.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px">
-    <img src="../assets/stock/stock-perforated-metal-closeup.jpg" alt="Stock photo: close-up of perforated metal" width="1600" height="500">
-  </picture>
-  <span class="stock-tag" aria-hidden="true">Stock photo</span>
-  <figcaption class="stock-credit">Stock photo: close-up of perforated metal. <a href="https://www.pexels.com/photo/close-up-photo-of-a-metal-2798152/">Photo by Brett Sayles on Pexels</a></figcaption>
-</figure>
+<p align="center"><em>All content belongs to the original sources credited below. These are just links.</em></p>
 
 <p align="center">
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
 </p>
 
-<div class="resume-head">
-  <p class="resume-name">JASON VINES</p>
-  <p class="resume-contact">Fairview, Georgia &nbsp;·&nbsp; <a href="mailto:masstat.jv@gmail.com">masstat.jv@gmail.com</a> &nbsp;·&nbsp; GitHub: <a href="https://github.com/Masstat2">github.com/Masstat2</a> &nbsp;·&nbsp; LinkedIn: <a href="https://www.linkedin.com/in/jason-vines-cnc/">linkedin.com/in/jason-vines-cnc</a></p>
-  <p class="resume-contact"><a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/">Portfolio website</a></p>
-</div>
+## 🏭 Machines and Automation
 
-<a id="professional-summary"></a>
-## 👤 Professional Summary
+| 📄 Resource | 🏷️ Source | 💡 Why it's useful |
+|---|---|---|
+| [AS LUL 3015 Automatic Storage with Load and Unload Functions (PDF brochure)](https://www.amada.eu/fileadmin/Repository/Products/Brochures/ASLUL_3015_2pages_2021_EN.pdf) | <img alt="AMADA EUROPE" title="AMADA EUROPE" src="https://img.shields.io/badge/AMADA-EUROPE-e8edf2?style=flat-square&labelColor=1c1f24"> | Overview of the Amada AS LUL 3015 tower that loads raw sheets and unloads finished sheets. |
+| [Laser Cutting Systems](https://www.amada.com/america/laser-cutting-systems) | Source: Amada America. | Amada's own page listing the laser cutting machines it makes. |
 
-<div class="resume-block">
-  <p>CNC Laser Programmer &amp; Operator with 3+ years of CNC experience. Currently handle CNC laser programming at Metalworking Solutions. Previously did CAD/CAM programming and machine setup at Victory Sign Industries, cutting production time by 20% through efficient setups and improving part accuracy by 15%. Also experienced in manual machining, quality control, training new operators, and leading production teams.</p>
-</div>
+## 🧩 Nesting
 
-<a id="skills"></a>
-## 🛠️ Skills
+| 📄 Resource | 🏷️ Source | 💡 Why it's useful |
+|---|---|---|
+| [Nesting fundamentals for laser cutting stability](https://www.thefabricator.com/thefabricator/article/lasercutting/nesting-fundamentals-for-laser-cutting-stability) | <img alt="The Fabricator" title="The Fabricator" src="https://img.shields.io/badge/The-Fabricator-ff8a00?style=flat-square&labelColor=1c1f24"> <br> by Tim Heston | Tips on laying out parts so they stay stable during cutting. |
 
-<table class="skill-cards">
-  <tr>
-    <td width="50%" valign="top">
-      <span class="skill-label">⚙️ CNC Programming</span>
-      <p>CNC laser programming at Metalworking Solutions (current); CAD/CAM programming at Victory Sign Industries</p>
-    </td>
-    <td width="50%" valign="top">
-      <span class="skill-label">🛠️ Lasers &amp; Equipment</span>
-      <p>Amada lasers: 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <span class="skill-label">🔩 Materials</span>
-      <p>Stainless steel, aluminum, HRPO steel, and galvanized steel, usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch</p>
-    </td>
-    <td width="50%" valign="top">
-      <span class="skill-label">🔧 Setup &amp; Machining</span>
-      <p>CNC machine setup, CNC operation, CNC laser operation, manual machining</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <span class="skill-label">🔍 Quality &amp; Process</span>
-      <p>Quality control, workflow and process improvement, equipment maintenance</p>
-    </td>
-    <td width="50%" valign="top">
-      <span class="skill-label">👥 Leadership</span>
-      <p>Training new operators, inventory control</p>
-    </td>
-  </tr>
-</table>
+## 🦺 Safety
 
-<p align="center">
-  <img src="../assets/divider-kerf.svg" alt="" width="100%">
-</p>
+| 📄 Resource | 🏷️ Source | 💡 Why it's useful |
+|---|---|---|
+| [Laser Hazards - Overview](https://www.osha.gov/laser-hazards) | <img alt="OSHA" title="OSHA" src="https://img.shields.io/badge/U.S.-OSHA-8a9ba8?style=flat-square&labelColor=1c1f24"> | How lasers can affect eyes and skin, and where to find official guidance. |
+| [Laser Safety Standards](https://www.lia.org/resources/laser-safety-information/laser-safety-standards) | <img alt="Laser Institute" title="Laser Institute" src="https://img.shields.io/badge/Laser_Institute-LIA-8a9ba8?style=flat-square&labelColor=1c1f24"> | Overview of the ANSI Z136 laser safety standards. |
+| [Welding - Ventilation](https://www.ccohs.ca/oshanswers/safety_haz/welding/ventilation.html) | Source: CCOHS (Canadian Centre for Occupational Health and Safety). | Explains why metal fumes need fresh air or a fume extractor to keep workers safe. |
 
-<a id="work-experience"></a>
-## 💼 Work Experience
+## ✂️ Free Files to Cut
 
-<div class="timeline">
+| 📄 Resource | 🏷️ Source | 💡 Why it's useful |
+|---|---|---|
+| [3axis.co free laser cut files](https://3axis.co/) | <img alt="3axis.co" title="3axis.co" src="https://img.shields.io/badge/3axis-.co-8a9ba8?style=flat-square&labelColor=1c1f24"> | A big library of free design files for signs, ornaments, and wall art. |
+| [Laser cut designs on Thingiverse](https://www.thingiverse.com/tag:laser_cut) | <img alt="Thingiverse" title="Thingiverse" src="https://img.shields.io/badge/Thingiverse-Community-8a9ba8?style=flat-square&labelColor=1c1f24"> | Thousands of free designs shared by makers, many with cut files included. |
+| [Laser cutting projects on Instructables](https://www.instructables.com/workshop/laser-cutting/projects/) | <img alt="Instructables" title="Instructables" src="https://img.shields.io/badge/Instructables-Community-8a9ba8?style=flat-square&labelColor=1c1f24"> | Step-by-step projects that usually include the files to cut. |
 
-<div class="timeline-item">
-  <div class="timeline-dot" aria-hidden="true"></div>
-  <div class="timeline-card">
-    <h3>⚡ CNC Laser Programmer &amp; Operator</h3>
-    <p><strong>Metalworking Solutions (MWS)</strong> — Chattanooga, TN</p>
-    <p class="timeline-dates"><em>June 2026 – Present</em></p>
-    <ul>
-      <li>Handle CNC laser programming for the shop</li>
-      <li>Run Amada lasers (3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation) on 2nd shift in a precision metal fabrication shop</li>
-      <li>Program and cut stainless steel, aluminum, HRPO steel, and galvanized steel, usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch</li>
-      <li>Apply setup, quality-control, and machine-maintenance experience to keep jobs accurate and on schedule</li>
-    </ul>
-  </div>
-</div>
+<p><em>Each design belongs to the person who made it. Check its license before cutting or selling it.</em></p>
 
-<div class="timeline-item">
-  <div class="timeline-dot" aria-hidden="true"></div>
-  <div class="timeline-card">
-    <h3>🔩 Manual Machinist</h3>
-    <p><strong>LaBrie Group</strong></p>
-    <p class="timeline-dates"><em>November 2025 – June 2026</em></p>
-    <ul>
-      <li>Performed precision manual machining for heavy-duty components</li>
-    </ul>
-  </div>
-</div>
+## Free Software and Tools
 
-<div class="timeline-item">
-  <div class="timeline-dot" aria-hidden="true"></div>
-  <div class="timeline-card">
-    <h3>🏭 CNC Laser Machine Operator</h3>
-    <p><strong>Alloway Stamping &amp; Machine / Wise Staffing</strong></p>
-    <p class="timeline-dates"><em>June 2025 – November 2025</em></p>
-    <ul>
-      <li>Operated CNC machines to achieve precision manufacturing results</li>
-      <li>Machined outsourced parts for major clients</li>
-      <li>Maintained equipment to ensure minimal downtime and consistent output</li>
-    </ul>
-  </div>
-</div>
+These are free tools from other people, shared here as resources.
 
-<div class="timeline-item">
-  <div class="timeline-dot" aria-hidden="true"></div>
-  <div class="timeline-card">
-    <h3>⚙️ CNC Operator / Machinist</h3>
-    <p><strong>Victory Sign Industries</strong> — Fort Oglethorpe, GA</p>
-    <p class="timeline-dates"><em>February 2023 – May 2025</em></p>
-    <ul>
-      <li>Programmed CNC jobs using CAD/CAM software, turning designs into accurate machine programs</li>
-      <li>Set up CNC machines for production runs; reduced production time by 20% through efficient setups</li>
-      <li>Implemented quality control measures, improving product accuracy by 15%</li>
-      <li>Operated and maintained CNC machines for precise, consistent output with minimal downtime</li>
-      <li>Trained new operators, boosting team productivity and skill levels</li>
-      <li>Streamlined workflow and consistently met or exceeded production targets</li>
-    </ul>
-  </div>
-</div>
+- [SVGnest](https://github.com/Jack000/SVGnest) - Source: Jack Qiao on GitHub. A free tool that arranges parts on a sheet to waste less material.
+- [Deepnest (deepnest-next)](https://github.com/deepnest-next/deepnest) - Source: the deepnest-next community on GitHub. A free desktop program for nesting parts for laser cutting.
+- [LibreCAD](https://github.com/LibreCAD/LibreCAD) - Source: the LibreCAD project on GitHub. A free 2D drawing program that opens and saves DXF files.
+- [DXF Viewer example](https://vagran.github.io/dxf-viewer-example/) - Source: vagran on GitHub. A free in-browser viewer for opening and looking at DXF files.
 
-<div class="timeline-item">
-  <div class="timeline-dot" aria-hidden="true"></div>
-  <div class="timeline-card">
-    <h3>👥 Production Supervisor</h3>
-    <p><strong>Old Mill Kettle Corn</strong> — Chickamauga, GA</p>
-    <p class="timeline-dates"><em>March 2020 – January 2023</em></p>
-    <ul>
-      <li>Trained staff, reducing errors by 40%; collaborated with engineering to improve product quality by 20%</li>
-      <li>Managed inventory, cutting costs by 15% annually; achieved a 98% on-time delivery rate</li>
-    </ul>
-  </div>
-</div>
+## Guides and Charts
 
-<div class="timeline-item">
-  <div class="timeline-dot" aria-hidden="true"></div>
-  <div class="timeline-card">
-    <h3>📦 Picker</h3>
-    <p><strong>Amazon</strong> — Chattanooga, TN</p>
-    <p class="timeline-dates"><em>July 2015 – March 2020</em></p>
-    <ul>
-      <li>Achieved 99% picking accuracy and exceeded daily targets by 20% using scanning technology for real-time inventory tracking</li>
-    </ul>
-  </div>
-</div>
+These are free articles and charts from other sources, shared here as links.
 
-<div class="timeline-item">
-  <div class="timeline-dot" aria-hidden="true"></div>
-  <div class="timeline-card">
-    <h3>🏠 Restoration Technician</h3>
-    <p><strong>ServPro</strong> — LaFayette, GA</p>
-    <p class="timeline-dates"><em>May 2011 – July 2015</em></p>
-    <ul>
-      <li>Restored properties after water, fire, and mold damage while maintaining high safety standards</li>
-    </ul>
-  </div>
-</div>
+- [Sheet Metal Gauge Chart](https://www.steelnow.com/blog/sheet-metal-gauge-chart) - Source: SteelNow. Shows how thick each gauge number really is for steel, stainless, and aluminum.
+- [Sheet Metal Gauge Chart and Thickness Guide](https://www.fabworks.com/blog/what-is-sheet-metal-gauge) - Source: Fabworks. A chart showing how thick each gauge is, with steel, stainless and aluminum listed separately.
+- [Laser cutting basics: The science of burr-free laser cutting](https://www.thefabricator.com/thefabricator/article/lasercutting/laser-cutting-basics-the-science-of-burr-free-laser-cutting) - Source: The Fabricator. Explains why rough edges form on laser cut parts and how to get cleaner cuts.
+- [Gas gives the big assist in laser cutting](https://www.thefabricator.com/thefabricator/article/lasercutting/gas-gives-the-big-assist-in-laser-cutting) - Source: The Fabricator. Explains what assist gases like nitrogen and oxygen do during a cut.
+- [4 foundational elements of laser cutting quality](https://www.thefabricator.com/thefabricator/article/lasercutting/4-foundational-elements-of-laser-cutting-quality) - Source: The Fabricator. Names 4 basic things that make or break a good cut: gas flow, clean lenses, a centered beam, and the right focus.
+- [What is kerf?](https://www.fabworks.com/blog/laser-cutting-kerf-explained) - Source: Fabworks. Explains kerf, the thin strip of metal the laser burns away, and why it matters for small holes and parts that fit together.
+- [From CAD to Cut: Designing for Sheet Metal](https://sendcutsend.com/blog/from-cad-to-cut-designing-for-sheet-metal/) - Source: SendCutSend. A free beginner lesson on drawing parts so they cut right on a laser.
+- [How microtabbing holds a blanking operation together](https://www.thefabricator.com/thefabricator/article/lasercutting/how-microtabbing-holds-fabricators-blanking-operation-together) - Source: The Fabricator (Tim Heston). Shows how tiny uncut tabs keep parts in the sheet so they don't fall or tip during loading and unloading.
+- [The pride of ownership in laser cutting and punch machine programming](https://www.thefabricator.com/thefabricator/article/lasercutting/the-pride-of-ownership-in-laser-cutting-and-punch-machine-programming) - Source: The Fabricator. Explains how a good nest saves metal and makes the next steps in the shop easier.
+- [Material spec sheet: all specs by thickness](https://sendcutsend.com/materials/spec-sheet/) - Source: SendCutSend. A free table of sheet metals, like stainless, aluminum and HRPO, sorted by thickness.
+- [VPSS 3i Blank](https://www.amada.com/america/vpss3i-blank) - Source: Amada America. Amada's page about its software for drawing parts, nesting them on a sheet, and making programs for Amada laser and punch machines.
+- [Understanding small geometry in laser cutting](https://sendcutsend.com/blog/understanding-small-geometry-in-laser-cutting/) - Source: SendCutSend. Explains why very small holes, slots, and thin bits can fail, and how big they need to be compared to the metal's thickness.
+- [Mini design guide for sheet cutting](https://www.xometry.com/resources/sheet/sheet-cutting-tips/) - Source: Xometry. Easy tips for drawing flat parts so they cut well and cost less.
+- [How laser cutting aluminum changed the rules of metal fabrication](https://www.thefabricator.com/thefabricator/article/lasercutting/how-laser-cutting-aluminum-changed-the-rules-of-metal-fabrication) - Source: The Fabricator. Explains what's different about cutting aluminum with a laser compared to steel.
+- [How to Use 5052 Aluminum in Your Laser Cutting Project](https://sendcutsend.com/blog/how-to-use-5052-aluminum-in-your-laser-cutting-project/) - Source: SendCutSend. A simple guide to 5052 aluminum, a grade I cut on the laser.
+- [Blanking Automation](https://www.amada.com/america/blanking-automation) - Source: Amada America. Amada's page about the machines that load sheets onto a laser and unload the cut parts, like a load and unload tower.
+- [Considerations for designing parts for laser cutting](https://www.thefabricator.com/thefabricator/article/lasercutting/considerations-for-designing-parts-for-laser-cutting) - Source: The Fabricator. Explains where a cut should start, called the pierce, and why edges and metal thickness matter.
+- [Smart nesting for laser, plasma, oxyfuel, and waterjet cutting](https://www.thefabricator.com/thefabricator/article/cuttingweldprep/smart-nesting-for-laser-plasma-oxyfuel-and-waterjet-cutting) - Source: The Fabricator. Explains how good nesting fits more parts on one sheet and wastes less metal.
+- [Designing laser cut tab and slot parts](https://sendcutsend.com/blog/designing-laser-cut-tab-and-slot-parts/) - Source: SendCutSend. Shows how to cut small tabs and slots so parts fit together like puzzle pieces before welding.
+- [Laser Cut Quality Guide (PDF)](https://www.mate.com/wp-content/uploads/2017/03/LIT01303_Laser_Cut_Quality_Guide_Cards_RevC_LR.pdf) - Source: Mate Precision Technologies. Picture cards of bad cut edges, what caused each one, and how to fix it.
+- [Tech topic: Avoid deburring when laser cutting sheet metal](https://www.thefabricator.com/thefabricator/blog/lasercutting/tech-topic-avoid-deburring-when-laser-cutting-sheet-metal) - Source: The Fabricator. Tips for getting clean parts off the laser so nobody has to grind off burrs later.
+- [Software products](https://www.amada.com/america/software-products) - Source: Amada America. Amada's own page listing its programming and shop software for its machines in one place.
+- [Laser cutting thick plate? Check the surface](https://www.thefabricator.com/thefabricator/article/lasercutting/laser-cutting-thick-plate-check-the-surface) - Source: The Fabricator. Explains why pickled and oiled steel, like HRPO, cuts cleaner than steel with scale on it.
+- [Laser cutting guidelines](https://portal.dumaco.com/knowledgebase/en/operations/lasercutting/guidelines/) - Source: Dumaco. Design do's and don'ts, with pictures, for parts that cut well.
+- [The laser cutting process (PDF)](https://static.prd.echannel.linde.com/wcsstore/FI_REN_Industrial_Gas_Store/pdf/FI/Laser_cutting_process_EN_web_tcm634-668992.pdf) - Source: Linde. A free PDF on how the laser, focus, nozzle, and assist gas work together.
+- [Lead-ins and lead-outs](https://www.camdraw.com/en/blog/lead-ins-lead-outs) - Source: CamDRAW. Explains why the cut starts off the finished edge.
+- [Design rules for laser and bent parts](https://mvg-frankfurt.de/en/design-rules) - Source: MVG Frankfurt. A chart of the smallest hole, slot, and part sizes by sheet thickness.
+- [4 ways to a better laser-cut edge](https://www.thefabricator.com/thefabricator/article/lasercutting/4-ways-to-a-better-laser-cut-edge) - Source: The Fabricator. Covers four things that make a cleaner cut edge: the beam, the nozzle, the settings, and the metal itself.
+- [Guide to designing bend reliefs](https://sendcutsend.com/blog/guide-to-designing-bend-reliefs/) - Source: SendCutSend. Explains the small notches at the end of a bend line that keep metal from tearing when it is bent.
+- [Common line cutting](https://lasernest.co.uk/common-line-cutting/) - Source: LaserNest. Shows how two parts that share a straight edge can be cut in one pass, which saves metal and time.
+- [Overcoming the problems with laser cutting of aluminium](https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-problems-with-laser-cutting-of-aluminium-and-how-do-i-overcome-them) - Source: TWI. Explains why aluminum is harder to laser cut than steel and what helps.
 
-</div>
-
-<p align="center">
-  <img src="../assets/divider-kerf.svg" alt="" width="100%">
-</p>
-
-<a id="education"></a>
-## 🎓 Education
-
-<div class="resume-block">
-  <p><strong>GED</strong> — Hixson High School, Chattanooga, TN (1991 – 1995)</p>
-</div>
-
-<p align="center">
-  <a class="btn-resume" href="Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
-</p>
+On this site: [G-Code & M-Code Quick Reference](./GCODE_CHEAT_SHEET.md), a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).
+{:.sheet-ref}
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
