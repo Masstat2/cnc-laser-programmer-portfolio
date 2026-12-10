@@ -72,10 +72,6 @@ image:
     <span class="machine-label-full">Amada FOL 3015 AJ 4kW laser cutter with its automation tower.</span>
   </div>
   </div>
-  <div class="machine-text">
-    <p><em>Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)</em></p>
-    <p><em>Amada FOL 3015 AJ 4kW laser cutter with its automation tower.</em></p>
-  </div>
 </div>
 
 <div class="machine-card">
@@ -150,13 +146,7 @@ image:
   </div>
   </div>
   <div class="machine-text">
-    <p><em>Amada LCG 3015 AJ 6kW laser cutter.</em></p>
     <p><em>Amada 3015 6kW laser cutting.</em></p>
-    <p><em>AMNC 3i control on the Amada 3015 6kW laser.</em></p>
-    <p><em>Amada X-direction conveyor, which carries scrap and small parts out of the machine.</em></p>
-    <p><em>Camfil dust collector that pulls smoke and dust out of the Amada LCG 3015 AJ 6kW laser.</em></p>
-    <p><em>Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop.</em></p>
-    <p><em>Inside the cutting area of the Amada LCG 3015 AJ 6kW, with the cutting head and a sheet on the pallet.</em></p>
   </div>
 </div>
 
@@ -224,14 +214,6 @@ image:
     <span class="machine-label-full">ROS table on the Amada FO 4020NT, with a fresh sheet on the slats.</span>
   </div>
   </div>
-  <div class="machine-text">
-    <p><em>Amada FO 4020NT laser cutter in the shop.</em></p>
-    <p><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></p>
-    <p><em>Operator console on the Amada FO 4020NT.</em></p>
-    <p><em>Output side of the Amada FO 4020NT, with a fresh sheet on the shuttle table.</em></p>
-    <p><em>Cutting nozzle for the Amada FO 4020NT laser.</em></p>
-    <p><em>ROS table on the Amada FO 4020NT, with a fresh sheet on the slats.</em></p>
-  </div>
 </div>
 
 <div class="machine-card">
@@ -258,10 +240,6 @@ image:
     <span class="machine-label-full">Amada AMS 4020 CL automation with its ROS table.</span>
   </div>
   </div>
-  <div class="machine-text">
-    <p><em>Amada AMS 4020 CL automation with a fresh sheet on the load table.</em></p>
-    <p><em>Amada AMS 4020 CL automation with its ROS table.</em></p>
-  </div>
 </div>
 
 <div class="machine-card">
@@ -279,7 +257,6 @@ image:
   </div>
   </div>
   <div class="machine-text">
-    <p><em>Amada ENSIS 3015 AJ laser cutting machine, with an FL 15000 badge.</em></p>
     <p><a href="https://www.amada.com/america/ensis-series">ENSIS series</a> (official Amada page)</p>
   </div>
 </div>
@@ -299,7 +276,6 @@ image:
   </div>
   </div>
   <div class="machine-text">
-    <p><em>Amada LC 3015 F1 NT laser cutter with its load/unload tower.</em></p>
     <p><a href="https://www.amada.co.jp/english/products/bankin/laser/lc_f1_nt_series.html">F1 series</a> · <a href="https://www.amada.ca/laser-f1">Amada Canada</a>. There is not a current F1 product page on Amada America's website.</p>
   </div>
 </div>
@@ -360,11 +336,7 @@ image:
   </div>
   </div>
   <div class="machine-text">
-    <p><em>Amada AS LUL 3015 tower automation (photo I took at work)</em></p>
     <p>The tower has 7 material shelves, 3 cutting shelves, and 1 finished-goods shelf. The 3 cutting shelves allow continuous loading and unloading when running large jobs.</p>
-    <p><em>Amada AS LUL 3015 load/unload tower waiting for table clearing.</em></p>
-    <p><em>Operator control panel on the Amada AS LUL 3015 load/unload tower.</em></p>
-    <p><em>Control terminal for the Amada AS LUL 3015 load/unload tower.</em></p>
   </div>
 </div>
 
@@ -381,9 +353,6 @@ image:
     <button type="button" class="machine-label" aria-expanded="false" aria-label="Amada AMS 3015 ROS table">Amada AMS 3015 ROS table</button>
     <span class="machine-label-full">14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background.</span>
   </div>
-  </div>
-  <div class="machine-text">
-    <p><em>14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background.</em></p>
   </div>
 </div>
 
@@ -426,9 +395,6 @@ image:
     <span class="machine-label-full">Nozzle change tools for the Amada lasers.</span>
   </div>
   </div>
-  <div class="machine-text">
-    <p><em>Nozzle change tools for the Amada lasers.</em></p>
-  </div>
 </div>
 
 <div class="machine-card">
@@ -443,9 +409,6 @@ image:
     <button type="button" class="machine-label" aria-expanded="false" aria-label="Liberty Systems nitrogen generator">Liberty Systems nitrogen generator</button>
     <span class="machine-label-full">Tanks and filters for the Liberty Systems nitrogen generator.</span>
   </div>
-  </div>
-  <div class="machine-text">
-    <p><em>Tanks and filters for the Liberty Systems nitrogen generator.</em></p>
   </div>
 </div>
 
@@ -462,9 +425,6 @@ image:
     <span class="machine-label-full">Liberty Systems nitrogen generator in the shop.</span>
   </div>
   </div>
-  <div class="machine-text">
-    <p><em>Liberty Systems nitrogen generator in the shop.</em></p>
-  </div>
 </div>
 
 <div class="machine-card">
@@ -479,9 +439,6 @@ image:
     <button type="button" class="machine-label" aria-expanded="false" aria-label="Amada ESD (Energy Saving Device)">Amada ESD (Energy Saving Device)</button>
     <span class="machine-label-full">Amada ESD (Energy Saving Device) unit in the shop.</span>
   </div>
-  </div>
-  <div class="machine-text">
-    <p><em>Amada ESD (Energy Saving Device) unit in the shop.</em></p>
   </div>
 </div>
 
