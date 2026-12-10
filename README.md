@@ -79,22 +79,23 @@
   </div>
 </div>
 
-<p align="center" class="home-nav">
-  <a href="#what-i-do"><span class="menu-icon" aria-hidden="true">🔧</span> What I Do</a> &nbsp;·&nbsp;
-  <a href="#equipment-i-run"><span class="menu-icon" aria-hidden="true">🔥</span> Equipment</a> &nbsp;·&nbsp;
-  <a href="#core-skills"><span class="menu-icon" aria-hidden="true">🧰</span> Skills</a> &nbsp;·&nbsp;
-  <a href="#work-experience"><span class="menu-icon" aria-hidden="true">💼</span> Experience</a> &nbsp;·&nbsp;
-  <a href="./projects/"><span class="menu-icon" aria-hidden="true">🛠️</span> Projects</a> &nbsp;·&nbsp;
-  <a href="./gallery/"><span class="menu-icon" aria-hidden="true">📸</span> Gallery</a> &nbsp;·&nbsp;
-  <a href="./machines/"><span class="menu-icon" aria-hidden="true">🏭</span> Machines</a> &nbsp;·&nbsp;
-  <a href="./resume/"><span class="menu-icon" aria-hidden="true">📄</span> Resume</a> &nbsp;·&nbsp;
-  <a href="./how-it-works/"><span class="menu-icon" aria-hidden="true">⚙️</span> How It Works</a> &nbsp;·&nbsp;
-  <a href="./sheet-calculator/"><span class="menu-icon" aria-hidden="true">🧮</span> Sheet Calculator</a> &nbsp;·&nbsp;
-  <a href="./tips/"><span class="menu-icon" aria-hidden="true">📐</span> Quick Reference</a> &nbsp;·&nbsp;
-  <a href="./materials/"><span class="menu-icon" aria-hidden="true">🧱</span> Materials I Cut</a> &nbsp;·&nbsp;
-  <a href="./resources/SHOP_WORDS.html"><span class="menu-icon" aria-hidden="true">📖</span> Shop Words Explained</a> &nbsp;·&nbsp;
-  <a href="./resources/HELPFUL_LINKS.html"><span class="menu-icon" aria-hidden="true">🔗</span> Helpful Links</a> &nbsp;·&nbsp;
-  <a href="#contact"><span class="menu-icon" aria-hidden="true">📬</span> Contact</a>
+<p align="center" class="home-nav" id="home-menu-list">
+  <button type="button" class="menu-toggle home-menu-toggle" aria-expanded="false" aria-controls="home-menu-list"><span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>Menu</button>
+  <a href="#what-i-do"><span class="menu-icon" aria-hidden="true">🔧</span> What I Do</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="#equipment-i-run"><span class="menu-icon" aria-hidden="true">🔥</span> Equipment</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="#core-skills"><span class="menu-icon" aria-hidden="true">🧰</span> Skills</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="#work-experience"><span class="menu-icon" aria-hidden="true">💼</span> Experience</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./projects/"><span class="menu-icon" aria-hidden="true">🛠️</span> Projects</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./gallery/"><span class="menu-icon" aria-hidden="true">📸</span> Gallery</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./machines/"><span class="menu-icon" aria-hidden="true">🏭</span> Machines</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./resume/"><span class="menu-icon" aria-hidden="true">📄</span> Resume</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./how-it-works/"><span class="menu-icon" aria-hidden="true">⚙️</span> How It Works</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./sheet-calculator/"><span class="menu-icon" aria-hidden="true">🧮</span> Sheet Calculator</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./tips/"><span class="menu-icon" aria-hidden="true">📐</span> Quick Reference</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./materials/"><span class="menu-icon" aria-hidden="true">🧱</span> Materials I Cut</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./resources/SHOP_WORDS.html"><span class="menu-icon" aria-hidden="true">📖</span> Shop Words Explained</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./resources/HELPFUL_LINKS.html"><span class="menu-icon" aria-hidden="true">🔗</span> Helpful Links</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="#contact"><span class="menu-icon" aria-hidden="true">📬</span> Contact</a>
 </p>
 
 <p align="center">

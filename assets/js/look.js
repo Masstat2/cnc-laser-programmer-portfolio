@@ -101,3 +101,33 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initPhoneMenu);
   else initPhoneMenu();
 })();
+
+/* Home page section links on phones (Dec 9): same "Menu" button behavior as the shared site menu. */
+(function () {
+  'use strict';
+  function initHomeMenu() {
+    var btn = document.querySelector('.home-nav > .home-menu-toggle');
+    if (!btn) return;
+    var list = btn.parentNode;
+    var phone = window.matchMedia('(max-width: 700px)');
+    document.documentElement.classList.add('menu-js');
+    function setOpen(open) {
+      list.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    btn.addEventListener('click', function () {
+      setOpen(btn.getAttribute('aria-expanded') !== 'true');
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && list.classList.contains('is-open') && phone.matches) {
+        setOpen(false);
+        btn.focus();
+      }
+    });
+    var onChange = function () { if (!phone.matches) setOpen(false); };
+    if (phone.addEventListener) phone.addEventListener('change', onChange);
+    else if (phone.addListener) phone.addListener(onChange);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initHomeMenu);
+  else initHomeMenu();
+})();
