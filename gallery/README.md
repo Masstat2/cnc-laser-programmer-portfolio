@@ -351,6 +351,16 @@ image:
 </figure>
 
 <figure class="photo-tile is-new" data-gallery-group="shop">
+  <a href="../projects/images/caliper-and-tape-check-dec9.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/caliper-and-tape-check-dec9-480.webp 480w, ../projects/images/caliper-and-tape-check-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="../projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" height="1136" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Checking parts with an SPI digital caliper and a tape measure.</em></figcaption>
+</figure>
+
+<figure class="photo-tile is-new" data-gallery-group="shop">
   <a href="../projects/images/mws-shop-sign-front-dec3.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/mws-shop-sign-front-dec3-480.webp 480w, ../projects/images/mws-shop-sign-front-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
