@@ -76,6 +76,9 @@
     </style>
     {% include head-custom.html %}
     {% include look-head.html %}
+    <!-- Scroll progress line (Dec 10): thin line at the top that fills as you scroll. Own files, so it is easy to remove. -->
+    <link rel="stylesheet" href="{{ "/assets/css/scroll-line.css?v=" | append: site.github.build_revision | relative_url }}">
+    <script src="{{ "/assets/js/scroll-line.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
   </head>
   <body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
     <a class="skip-link" href="#main-content">Skip to main content</a>
