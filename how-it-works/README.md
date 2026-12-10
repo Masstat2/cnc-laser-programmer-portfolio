@@ -242,6 +242,17 @@ image:
     <h2>The check</h2>
   </div>
   <p>Checking is part of the job. Quality control is one of my skills.</p>
+  <div class="step-photos step-photos-single">
+    <figure class="photo-tile is-new">
+      <a href="../projects/images/caliper-and-tape-check-dec9.jpg" title="Open the full-size photo">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/caliper-and-tape-check-dec9-480.webp 480w, ../projects/images/caliper-and-tape-check-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
+          <img src="../projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" height="1136" loading="lazy" decoding="async">
+        </picture>
+      </a>
+      <figcaption class="photo-caption"><em>Checking parts with an SPI digital caliper and a tape measure.</em></figcaption>
+    </figure>
+  </div>
 </div>
 
 <a id="ready-to-ship"></a>
