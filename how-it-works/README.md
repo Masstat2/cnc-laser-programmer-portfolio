@@ -32,7 +32,7 @@ image:
 
 <div class="steps-intro">
   <p>I work at <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a>. I do CNC laser programming, and I run the lasers too, including machines with full automation. CNC means the machine follows a computer program. I cut stainless steel, aluminum, HRPO, which is hot rolled pickled and oiled steel, and galvanized steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. Gauge is a number that stands for how thick the sheet is.</p>
-  <p>A laser job usually follows four steps: the nest, the cut, the skeleton, and, on a machine with a tower, the loading and unloading that keeps the job moving.</p>
+  <p>A laser job usually follows seven steps: the drawing, the nest, the cut, the skeleton, and, on a machine with a tower, the loading and unloading that keeps the job moving, then the check, and ready to ship.</p>
 </div>
 
 <a id="how-a-laser-cutter-works"></a>
@@ -52,10 +52,19 @@ image:
 
 <div class="steps">
 
-<a id="the-nest"></a>
+<a id="the-drawing"></a>
 <div class="step-card">
   <div class="step-head">
     <span class="step-num" aria-hidden="true">1</span>
+    <h2>The drawing</h2>
+  </div>
+  <p>A laser job starts from the drawing of the part. The nest is lined up with the print or the forming plan.</p>
+</div>
+
+<a id="the-nest"></a>
+<div class="step-card">
+  <div class="step-head">
+    <span class="step-num" aria-hidden="true">2</span>
     <h2>The nest</h2>
   </div>
   <p>A nest is the layout of parts on a metal sheet. A sheet is a flat piece of metal. Before the laser starts, the parts are arranged on that sheet so they fit well and less material is wasted.</p>
@@ -99,7 +108,7 @@ image:
 <a id="the-cut"></a>
 <div class="step-card">
   <div class="step-head">
-    <span class="step-num" aria-hidden="true">2</span>
+    <span class="step-num" aria-hidden="true">3</span>
     <h2>The cut</h2>
   </div>
   <p>Once the nest is ready, the laser cuts the parts out of the sheet. The cutting head is the part of the machine that does the cutting. It follows the paths in the program and cuts each part.</p>
@@ -147,7 +156,7 @@ image:
 <a id="the-skeleton"></a>
 <div class="step-card">
   <div class="step-head">
-    <span class="step-num" aria-hidden="true">3</span>
+    <span class="step-num" aria-hidden="true">4</span>
     <h2>The skeleton</h2>
   </div>
   <p>After the parts are cut out, a frame of leftover metal is still on the table. That leftover frame is called a skeleton.</p>
@@ -187,7 +196,7 @@ image:
 <a id="the-tower"></a>
 <div class="step-card">
   <div class="step-head">
-    <span class="step-num" aria-hidden="true">4</span>
+    <span class="step-num" aria-hidden="true">5</span>
     <h2>How the tower keeps the job moving</h2>
   </div>
   <p>On some of the lasers I run, a load and unload tower does the heavy lifting of moving sheets. The tower I run is an Amada AS LUL 3015. A load and unload tower is a tall rack that holds metal sheets and can move them on and off the laser.</p>
@@ -223,10 +232,39 @@ image:
   </div>
 </div>
 
+<a id="the-check"></a>
+<div class="step-card">
+  <div class="step-head">
+    <span class="step-num" aria-hidden="true">6</span>
+    <h2>The check</h2>
+  </div>
+  <p>Checking is part of the job. Quality control is one of my skills.</p>
+</div>
+
+<a id="ready-to-ship"></a>
+<div class="step-card">
+  <div class="step-head">
+    <span class="step-num" aria-hidden="true">7</span>
+    <h2>Ready to ship</h2>
+  </div>
+  <p>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</p>
+  <div class="step-photos step-photos-single">
+    <figure class="photo-tile is-new">
+      <a href="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, ../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
+          <img src="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" height="1600" loading="lazy" decoding="async">
+        </picture>
+      </a>
+      <figcaption class="photo-caption"><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></figcaption>
+    </figure>
+  </div>
+</div>
+
 </div>
 
 <div class="steps-outro">
-  <p>That is the usual path of a laser job, from the nest, through the cut, to the skeleton, and back through the tower for the next sheet.</p>
+  <p>That is the usual path of a laser job, from the drawing and the nest, through the cut, to the skeleton, and back through the tower for the next sheet, then the check, and ready to ship.</p>
   <p>You can see more photos, the machines I run, and my resume on my website: the <a href="../gallery/">Photo Gallery</a>, <a href="../machines/">Machines I Run</a> and <a href="../resume/">Resume</a> pages. The <a href="../machines/#official-amada-pages">official Amada pages</a> for the equipment are linked on Machines I Run.</p>
 </div>
 

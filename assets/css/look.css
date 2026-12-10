@@ -298,3 +298,22 @@ html.search-lock { overflow: hidden; }
 /* ---------- 9. Wide photos (Dec 2): bars and panoramas get a full row so they stay readable, tap opens the full photo ---------- */
 .photo-grid > .photo-tile.is-wide { grid-column: 1 / -1; }
 .markdown-body .photo-tile.is-wide img { height: auto; aspect-ratio: auto; }
+
+/* ---------- 10. How a Laser Job Runs strip with 7 steps (Dec 3): wraps and centers the last row, text tiles for steps without a photo ---------- */
+.job-strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.job-strip .job-strip-item { flex: 0 0 calc((100% - 36px) / 4); min-width: 0; }
+.markdown-body .job-strip .job-strip-item img { aspect-ratio: 4 / 3; }
+.job-strip .job-strip-box {
+  display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 4 / 3; width: 100%;
+  background: var(--steel-ridge); border: 1px solid var(--steel-hairline); border-radius: 6px;
+  color: var(--ember-hot); font-size: 3rem; font-weight: 800; line-height: 1;
+}
+.job-strip.job-strip-extra { margin-top: 12px; }
+.markdown-body .job-strip .job-strip-text a { text-decoration: none; }
+@media (max-width: 600px) {
+  .job-strip { gap: 10px; }
+  .job-strip .job-strip-item { flex: 0 0 calc((100% - 10px) / 2); }
+  .markdown-body .job-strip .job-strip-item img,
+  .markdown-body .job-strip .job-strip-item:first-child img { aspect-ratio: 4 / 3; width: 100%; }
+}
