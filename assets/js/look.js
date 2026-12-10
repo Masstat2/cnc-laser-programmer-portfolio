@@ -68,3 +68,36 @@
     initSearchButton();
   });
 })();
+
+/* Phone menu (Dec 9): on phones the shared site menu sits behind a "Menu" button.
+   look.css hides the button and shows the full list when this script does not run,
+   and hides the button on wider screens. */
+(function () {
+  'use strict';
+  function initPhoneMenu() {
+    var btn = document.querySelector('nav[aria-label="Site menu"] > .menu-toggle');
+    if (!btn) return;
+    var nav = btn.parentNode;
+    var phone = window.matchMedia('(max-width: 700px)');
+    document.documentElement.classList.add('menu-js');
+    function setOpen(open) {
+      nav.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    btn.addEventListener('click', function () {
+      setOpen(btn.getAttribute('aria-expanded') !== 'true');
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('is-open') && phone.matches) {
+        setOpen(false);
+        btn.focus();
+      }
+    });
+    /* Close the list again when the screen grows past phone size. */
+    var onChange = function () { if (!phone.matches) setOpen(false); };
+    if (phone.addEventListener) phone.addEventListener('change', onChange);
+    else if (phone.addListener) phone.addListener(onChange);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initPhoneMenu);
+  else initPhoneMenu();
+})();
