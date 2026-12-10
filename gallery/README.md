@@ -326,7 +326,8 @@ image:
 </p>
 
 <a id="machines"></a>
-## 🏭 Machines
+<a id="-machines"></a>
+## 🏭 Machines and Shop
 
 <div class="photo-grid">
 
