@@ -56,7 +56,8 @@ description: "Free resources I find useful for laser cutting, nesting, and shop 
 
 <p><em>Each design belongs to the person who made it. Check its license before cutting or selling it.</em></p>
 
-## Free Software and Tools
+<a id="free-software-and-tools"></a>
+## 🛠️ Free Software and Tools
 
 These are free tools from other people, shared here as resources.
 
@@ -65,7 +66,8 @@ These are free tools from other people, shared here as resources.
 - [LibreCAD](https://github.com/LibreCAD/LibreCAD) - Source: the LibreCAD project on GitHub. A free 2D drawing program that opens and saves DXF files.
 - [DXF Viewer example](https://vagran.github.io/dxf-viewer-example/) - Source: vagran on GitHub. A free in-browser viewer for opening and looking at DXF files.
 
-## Guides and Charts
+<a id="guides-and-charts"></a>
+## 📏 Guides and Charts
 
 These are free articles and charts from other sources, shared here as links.
 

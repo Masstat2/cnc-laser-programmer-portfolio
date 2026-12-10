@@ -7,7 +7,8 @@ description: "Simple definitions of shop terms used on this site, written for re
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">
 </p>
 
-# Shop Words Explained
+<a id="shop-words-explained"></a>
+# 📖 Shop Words Explained
 
 Simple, short definitions of shop terms used on this site. They are written for a reader who may be new to laser cutting. These are general meanings, not a claim about any one shop or any one machine.
 
