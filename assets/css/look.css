@@ -436,3 +436,45 @@ html.search-lock { overflow: hidden; }
 @media (max-width: 380px) {
   .home-nav > a { font-size: 0.875rem; padding-left: 0.2rem; padding-right: 0.2rem; }
 }
+
+/* ---------- 14. Swipe photo row on phones (Dec 10): the home Project Showcase and both Gallery photo grids ----------
+   Phones (700px and under): each multi-photo .photo-grid becomes one sideways row that snaps photo to photo
+   when you swipe (CSS scroll-snap). Each photo is about 78% of the row wide, so the next photo peeks in at
+   the right edge. Photos keep their usual square frame and caption, so no crop changes.
+   Filtered-out Gallery photos (hidden) stay out of the row, and the row still snaps.
+   Wider screens (701px and up) are unchanged. */
+@media (max-width: 700px) {
+  .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile):not([hidden]) {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 6px;
+    padding: 6px;
+    margin-left: -6px;
+    margin-right: -6px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile) > .photo-tile {
+    flex: 0 0 78%;
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+  /* End spacer: lets the last photo snap to the left edge like the others. */
+  .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile)::after {
+    content: "";
+    flex: 0 0 22%;
+  }
+  /* Wide photos (bars, panoramas) use the same square frame as the other photos in the row, so every card
+     in the row is about the same height. "contain" shows the whole photo with no crop. */
+  .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile) > .photo-tile.is-wide img,
+  .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile) > .photo-tile.is-wide video {
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+  }
+}
