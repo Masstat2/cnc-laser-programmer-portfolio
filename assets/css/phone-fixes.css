@@ -1,0 +1,101 @@
+/* Phone-only layout fixes (Dec 10, 2026). Own file, so it is easy to remove.
+   Everything here is inside @media (max-width: 700px); screens wider than
+   700px (desktop) are not changed. */
+
+@media (max-width: 700px) {
+
+  /* ---------- Fix 3: top-bar title on 2 lines on phones ----------
+     Same words. Only the size changes so the title breaks into
+     "Jason Vines | CNC Laser" / "Programmer & Operator". */
+  .markdown-body .site-header-bar h1 {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .markdown-body .site-header-bar h1,
+  .markdown-body .site-header-bar h1 a {
+    font-size: 12px;
+  }
+  /* Very small phones: a slightly smaller title so it still fits on 2 lines. */
+  @media (max-width: 339px) {
+    .markdown-body .site-header-bar h1,
+    .markdown-body .site-header-bar h1 a {
+      font-size: 11px;
+    }
+  }
+
+  /* ---------- Fix 1: How It Works, step 2 "The nest" ----------
+     The nest printout zoom box takes the full width of the step, and the
+     box keeps the printout's own wide shape (1600 x 1236) instead of a square. */
+  .step-photos:has(.panzoom-wrap) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .markdown-body .panzoom-viewport img {
+    height: auto;
+    aspect-ratio: 1600 / 1236;
+  }
+  /* +, − and Reset stay on one row. */
+  .panzoom-toolbar {
+    flex-wrap: nowrap;
+  }
+
+  /* ---------- Fix 2: Gallery, "Machines and Shop" customer print ----------
+     No rule here on purpose. The swipe photo row (look.css section 14, separate PR)
+     turns the Gallery photo grids into one sideways row on phones, so the print
+     sits in the row with the next photo peeking in and there is no empty gap. */
+
+  /* ---------- Fix 4: Helpful Links and Materials I Cut tables as stacked cards ----------
+     phone-fixes.js adds .phone-cards to these tables and copies each column
+     header into data-label on the cells. Without JS the tables stay as they were. */
+  .markdown-body table.phone-cards,
+  .markdown-body table.phone-cards tbody {
+    display: block;
+    width: 100%;
+    overflow: visible;
+    border: 0;
+  }
+  /* Column headers are still read by screen readers, just not shown. */
+  .markdown-body table.phone-cards thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+  .markdown-body table.phone-cards tbody tr {
+    display: block;
+    margin: 0 0 12px;
+    border: 1px solid var(--steel-edge);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .markdown-body table.phone-cards tbody td {
+    display: block;
+    width: auto;
+    padding: 8px 12px;
+    border: 0;
+    border-top: 1px solid var(--steel-hairline);
+  }
+  .markdown-body table.phone-cards tbody td:first-child {
+    border-top: 0;
+  }
+  .markdown-body table.phone-cards tbody td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin: 0 0 3px;
+    color: var(--tan);
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+  /* Source badges at their natural size. */
+  .markdown-body table.phone-cards td img {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+  }
+}
