@@ -9,7 +9,8 @@ permalink: /materials/
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">
 </p>
 
-# Materials I Cut
+<a id="materials-i-cut"></a>
+# 🧱 Materials I Cut
 
 This page lists the metals and thicknesses already shown on this site. The [home page](../) says I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, and galvanized steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. The same range is also stated on [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and my [Resume](../resume/). The grades I cut include 304 stainless steel and 5052 aluminum.
 
