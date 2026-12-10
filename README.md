@@ -138,6 +138,7 @@
 <a id="whats-new"></a>
 ## 🆕 What's New
 
+- **Dec 9, 2026** — Added a photo of an SPI digital caliper and a tape measure to the check step on [How a Laser Job Runs](./how-it-works/#the-check) and to the [Gallery](./gallery/)
 - **Dec 3, 2026** — Added a photo of finished sheet metal parts, wrapped and stacked on a pallet, ready to ship, to the [Gallery](./gallery/) and the [Project Showcase](#project-showcase). [How a Laser Job Runs](./how-it-works/) now has seven steps (drawing, nest, cut, skeleton, tower, check, and ready to ship) on its page and on the home page
 - **Dec 3, 2026** — Added a photo of the Metalworking Solutions sign to [What I Do](#what-i-do) and the [Gallery](./gallery/)
 - **Dec 2, 2026** — Added 4 new photos (a 3/4 inch HRPO steel part and the Amada LCG 3015 AJ 6kW laser) to the [Gallery](./gallery/), [Machines I Run](./machines/), the [Project Showcase](#project-showcase) and [Materials I Cut](./materials/)
