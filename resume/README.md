@@ -1,6 +1,6 @@
 ---
 title: "Resume"
-description: "I am a CNC Laser Programmer and Operator with 3+ years of CNC experience."
+description: "I am a CNC Laser Programmer & Operator with 3+ years of CNC experience."
 permalink: /resume/
 ---
 
@@ -11,7 +11,7 @@ permalink: /resume/
 
 <h1 align="center">📄 Resume</h1>
 
-<p align="center">I am a CNC Laser Programmer and Operator with 3+ years of CNC experience. I currently do CNC laser programming and run the lasers at Metalworking Solutions, in a precision metal fabrication shop. You can also download the full PDF.</p>
+<p align="center">I am a CNC Laser Programmer & Operator with 3+ years of CNC experience. I currently do CNC laser programming and run the lasers at Metalworking Solutions, in a precision metal fabrication shop. You can also download the full PDF.</p>
 
 <p align="center">
   <a class="btn-resume" href="Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
@@ -60,7 +60,7 @@ permalink: /resume/
   <tr>
     <td width="50%" valign="top">
       <span class="skill-label">🔩 Materials</span>
-      <p>Stainless steel, aluminum, HRPO steel, and galvanized steel, usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch</p>
+      <p>Stainless steel, aluminum, HRPO steel, galvanized steel, and cold rolled steel, usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch</p>
     </td>
     <td width="50%" valign="top">
       <span class="skill-label">🔧 Setup &amp; Machining</span>
@@ -97,7 +97,7 @@ permalink: /resume/
     <ul>
       <li>Handle CNC laser programming for the shop</li>
       <li>Run Amada lasers (3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation) on 2nd shift in a precision metal fabrication shop</li>
-      <li>Program and cut stainless steel, aluminum, HRPO steel, and galvanized steel, usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch</li>
+      <li>Program and cut stainless steel, aluminum, HRPO steel, galvanized steel, and cold rolled steel, usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch</li>
       <li>Apply setup, quality-control, and machine-maintenance experience to keep jobs accurate and on schedule</li>
     </ul>
   </div>

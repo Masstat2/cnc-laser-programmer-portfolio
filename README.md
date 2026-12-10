@@ -139,6 +139,7 @@
 <a id="whats-new"></a>
 ## 🆕 What's New
 
+- **Dec 10, 2026** — Added 3 new helpful links: a guide to laser cutting aluminum, Amada's laser cutting machines page, and a fume safety page, to [Helpful Links](./resources/HELPFUL_LINKS.md)
 - **Dec 9, 2026** — Added a photo of a customer print to the drawing step on [How a Laser Job Runs](./how-it-works/#the-drawing) and to the [Gallery](./gallery/)
 - **Dec 9, 2026** — Added a photo of an SPI digital caliper and a tape measure to the check step on [How a Laser Job Runs](./how-it-works/#the-check) and to the [Gallery](./gallery/)
 - **Dec 3, 2026** — Added a photo of finished sheet metal parts, wrapped and stacked on a pallet, ready to ship, to the [Gallery](./gallery/) and the [Project Showcase](#project-showcase). [How a Laser Job Runs](./how-it-works/) now has seven steps (drawing, nest, cut, skeleton, tower, check, and ready to ship) on its page and on the home page
@@ -1045,6 +1046,7 @@ Write-ups for the [Slotted Panel in 11 Gauge HRPO](./projects/slotted-panel/) an
 - **Email:** [masstat.jv@gmail.com](mailto:masstat.jv@gmail.com)
 - **GitHub:** [github.com/Masstat2](https://github.com/Masstat2)
 - **LinkedIn:** [linkedin.com/in/jason-vines-cnc](https://www.linkedin.com/in/jason-vines-cnc/)
+- **Save my contact:** [jason-vines.vcf](./assets/jason-vines.vcf)
 - **Location:** Fairview, Georgia
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
