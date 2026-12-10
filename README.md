@@ -510,7 +510,6 @@ The links below go to official Amada pages so you can see the equipment. I have 
 Photos of parts I have programmed and cut. Material and thickness are listed when I know them.
 
 <div class="photo-grid">
-
 <figure class="photo-tile is-wide is-new">
   <a href="projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" title="Open the full-size photo">
     <picture>
@@ -686,45 +685,6 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
 </figure>
 
 <figure class="photo-tile">
-  <a href="projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/amada-4020-laser-head-800.webp">
-      <img src="projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" height="1600" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></figcaption>
-</figure>
-
-<figure class="photo-tile">
-  <a href="projects/images/amada-4020-operator-console.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/amada-4020-operator-console-800.webp">
-      <img src="projects/images/amada-4020-operator-console.jpg" alt="Amada operator console on the FO 4020NT, with its touch screen, control buttons, and keyboard" width="1160" height="1600" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>Operator console on the Amada FO 4020NT.</em></figcaption>
-</figure>
-
-<figure class="photo-tile">
-  <a href="projects/images/amada-4020-output-side.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/amada-4020-output-side-800.webp">
-      <img src="projects/images/amada-4020-output-side.jpg" alt="Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table" width="1253" height="1600" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>Output side of the Amada FO 4020NT, with a fresh sheet on the shuttle table.</em></figcaption>
-</figure>
-
-<figure class="photo-tile video-tile">
-  <a href="projects/images/amada-3015-6k-cutting.mp4" title="Play the video (MP4)">
-    <video muted playsinline preload="none" width="100%" poster="projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
-      <source src="projects/images/amada-3015-6k-cutting.mp4" type="video/mp4">
-    </video>
-  </a>
-  <figcaption class="photo-caption"><em>Amada 3015 6kW laser cutting.</em></figcaption>
-</figure>
-
-<figure class="photo-tile">
   <a href="projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/slider-door-latch-12ga-800.webp">
@@ -732,26 +692,6 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
     </picture>
   </a>
   <figcaption class="photo-caption"><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></figcaption>
-</figure>
-
-<figure class="photo-tile">
-  <a href="projects/images/amada-fo-4020nt-full-machine.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/amada-fo-4020nt-full-machine-800.webp">
-      <img src="projects/images/amada-fo-4020nt-full-machine.jpg" alt="Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left" width="1600" height="1200" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>Amada FO 4020NT laser cutter in the shop.</em></figcaption>
-</figure>
-
-<figure class="photo-tile">
-  <a href="projects/images/amada-lcg-3015aj-6kw-full-machine.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/amada-lcg-3015aj-6kw-full-machine-800.webp">
-      <img src="projects/images/amada-lcg-3015aj-6kw-full-machine.jpg" alt="Full view of the gray Amada LCG 3015 AJ 6kW laser cutter in the shop, with its operator console in front" width="1600" height="1186" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>Amada LCG 3015 AJ 6kW laser cutter.</em></figcaption>
 </figure>
 
 <figure class="photo-tile">
@@ -825,16 +765,6 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
 </figure>
 
 <figure class="photo-tile">
-  <a href="projects/images/amada-as-lul-3015-table-clearing.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/amada-as-lul-3015-table-clearing-800.webp">
-      <img src="projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="1200" height="1600" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>Amada AS LUL 3015 load/unload tower waiting for table clearing.</em></figcaption>
-</figure>
-
-<figure class="photo-tile">
   <a href="projects/images/nest-printout.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/nest-printout-800.webp">
@@ -852,6 +782,85 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
     </picture>
   </a>
   <figcaption class="photo-caption"><em>The cutting program and nest layout on the laser&#x27;s control screen.</em></figcaption>
+</figure>
+
+</div>
+
+<p align="center">
+  <img src="assets/divider-kerf.svg" alt="" width="100%">
+</p>
+
+## 🏭 Machines and Shop
+
+<div class="photo-grid">
+
+<figure class="photo-tile">
+  <a href="projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/amada-4020-laser-head-800.webp">
+      <img src="projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/amada-4020-operator-console.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/amada-4020-operator-console-800.webp">
+      <img src="projects/images/amada-4020-operator-console.jpg" alt="Amada operator console on the FO 4020NT, with its touch screen, control buttons, and keyboard" width="1160" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Operator console on the Amada FO 4020NT.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/amada-4020-output-side.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/amada-4020-output-side-800.webp">
+      <img src="projects/images/amada-4020-output-side.jpg" alt="Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table" width="1253" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Output side of the Amada FO 4020NT, with a fresh sheet on the shuttle table.</em></figcaption>
+</figure>
+
+<figure class="photo-tile video-tile">
+  <a href="projects/images/amada-3015-6k-cutting.mp4" title="Play the video (MP4)">
+    <video muted playsinline preload="none" width="100%" poster="projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
+      <source src="projects/images/amada-3015-6k-cutting.mp4" type="video/mp4">
+    </video>
+  </a>
+  <figcaption class="photo-caption"><em>Amada 3015 6kW laser cutting.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/amada-fo-4020nt-full-machine.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/amada-fo-4020nt-full-machine-800.webp">
+      <img src="projects/images/amada-fo-4020nt-full-machine.jpg" alt="Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left" width="1600" height="1200" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Amada FO 4020NT laser cutter in the shop.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/amada-lcg-3015aj-6kw-full-machine.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/amada-lcg-3015aj-6kw-full-machine-800.webp">
+      <img src="projects/images/amada-lcg-3015aj-6kw-full-machine.jpg" alt="Full view of the gray Amada LCG 3015 AJ 6kW laser cutter in the shop, with its operator console in front" width="1600" height="1186" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Amada LCG 3015 AJ 6kW laser cutter.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/amada-as-lul-3015-table-clearing.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/amada-as-lul-3015-table-clearing-800.webp">
+      <img src="projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="1200" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Amada AS LUL 3015 load/unload tower waiting for table clearing.</em></figcaption>
 </figure>
 
 <figure class="photo-tile">
