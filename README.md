@@ -1030,7 +1030,7 @@ Write-ups for the [Slotted Panel in 11 Gauge HRPO](./projects/slotted-panel/) an
 - [📸 Photo Gallery](./gallery/) — every part and machine photo in one place
 - [🏭 Machines I Run](./machines/) — the Amada lasers and automation I run, with photos
 - [📄 Resume](./resume/) — my resume on one page · [PDF](./resume/Jason_Vines_Resume.pdf)
-- [⚙️ How a Laser Job Runs](./how-it-works/) — a simple walk-through of a laser job: the nest, the cut, the skeleton, and the tower
+- [⚙️ How a Laser Job Runs](./how-it-works/) — a simple walk-through of a laser job: the drawing, the nest, the cut, the skeleton, the tower, the check, and ready to ship
 
 <p align="center">
   <img src="assets/divider-kerf.svg" alt="" width="100%">
