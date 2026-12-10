@@ -98,6 +98,9 @@ These are free articles and charts from other sources, shared here as links.
 - [4 ways to a better laser-cut edge](https://www.thefabricator.com/thefabricator/article/lasercutting/4-ways-to-a-better-laser-cut-edge) - Source: The Fabricator. Covers four things that make a cleaner cut edge: the beam, the nozzle, the settings, and the metal itself.
 - [Guide to designing bend reliefs](https://sendcutsend.com/blog/guide-to-designing-bend-reliefs/) - Source: SendCutSend. Explains the small notches at the end of a bend line that keep metal from tearing when it is bent.
 - [Common line cutting](https://lasernest.co.uk/common-line-cutting/) - Source: LaserNest. Shows how two parts that share a straight edge can be cut in one pass, which saves metal and time.
+- [Overcoming the problems with laser cutting of aluminium](https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-problems-with-laser-cutting-of-aluminium-and-how-do-i-overcome-them) - Source: TWI. Explains why aluminum is harder to laser cut than steel and what helps.
+- [Laser Cutting Systems](https://www.amada.com/america/laser-cutting-systems) - Source: Amada America. Amada's own page listing the laser cutting machines it makes.
+- [Welding - Ventilation](https://www.ccohs.ca/oshanswers/safety_haz/welding/ventilation.html) - Source: CCOHS (Canadian Centre for Occupational Health and Safety). Explains why metal fumes need fresh air or a fume extractor to keep workers safe.
 
 On this site: [G-Code & M-Code Quick Reference](./GCODE_CHEAT_SHEET.md), a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).
 {:.sheet-ref}
