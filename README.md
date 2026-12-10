@@ -675,16 +675,6 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
 </figure>
 
 <figure class="photo-tile">
-  <a href="projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/skeleton-12ga-hrpo-800.webp">
-      <img src="projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" height="1054" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></figcaption>
-</figure>
-
-<figure class="photo-tile">
   <a href="projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/slider-door-latch-12ga-800.webp">
@@ -762,26 +752,6 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
     </picture>
   </a>
   <figcaption class="photo-caption"><em>Close-up of the small laser-etched marking on the 14 gauge galvanized plate.</em></figcaption>
-</figure>
-
-<figure class="photo-tile">
-  <a href="projects/images/nest-printout.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/nest-printout-800.webp">
-      <img src="projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="1600" height="1236" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></figcaption>
-</figure>
-
-<figure class="photo-tile">
-  <a href="projects/images/nest-control-screen.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/nest-control-screen-800.webp">
-      <img src="projects/images/nest-control-screen.jpg" alt="The laser&#x27;s control screen showing the cutting program next to the nest layout, with the program name blurred" width="1600" height="1124" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>The cutting program and nest layout on the laser&#x27;s control screen.</em></figcaption>
 </figure>
 
 </div>
@@ -1021,6 +991,36 @@ Photos of parts I have programmed and cut. Material and thickness are listed whe
     </picture>
   </a>
   <figcaption class="photo-caption"><em>Nozzle change tools for the Amada lasers.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/skeleton-12ga-hrpo-800.webp">
+      <img src="projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" height="1054" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/nest-printout.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/nest-printout-800.webp">
+      <img src="projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="1600" height="1236" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></figcaption>
+</figure>
+
+<figure class="photo-tile">
+  <a href="projects/images/nest-control-screen.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/nest-control-screen-800.webp">
+      <img src="projects/images/nest-control-screen.jpg" alt="The laser&#x27;s control screen showing the cutting program next to the nest layout, with the program name blurred" width="1600" height="1124" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>The cutting program and nest layout on the laser&#x27;s control screen.</em></figcaption>
 </figure>
 
 </div>
