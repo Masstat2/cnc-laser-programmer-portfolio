@@ -109,18 +109,19 @@
       {%- endcomment -%}
       {%- capture site_menu -%}
       <nav aria-label="Site menu">
-        <p class="page-nav">
-          <a href="{{ "/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🏠</span> Home</a> &nbsp;·&nbsp;
-          <a href="{{ "/projects/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🛠️</span> Projects</a> &nbsp;·&nbsp;
-          <a href="{{ "/gallery/" | relative_url }}"><span class="menu-icon" aria-hidden="true">📸</span> Gallery</a> &nbsp;·&nbsp;
-          <a href="{{ "/machines/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🏭</span> Machines</a> &nbsp;·&nbsp;
-          <a href="{{ "/resume/" | relative_url }}"><span class="menu-icon" aria-hidden="true">📄</span> Resume</a> &nbsp;·&nbsp;
-          <a href="{{ "/how-it-works/" | relative_url }}"><span class="menu-icon" aria-hidden="true">⚙️</span> How It Works</a> &nbsp;·&nbsp;
-          <a href="{{ "/sheet-calculator/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🧮</span> Sheet Calculator</a> &nbsp;·&nbsp;
-          <a href="{{ "/tips/" | relative_url }}"><span class="menu-icon" aria-hidden="true">📐</span> Quick Reference</a> &nbsp;·&nbsp;
-          <a href="{{ "/materials/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🧱</span> Materials I Cut</a> &nbsp;·&nbsp;
-          <a href="{{ "/resources/SHOP_WORDS.html" | relative_url }}"><span class="menu-icon" aria-hidden="true">📖</span> Shop Words Explained</a> &nbsp;·&nbsp;
-          <a href="{{ "/resources/HELPFUL_LINKS.html" | relative_url }}"><span class="menu-icon" aria-hidden="true">🔗</span> Helpful Links</a> &nbsp;·&nbsp;
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu-list"><span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>Menu</button>
+        <p class="page-nav" id="site-menu-list">
+          <a href="{{ "/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🏠</span> Home</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
+          <a href="{{ "/projects/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🛠️</span> Projects</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
+          <a href="{{ "/gallery/" | relative_url }}"><span class="menu-icon" aria-hidden="true">📸</span> Gallery</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
+          <a href="{{ "/machines/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🏭</span> Machines</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
+          <a href="{{ "/resume/" | relative_url }}"><span class="menu-icon" aria-hidden="true">📄</span> Resume</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
+          <a href="{{ "/how-it-works/" | relative_url }}"><span class="menu-icon" aria-hidden="true">⚙️</span> How It Works</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
+          <a href="{{ "/sheet-calculator/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🧮</span> Sheet Calculator</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
+          <a href="{{ "/tips/" | relative_url }}"><span class="menu-icon" aria-hidden="true">📐</span> Quick Reference</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
+          <a href="{{ "/materials/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🧱</span> Materials I Cut</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
+          <a href="{{ "/resources/SHOP_WORDS.html" | relative_url }}"><span class="menu-icon" aria-hidden="true">📖</span> Shop Words Explained</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
+          <a href="{{ "/resources/HELPFUL_LINKS.html" | relative_url }}"><span class="menu-icon" aria-hidden="true">🔗</span> Helpful Links</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
           <a href="{{ "/resources/GCODE_CHEAT_SHEET.html" | relative_url }}"><span class="menu-icon" aria-hidden="true">📋</span> G-Code Reference</a>
         </p>
       </nav>
