@@ -62,6 +62,17 @@ image:
     <h2>The drawing</h2>
   </div>
   <p>A laser job starts from the drawing of the part. The nest is lined up with the print or the forming plan.</p>
+  <div class="step-photos step-photos-single">
+    <figure class="photo-tile is-new">
+      <a href="../projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/drawing-hinge-guard-dec9-480.webp 480w, ../projects/images/drawing-hinge-guard-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
+          <img src="../projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" height="1600" loading="lazy" decoding="async">
+        </picture>
+      </a>
+      <figcaption class="photo-caption"><em>A customer print I work from: a curved sheet metal guard with metric dimensions.</em></figcaption>
+    </figure>
+  </div>
 </div>
 
 <a id="the-nest"></a>
