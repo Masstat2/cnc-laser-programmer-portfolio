@@ -138,6 +138,7 @@
 <a id="whats-new"></a>
 ## 🆕 What's New
 
+- **Dec 9, 2026** — Added a photo of a customer print to the drawing step on [How a Laser Job Runs](./how-it-works/#the-drawing) and to the [Gallery](./gallery/)
 - **Dec 9, 2026** — Added a photo of an SPI digital caliper and a tape measure to the check step on [How a Laser Job Runs](./how-it-works/#the-check) and to the [Gallery](./gallery/)
 - **Dec 3, 2026** — Added a photo of finished sheet metal parts, wrapped and stacked on a pallet, ready to ship, to the [Gallery](./gallery/) and the [Project Showcase](#project-showcase). [How a Laser Job Runs](./how-it-works/) now has seven steps (drawing, nest, cut, skeleton, tower, check, and ready to ship) on its page and on the home page
 - **Dec 3, 2026** — Added a photo of the Metalworking Solutions sign to [What I Do](#what-i-do) and the [Gallery](./gallery/)

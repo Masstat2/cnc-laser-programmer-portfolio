@@ -331,6 +331,16 @@ image:
 
 <div class="photo-grid">
 
+<figure class="photo-tile is-new" data-gallery-group="shop">
+  <a href="../projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/drawing-hinge-guard-dec9-480.webp 480w, ../projects/images/drawing-hinge-guard-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="../projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>A customer print I work from: a curved sheet metal guard with metric dimensions.</em></figcaption>
+</figure>
+
 <figure class="photo-tile is-wide is-new" data-gallery-group="machines">
   <a href="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" title="Open the full-size photo">
     <picture>
