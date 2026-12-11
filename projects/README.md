@@ -1,6 +1,6 @@
 ---
 title: "Project Showcase"
-description: "Photos of parts I have programmed and cut."
+description: "Real parts I programmed and cut on Amada CNC lasers as a CNC Laser Programmer & Operator, in HRPO, galvanized, stainless and cold-rolled steel."
 permalink: /projects/
 image:
   path: /assets/share/projects.jpg
