@@ -209,16 +209,6 @@ image:
   <figcaption class="photo-caption"><em>Laser-cut bottle opener — 11 ga stainless steel</em></figcaption>
 </figure>
 
-<figure class="photo-tile" data-gallery-group="parts" data-metal="hrpo">
-  <a href="../projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="../projects/images/skeleton-12ga-hrpo-480.webp 480w, ../projects/images/skeleton-12ga-hrpo-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" height="1054" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></figcaption>
-</figure>
-
 <figure class="photo-tile" data-gallery-group="parts">
   <a href="../projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
     <picture>
@@ -297,26 +287,6 @@ image:
     </picture>
   </a>
   <figcaption class="photo-caption"><em>Close-up of the small laser-etched marking on the 14 gauge galvanized plate.</em></figcaption>
-</figure>
-
-<figure class="photo-tile" data-gallery-group="parts">
-  <a href="../projects/images/nest-printout.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="../projects/images/nest-printout-480.webp 480w, ../projects/images/nest-printout-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="1600" height="1236" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></figcaption>
-</figure>
-
-<figure class="photo-tile" data-gallery-group="parts">
-  <a href="../projects/images/nest-control-screen.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="../projects/images/nest-control-screen-480.webp 480w, ../projects/images/nest-control-screen-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/nest-control-screen.jpg" alt="The laser&#x27;s control screen showing the cutting program next to the nest layout, with the program name blurred" width="1600" height="1124" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>The cutting program and nest layout on the laser&#x27;s control screen.</em></figcaption>
 </figure>
 
 </div>
@@ -628,6 +598,36 @@ image:
     </picture>
   </a>
   <figcaption class="photo-caption"><em>Amada ESD (Energy Saving Device) unit in the shop.</em></figcaption>
+</figure>
+
+<figure class="photo-tile" data-gallery-group="machines" data-metal="hrpo">
+  <a href="../projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/skeleton-12ga-hrpo-480.webp 480w, ../projects/images/skeleton-12ga-hrpo-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="../projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" height="1054" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></figcaption>
+</figure>
+
+<figure class="photo-tile" data-gallery-group="machines">
+  <a href="../projects/images/nest-printout.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/nest-printout-480.webp 480w, ../projects/images/nest-printout-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="../projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="1600" height="1236" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></figcaption>
+</figure>
+
+<figure class="photo-tile" data-gallery-group="machines">
+  <a href="../projects/images/nest-control-screen.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/nest-control-screen-480.webp 480w, ../projects/images/nest-control-screen-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <img src="../projects/images/nest-control-screen.jpg" alt="The laser&#x27;s control screen showing the cutting program next to the nest layout, with the program name blurred" width="1600" height="1124" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>The cutting program and nest layout on the laser&#x27;s control screen.</em></figcaption>
 </figure>
 
 </div>
