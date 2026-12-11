@@ -1,0 +1,297 @@
+/* Spin-a-Part 3D viewer (Project Showcase). Loaded only by pages that embed
+   <section id="spin-a-part-3d">. Uses the site's theme variables (--steel-plate,
+   --ember, ...) from style.css, so dark and light themes apply automatically. */
+
+.spin3d {
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 0 0 1.5rem;
+  padding: 18px 18px 16px;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-radius: 12px;
+  box-shadow: inset 0 1px 0 var(--card-sheen), 0 10px 28px rgba(0, 0, 0, 0.18);
+  color: var(--text);
+  overflow: hidden;
+}
+.spin3d *,
+.spin3d *::before,
+.spin3d *::after { box-sizing: border-box; }
+
+/* Heading: keep the site's h2 look, add a small "NEW" style tag via the emoji only. */
+.markdown-body .spin3d h2.spin3d-title,
+.spin3d .spin3d-title {
+  margin: 0 0 0.5rem;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--ember);
+  font-size: 1.5rem;
+  line-height: 1.25;
+  text-align: center;
+}
+.spin3d .spin3d-lead {
+  margin: 0.6rem 0 0.8rem;
+  text-align: center;
+  color: var(--muted-bright);
+}
+
+/* Honesty label: clearly visible, not hidden in small print. */
+.spin3d .spin3d-honesty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 auto 14px;
+  padding: 9px 14px;
+  max-width: 640px;
+  border: 1px solid var(--ember);
+  border-left: 5px solid var(--ember);
+  border-radius: 8px;
+  background: var(--ember-wash);
+  color: var(--text);
+  font-size: 0.98rem;
+  line-height: 1.35;
+  text-align: center;
+}
+.spin3d .spin3d-honesty-icon { flex: 0 0 auto; font-size: 1.1rem; }
+
+/* Layout: viewer on the left, controls on the right on wide screens. */
+.spin3d .spin3d-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: stretch;
+}
+
+.spin3d .spin3d-stage {
+  position: relative;
+  min-width: 0;
+  border: 1px solid var(--steel-edge);
+  border-radius: 10px;
+  overflow: hidden;
+  /* Brushed-steel style backdrop so the metal part stands out in both themes. */
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0) 62%),
+    repeating-linear-gradient(100deg, rgba(255, 255, 255, 0.018) 0 2px, rgba(0, 0, 0, 0.018) 2px 4px),
+    linear-gradient(160deg, #2a2f36 0%, #1a1d22 55%, #111317 100%);
+}
+html[data-theme="light"] .spin3d .spin3d-stage {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 62%),
+    repeating-linear-gradient(100deg, rgba(255, 255, 255, 0.25) 0 2px, rgba(90, 70, 30, 0.03) 2px 4px),
+    linear-gradient(160deg, #e9e4da 0%, #d8d2c6 55%, #c9c2b4 100%);
+}
+
+.spin3d model-viewer {
+  display: block;
+  width: 100%;
+  height: 440px;
+  background-color: transparent;
+  --poster-color: transparent;
+  --progress-bar-color: var(--ember);
+  --progress-bar-height: 3px;
+  outline: none;
+}
+.spin3d model-viewer:focus-visible {
+  box-shadow: inset 0 0 0 3px var(--ember);
+}
+/* Poster (the real part photo) while the 3D model loads. */
+.spin3d model-viewer .spin3d-poster {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: inherit;
+}
+.spin3d model-viewer .spin3d-poster img {
+  max-width: 78%;
+  max-height: 86%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+.spin3d .spin3d-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 176, 0, 0.55);
+  background: rgba(18, 21, 26, 0.72);
+  color: #ffb000;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+.spin3d .spin3d-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  z-index: 2;
+  transform: translateX(-50%);
+  max-width: calc(100% - 20px);
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(18, 21, 26, 0.72);
+  color: #e8edf2;
+  font-size: 0.82rem;
+  line-height: 1.3;
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+.spin3d .spin3d-hint.is-faded { opacity: 0; }
+.spin3d .spin3d-hint-touch { display: none; }
+@media (hover: none), (pointer: coarse) {
+  .spin3d .spin3d-hint-mouse { display: none; }
+  .spin3d .spin3d-hint-touch { display: inline; }
+}
+
+/* Side panel */
+.spin3d .spin3d-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 14px;
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-edge);
+  border-radius: 10px;
+}
+.spin3d .spin3d-panel-title {
+  margin: 0;
+  color: var(--ember-hot);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.spin3d .spin3d-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.spin3d .spin3d-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--steel-edge);
+  border-radius: 8px;
+  background: var(--steel-plate);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+}
+.spin3d .spin3d-btn:hover { border-color: var(--ember); }
+.spin3d .spin3d-btn:active { transform: translateY(1px); }
+.spin3d .spin3d-btn:focus-visible {
+  outline: 3px solid var(--ember);
+  outline-offset: 2px;
+}
+.spin3d .spin3d-btn[aria-pressed="true"] {
+  border-color: var(--ember);
+  box-shadow: inset 0 0 0 1px var(--ember);
+  color: var(--ember-hot);
+}
+.spin3d .spin3d-btn-spin {
+  grid-column: 1 / -1;
+  background: var(--btn-resume-bg);
+  color: var(--btn-resume-fg);
+  border-color: transparent;
+}
+.spin3d .spin3d-btn-spin:hover { background: var(--btn-resume-bg-hover); }
+.spin3d .spin3d-btn-spin[aria-pressed="true"] {
+  background: var(--steel-plate);
+  color: var(--text);
+  border-color: var(--ember);
+  box-shadow: none;
+}
+.spin3d .spin3d-btn[hidden] { display: none; }
+
+.spin3d .spin3d-facts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.spin3d .spin3d-facts li {
+  padding: 6px 0;
+  border-top: 1px solid var(--steel-hairline);
+}
+.spin3d .spin3d-facts li:first-child { border-top: 0; }
+.spin3d .spin3d-facts strong { color: var(--muted-bright); }
+
+.spin3d .spin3d-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+}
+.spin3d .spin3d-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 10px;
+  border: 1px solid var(--steel-edge);
+  border-radius: 8px;
+  background: var(--steel-plate);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.spin3d .spin3d-link:hover { border-color: var(--ember); text-decoration: none; }
+
+.spin3d .spin3d-status {
+  margin: 10px 0 0;
+  min-height: 1.3em;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+.spin3d .spin3d-fallback {
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  border: 1px dashed var(--steel-edge);
+  border-radius: 8px;
+  color: var(--muted-bright);
+  font-size: 0.92rem;
+  text-align: center;
+}
+.spin3d .spin3d-fallback[hidden] { display: none; }
+
+/* Narrow screens: stack viewer above controls. */
+@media (max-width: 760px) {
+  .spin3d { padding: 14px 12px 12px; }
+  .spin3d .spin3d-layout { grid-template-columns: minmax(0, 1fr); }
+  .spin3d model-viewer { height: 360px; }
+  .markdown-body .spin3d h2.spin3d-title,
+  .spin3d .spin3d-title { font-size: 1.3rem; }
+  .spin3d .spin3d-buttons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .spin3d .spin3d-links { flex-direction: row; flex-wrap: wrap; }
+  .spin3d .spin3d-link { flex: 1 1 160px; justify-content: center; }
+}
+@media (max-width: 380px) {
+  .spin3d model-viewer { height: 320px; }
+  .spin3d .spin3d-hint { font-size: 0.76rem; white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spin3d .spin3d-btn,
+  .spin3d .spin3d-hint { transition: none; }
+}
