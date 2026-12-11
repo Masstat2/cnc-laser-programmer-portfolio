@@ -136,6 +136,26 @@
   <figcaption class="photo-caption">Original decorative drawing — not a real cutting program, and not a photo of parts or equipment.</figcaption>
 </figure>
 
+<link rel="stylesheet" href="assets/css/tolerance-ruler.css">
+
+<section id="tolerance-ruler" class="tolerance-ruler" aria-labelledby="tolerance-ruler-title">
+<h2 id="tolerance-ruler-title">🎯 How Small Is .003 Inch?</h2>
+<p class="tr-lead">I work within a shop tolerance of .003 inch. That is hard to picture, so here it is at real size on your screen. Hold a bank card up to your screen, match the box, and see it for yourself.</p>
+<div class="tr-app" data-tr-app>
+<ul class="tr-fallback">
+<li>.001 inch is one thousandth of an inch.</li>
+<li>.003 inch is my shop tolerance at Metalworking Solutions.</li>
+<li>An average human hair is about .003 inch thick.</li>
+<li>Standard copy paper is about .004 inch thick.</li>
+<li>22 gauge steel sheet is about .030 inch thick.</li>
+<li>1/16 inch is .0625 inch.</li>
+</ul>
+<p class="tr-fallback">The real-size ruler needs JavaScript. It does not show on the GitHub repository page, but it works on the website.</p>
+</div>
+</section>
+
+<script src="assets/js/tolerance-ruler.js" defer></script>
+
 <a id="whats-new"></a>
 ## 🆕 What's New
 
