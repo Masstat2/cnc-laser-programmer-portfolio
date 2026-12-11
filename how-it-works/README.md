@@ -23,6 +23,7 @@ image:
   <a href="#the-drawing"><img alt="1 The drawing" title="1 The drawing" src="https://img.shields.io/badge/1-The_drawing-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
   <a href="#the-nest"><img alt="2 The nest" title="2 The nest" src="https://img.shields.io/badge/2-The_nest-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
   <a href="#the-cut"><img alt="3 The cut" title="3 The cut" src="https://img.shields.io/badge/3-The_cut-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
+  <a href="#cut-it-yourself"><img alt="Try it: Cut it yourself" title="Try it: Cut it yourself" src="https://img.shields.io/badge/Try_it-Cut_it_yourself-ffb000?style=for-the-badge&labelColor=1c1f24"></a>
   <a href="#the-skeleton"><img alt="4 The skeleton" title="4 The skeleton" src="https://img.shields.io/badge/4-The_skeleton-e8edf2?style=for-the-badge&labelColor=1c1f24"></a>
   <a href="#the-tower"><img alt="5 The tower" title="5 The tower" src="https://img.shields.io/badge/5-The_tower-e3983a?style=for-the-badge&labelColor=1c1f24"></a>
   <a href="#the-check"><img alt="6 The check" title="6 The check" src="https://img.shields.io/badge/6-The_check-e8edf2?style=for-the-badge&labelColor=1c1f24"></a>
@@ -166,6 +167,87 @@ image:
     </figure>
   </div>
 </div>
+
+<section id="cut-it-yourself" class="scroll-cut" aria-labelledby="sc-title">
+  <link rel="stylesheet" href="{{ "/assets/css/scroll-cut.css?v=" | append: site.github.build_revision | relative_url }}">
+  <div class="sc-head">
+    <h2 id="sc-title">🔥 Cut It Yourself</h2>
+    <p class="sc-label"><span class="sc-label-dot" aria-hidden="true"></span>Demo illustration — not a real cutting program</p>
+  </div>
+  <p class="sc-intro">Scroll down and watch a laser cut a made-up sample bracket. Scroll back up and the cut un-does itself. You can also drag the slider or press Play. A laser usually cuts the small shapes inside the part first, and the outside edge last.</p>
+  <p class="sc-skip"><a href="#the-skeleton">Skip this demo ↓</a></p>
+  <div class="sc-runway">
+    <div class="sc-stage">
+      <div class="sc-bar">
+        <span class="sc-pill"><span class="sc-pill-dot" aria-hidden="true"></span><span class="sc-pill-text">Part free!</span></span>
+        <span class="sc-pct"><b class="sc-pct-num">100</b>% cut</span>
+      </div>
+      <div class="sc-screen">
+      <svg class="sc-svg" viewBox="0 0 640 400" role="img" aria-labelledby="sc-svg-title sc-svg-desc" focusable="false">
+        <title id="sc-svg-title">Demo illustration: a made-up sample bracket being cut</title>
+        <desc id="sc-svg-desc">An original drawing of a flat sample bracket with two round bolt holes, a long center slot and a chamfered outer edge. A glowing laser dot cuts the holes first, then the slot, then the outer edge. This is a demo illustration, not a real cutting program.</desc>
+        <defs>
+          <linearGradient id="sc-sheet-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a424c"/><stop offset=".55" stop-color="#2b3138"/><stop offset="1" stop-color="#343b44"/></linearGradient>
+          <linearGradient id="sc-part-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b6672"/><stop offset=".5" stop-color="#46505b"/><stop offset="1" stop-color="#58626e"/></linearGradient>
+          <pattern id="sc-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8a9ba8" stroke-width=".6" opacity=".16"/></pattern>
+          <radialGradient id="sc-halo"><stop offset="0" stop-color="#fff3d1" stop-opacity=".95"/><stop offset=".22" stop-color="#ffb000" stop-opacity=".75"/><stop offset=".6" stop-color="#ff8a00" stop-opacity=".22"/><stop offset="1" stop-color="#ff8a00" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect class="sc-table" x="0" y="0" width="640" height="400" rx="0"/>
+        <rect class="sc-sheet" x="10" y="10" width="620" height="380" rx="8"/>
+        <rect x="10" y="10" width="620" height="380" rx="8" fill="url(#sc-grid)"/>
+        <path class="sc-ticks" d="M50 10 v6 M90 10 v6 M130 10 v6 M170 10 v6 M210 10 v6 M250 10 v6 M290 10 v6 M330 10 v6 M370 10 v6 M410 10 v6 M450 10 v6 M490 10 v6 M530 10 v6 M570 10 v6 M610 10 v6 M10 50 h6 M10 90 h6 M10 130 h6 M10 170 h6 M10 210 h6 M10 250 h6 M10 290 h6 M10 330 h6 M10 370 h6 "/>
+        <path class="sc-part" d="M300 70 H490 L560 140 V260 L490 330 H150 A40 40 0 0 1 110 290 V110 A40 40 0 0 1 150 70 H300 Z"/>
+        <path class="sc-slug sc-slug-h1" style="--e:0.12" d="M200 116 A24 24 0 1 1 200 164 A24 24 0 1 1 200 116 Z"/>
+        <path class="sc-slug sc-slug-h2" style="--e:0.24" d="M200 236 A24 24 0 1 1 200 284 A24 24 0 1 1 200 236 Z"/>
+        <path class="sc-slug sc-slug-slot" style="--e:0.48" d="M308 182 H482 A18 18 0 0 1 482 218 H308 A18 18 0 0 1 308 182 Z"/>
+      <g class="sc-f sc-f-h1" style="--s:0.03;--e:0.12">
+        <path class="sc-guide" d="M200 116 A24 24 0 1 1 200 164 A24 24 0 1 1 200 116"/>
+        <path class="sc-gap" d="M200 116 A24 24 0 1 1 200 164 A24 24 0 1 1 200 116" pathLength="100"/>
+        <path class="sc-hot" d="M200 116 A24 24 0 1 1 200 164 A24 24 0 1 1 200 116" pathLength="100"/>
+      </g>
+      <g class="sc-f sc-f-h2" style="--s:0.15;--e:0.24">
+        <path class="sc-guide" d="M200 236 A24 24 0 1 1 200 284 A24 24 0 1 1 200 236"/>
+        <path class="sc-gap" d="M200 236 A24 24 0 1 1 200 284 A24 24 0 1 1 200 236" pathLength="100"/>
+        <path class="sc-hot" d="M200 236 A24 24 0 1 1 200 284 A24 24 0 1 1 200 236" pathLength="100"/>
+      </g>
+      <g class="sc-f sc-f-slot" style="--s:0.28;--e:0.48">
+        <path class="sc-guide" d="M308 182 H482 A18 18 0 0 1 482 218 H308 A18 18 0 0 1 308 182"/>
+        <path class="sc-gap" d="M308 182 H482 A18 18 0 0 1 482 218 H308 A18 18 0 0 1 308 182" pathLength="100"/>
+        <path class="sc-hot" d="M308 182 H482 A18 18 0 0 1 482 218 H308 A18 18 0 0 1 308 182" pathLength="100"/>
+      </g>
+      <g class="sc-f sc-f-outer" style="--s:0.52;--e:0.97">
+        <path class="sc-guide" d="M300 70 H490 L560 140 V260 L490 330 H150 A40 40 0 0 1 110 290 V110 A40 40 0 0 1 150 70 H300"/>
+        <path class="sc-gap" d="M300 70 H490 L560 140 V260 L490 330 H150 A40 40 0 0 1 110 290 V110 A40 40 0 0 1 150 70 H300" pathLength="100"/>
+        <path class="sc-hot" d="M300 70 H490 L560 140 V260 L490 330 H150 A40 40 0 0 1 110 290 V110 A40 40 0 0 1 150 70 H300" pathLength="100"/>
+      </g>
+        <text class="sc-demo-text" x="26" y="378">DEMO ILLUSTRATION · NOT A REAL CUTTING PROGRAM</text>
+        <g class="sc-dot" transform="translate(596 364)">
+          <circle class="sc-halo" r="30" fill="url(#sc-halo)"/>
+          <g class="sc-sparks"><line x1="9.0" y1="0.0" x2="18.0" y2="0.0"/><line x1="6.9" y1="5.8" x2="16.9" y2="14.1"/><line x1="0.8" y1="9.0" x2="1.4" y2="15.9"/><line x1="-5.8" y1="6.9" x2="-13.5" y2="16.1"/><line x1="-9.0" y1="0.0" x2="-18.0" y2="0.0"/><line x1="-6.4" y1="-6.4" x2="-15.6" y2="-15.6"/><line x1="-0.0" y1="-9.0" x2="-0.0" y2="-17.0"/><line x1="6.4" y1="-6.4" x2="14.8" y2="-14.8"/></g>
+          <circle class="sc-ring" r="9"/>
+          <circle r="4.6" fill="#ffb000"/>
+          <circle r="2.2" fill="#fff"/>
+        </g>
+      </svg>      </div>
+      <p class="sc-caption">Finished sample part. The laser cut the two holes first, then the slot, then the outside edge last.</p>
+      <div class="sc-controls" hidden>
+        <button type="button" class="sc-play" aria-label="Play the cut">▶ Play</button>
+        <input type="range" class="sc-scrub" min="0" max="1000" step="1" value="1000" aria-label="Scrub the cut from start to finish" aria-valuetext="100% cut. Part free!">
+      </div>
+    </div>
+    <div class="sc-spacer" aria-hidden="true"></div>
+    <div class="sc-track" aria-hidden="true"></div>
+  </div>
+  <ol class="sc-legend">
+    <li data-stage="1"><strong>Pierce &amp; inner holes.</strong> The laser first burns through the sheet at a start point. That is called a pierce. Then it cuts the small shapes inside the part. Here that is two bolt holes.</li>
+    <li data-stage="2"><strong>Center slot.</strong> Next comes the long slot in the middle.</li>
+    <li data-stage="3"><strong>Outer cut.</strong> The outside edge goes last, so the part stays held in the sheet until the very end.</li>
+    <li data-stage="4"><strong>Part free!</strong> The part is loose. On a real job, the parts and the leftover sheet, called the skeleton, come off the table (see <a href="#the-skeleton">step 4</a>).</li>
+  </ol>
+  <p class="sc-note">This is an original drawing made for this page. It is not a customer part, and it is not a program from the machine.</p>
+  <p class="sc-sr" role="status" aria-live="polite"></p>
+  <script src="{{ "/assets/js/scroll-cut.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
+</section>
 
 <a id="the-skeleton"></a>
 <div class="step-card">
