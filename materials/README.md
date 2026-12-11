@@ -14,6 +14,37 @@ permalink: /materials/
 
 This page lists the metals and thicknesses already shown on this site. The [home page](../) says I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. The same range is also stated on [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and my [Resume](../resume/). The grades I cut include 304 stainless steel and 5052 aluminum.
 
+<link rel="stylesheet" href="{{ '/assets/css/gauge-sideview.css' | relative_url }}">
+
+<section id="gauge-side-view" class="gsv" aria-labelledby="gsv-heading">
+<h2 id="gsv-heading">📐 Gauge Thickness Side View</h2>
+<p class="gsv-lead">Pick two sheets and see them from the edge, side by side, at the same scale. Gauge numbers are tricky: a bigger number means thinner sheet, and the same gauge is not the same thickness in every metal.</p>
+<noscript><p><strong>This tool needs JavaScript turned on to work.</strong> The full gauge chart is on the <a href="../tips/">Laser Cutting Quick Reference</a> page.</p></noscript>
+<p class="gsv-label" id="gsv-presets-label">Quick picks from my shop work</p>
+<ul class="gsv-presets" id="gsv-presets" aria-labelledby="gsv-presets-label"></ul>
+<div class="gsv-pickers">
+<fieldset class="gsv-card is-a">
+<legend>Sheet A</legend>
+<div class="gsv-field"><label for="gsv-metal-a">Metal</label><select id="gsv-metal-a"></select></div>
+<div class="gsv-field"><label for="gsv-thick-a">Thickness</label><select id="gsv-thick-a"></select></div>
+</fieldset>
+<button type="button" class="gsv-swap" id="gsv-swap" aria-label="Swap Sheet A and Sheet B" title="Swap A and B">⇄</button>
+<fieldset class="gsv-card is-b">
+<legend>Sheet B</legend>
+<div class="gsv-field"><label for="gsv-metal-b">Metal</label><select id="gsv-metal-b"></select></div>
+<div class="gsv-field"><label for="gsv-thick-b">Thickness</label><select id="gsv-thick-b"></select></div>
+</fieldset>
+</div>
+<div class="gsv-stage" id="gsv-stage"></div>
+<p class="gsv-ratio" id="gsv-ratio" aria-live="polite"></p>
+<div class="gsv-read" aria-live="polite">
+<div class="gsv-rcard is-a" id="gsv-read-a"></div>
+<div class="gsv-rcard is-b" id="gsv-read-b"></div>
+</div>
+<p class="gsv-note">Both sheets are drawn edge-on at the same scale, so the ruler on the left tells you the real thickness. The small orange mark on the right is .003 in, the shop tolerance I work within, drawn at that same scale. It is tiny on purpose. This is a simple drawing from nominal gauge numbers, not a measurement of my parts. Real sheet can vary a little, so use a caliper or the material cert when it matters. Thicknesses come from <a href="https://www.engineeringtoolbox.com/gauge-sheet-d_915.html">The Engineering Toolbox, "Weight vs. Gauges Chart"</a>, the same chart as the <a href="../tips/">Laser Cutting Quick Reference</a>. That chart lists galvanized gauges a little thicker than plain steel (14 gauge galvanized is 0.079 in), so check galvanized with a caliper. The 1/8", 3/16", 1/4" and 3/4" sizes are the thicknesses of parts shown in the photos on this page.</p>
+</section>
+<script src="{{ '/assets/js/gauge-sideview.js' | relative_url }}" defer></script>
+
 The table below lists only the specific gauges and thicknesses that appear in photo captions, file names, or project write-ups. A gauge-to-thickness chart is on the [Laser Cutting Quick Reference](../tips/) page.
 
 | Material | Gauges/thickness shown on this site | Example photos/pages |
