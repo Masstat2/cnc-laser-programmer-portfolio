@@ -30,7 +30,7 @@ description: "Free resources I find useful for laser cutting, nesting, and shop 
 | 📄 Resource | 🏷️ Source | 💡 Why it's useful |
 |---|---|---|
 | [AS LUL 3015 Automatic Storage with Load and Unload Functions (PDF brochure)](https://www.amada.eu/fileadmin/Repository/Products/Brochures/ASLUL_3015_2pages_2021_EN.pdf) | <img alt="AMADA EUROPE" title="AMADA EUROPE" src="https://img.shields.io/badge/AMADA-EUROPE-e8edf2?style=flat-square&labelColor=1c1f24"> | Overview of the Amada AS LUL 3015 tower that loads raw sheets and unloads finished sheets. |
-| [Laser Cutting Systems](https://www.amada.com/america/laser-cutting-systems) | Source: Amada America. | Amada's own page listing the laser cutting machines it makes. |
+| [Laser Cutting Systems](https://www.amada.com/america/laser-cutting-systems) | <img alt="Amada America" title="Amada America" src="https://img.shields.io/badge/Amada-America-e8edf2?style=flat-square&labelColor=1c1f24"> | Amada's own page listing the laser cutting machines it makes. |
 
 ## 🧩 Nesting
 
@@ -44,7 +44,7 @@ description: "Free resources I find useful for laser cutting, nesting, and shop 
 |---|---|---|
 | [Laser Hazards - Overview](https://www.osha.gov/laser-hazards) | <img alt="OSHA" title="OSHA" src="https://img.shields.io/badge/U.S.-OSHA-8a9ba8?style=flat-square&labelColor=1c1f24"> | How lasers can affect eyes and skin, and where to find official guidance. |
 | [Laser Safety Standards](https://www.lia.org/resources/laser-safety-information/laser-safety-standards) | <img alt="Laser Institute" title="Laser Institute" src="https://img.shields.io/badge/Laser_Institute-LIA-8a9ba8?style=flat-square&labelColor=1c1f24"> | Overview of the ANSI Z136 laser safety standards. |
-| [Welding - Ventilation](https://www.ccohs.ca/oshanswers/safety_haz/welding/ventilation.html) | Source: CCOHS (Canadian Centre for Occupational Health and Safety). | Explains why metal fumes need fresh air or a fume extractor to keep workers safe. |
+| [Welding - Ventilation](https://www.ccohs.ca/oshanswers/safety_haz/welding/ventilation.html) | <img alt="CCOHS" title="CCOHS (Canadian Centre for Occupational Health and Safety)" src="https://img.shields.io/badge/CCOHS-Canada-8a9ba8?style=flat-square&labelColor=1c1f24"> | Explains why metal fumes need fresh air or a fume extractor to keep workers safe. |
 
 ## ✂️ Free Files to Cut
 

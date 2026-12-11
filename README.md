@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=22&duration=3500&pause=1200&color=FFB000&center=true&vCenter=true&width=700&height=40&lines=Stainless+%C2%B7+Aluminum+%C2%B7+HRPO+%C2%B7+Galvanized;Amada+3015+%C2%B7+FO+4020NT+%C2%B7+F1;Fairview%2C+Georgia" alt="CNC Laser Programmer &amp; Operator at Metalworking Solutions">
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=22&duration=3500&pause=1200&color=FFB000&center=true&vCenter=true&width=900&height=40&lines=Stainless+%C2%B7+Aluminum+%C2%B7+HRPO+%C2%B7+Galvanized+%C2%B7+Cold+rolled;Amada+3015+%C2%B7+FO+4020NT+%C2%B7+F1;Fairview%2C+Georgia" alt="CNC Laser Programmer &amp; Operator at Metalworking Solutions">
 </p>
 
 <p align="center">
@@ -1060,7 +1060,7 @@ Write-ups for the [Slotted Panel in 11 Gauge HRPO](./projects/slotted-panel/) an
 - **Email:** [masstat.jv@gmail.com](mailto:masstat.jv@gmail.com)
 - **GitHub:** [github.com/Masstat2](https://github.com/Masstat2)
 - **LinkedIn:** [linkedin.com/in/jason-vines-cnc](https://www.linkedin.com/in/jason-vines-cnc/)
-- **Save my contact:** [jason-vines.vcf](./assets/jason-vines.vcf)
+- [**Save my contact**](./assets/jason-vines.vcf)
 - **Location:** Fairview, Georgia
 
 <p align="right"><a href="#top">↑ Back to top</a></p>

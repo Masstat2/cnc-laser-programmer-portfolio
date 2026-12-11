@@ -447,7 +447,7 @@ html.search-lock { overflow: hidden; }
   .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile):not([hidden]) {
     display: flex;
     flex-wrap: nowrap;
-    align-items: flex-start;
+    align-items: stretch; /* Dec 10: every card in the row gets the same height (a longer caption no longer makes cards uneven) */
     gap: 12px;
     overflow-x: auto;
     overflow-y: hidden;
