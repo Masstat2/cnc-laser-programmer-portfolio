@@ -1,6 +1,6 @@
 ---
-title: "Slotted Panel in 11 Gauge HRPO"
-description: "Laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled)."
+title: "HRPO Slotted Panel"
+description: "A slotted panel laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled) on an Amada CNC laser."
 permalink: /projects/slotted-panel/
 image:
   path: /assets/share/slotted-panel.jpg
