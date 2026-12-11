@@ -30,6 +30,50 @@ image:
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
 </p>
 
+<link rel="stylesheet" href="{{ '/assets/css/part-3d-viewer.css' | relative_url }}">
+
+<section id="spin-a-part-3d" class="spin3d" aria-labelledby="spin-a-part-3d-title">
+<h2 id="spin-a-part-3d-title" class="spin3d-title">🔄 Spin a Part in 3D</h2>
+<p class="spin3d-lead">My 12 gauge HRPO slider door latch, as a 3D display model. Drag it to spin it around.</p>
+<p class="spin3d-honesty"><span class="spin3d-honesty-icon" aria-hidden="true">ℹ️</span> <strong>Display model made from a photo of my part, not a CAD file.</strong></p>
+<div class="spin3d-layout">
+<div class="spin3d-stage">
+<span class="spin3d-badge" aria-hidden="true">3D display model</span>
+<model-viewer id="spin3d-model" src="{{ '/assets/models/hrpo-12ga-door-latch.glb' | relative_url }}" alt="3D display model of Jason's 12 gauge HRPO slider door latch" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" shadow-intensity="1" shadow-softness="0.8" exposure="1.05" environment-image="neutral" camera-orbit="20deg 68deg auto" interaction-prompt="none" loading="eager">
+<div slot="poster" class="spin3d-poster"><img src="{{ '/projects/images/slider-door-latch-12ga-800.webp' | relative_url }}" alt="Photo of the real 12 gauge HRPO slider door latch" width="800" height="884" decoding="async"></div>
+</model-viewer>
+<span class="spin3d-hint" aria-hidden="true"><span class="spin3d-hint-mouse">Drag to spin · Scroll to zoom</span><span class="spin3d-hint-touch">Drag to spin · Swipe up or down to scroll</span></span>
+</div>
+<div class="spin3d-panel">
+<p class="spin3d-panel-title">Quick views</p>
+<div class="spin3d-buttons" role="group" aria-label="3D view controls">
+<button type="button" class="spin3d-btn" data-spin3d-view="front" aria-pressed="false">Front</button>
+<button type="button" class="spin3d-btn" data-spin3d-view="edge" aria-pressed="false">Edge / Side</button>
+<button type="button" class="spin3d-btn" data-spin3d-view="iso" aria-pressed="false">Isometric</button>
+<button type="button" class="spin3d-btn" data-spin3d="reset">↺ Reset view</button>
+<button type="button" class="spin3d-btn spin3d-btn-spin" data-spin3d="spin" aria-pressed="false"><span class="spin3d-spin-icon" aria-hidden="true">⏸</span> <span class="spin3d-spin-label">Pause spin</span></button>
+</div>
+<ul class="spin3d-facts">
+<li><strong>Part:</strong> Slider door latch</li>
+<li><strong>Material:</strong> 12 gauge HRPO steel</li>
+</ul>
+<div class="spin3d-links">
+<a class="spin3d-link" href="{{ '/projects/images/slider-door-latch-12ga.jpg' | relative_url }}">📷 See the real part photo</a>
+<a class="spin3d-link" href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/assets/models/hrpo-12ga-door-latch.stl">🧊 Open the 3D file on GitHub</a>
+</div>
+</div>
+</div>
+<p class="spin3d-fallback" hidden>The 3D view can't load in this browser, so the photo of the real part is shown instead.</p>
+<p class="spin3d-status" role="status" aria-live="polite"></p>
+</section>
+
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<script src="{{ '/assets/js/part-3d-viewer.js' | relative_url }}" defer></script>
+
+<p align="center">
+  <img src="../assets/divider-kerf.svg" alt="" width="100%">
+</p>
+
 <a id="slotted-panel"></a>
 ## 🔩 [Slotted Panel in 11 Gauge HRPO](slotted-panel/)
 
