@@ -34,7 +34,7 @@ image:
 </p>
 
 <div class="steps-intro">
-  <p>I work at <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a>. I do CNC laser programming, and I run the lasers too, including machines with full automation. CNC means the machine follows a computer program. I cut stainless steel, aluminum, HRPO, which is hot rolled pickled and oiled steel, and galvanized steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. Gauge is a number that stands for how thick the sheet is.</p>
+  <p>I work at <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a>. I do CNC laser programming, and I run the lasers too, including machines with full automation. CNC means the machine follows a computer program. I cut stainless steel, aluminum, HRPO, which is hot rolled pickled and oiled steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. Gauge is a number that stands for how thick the sheet is.</p>
   <p>A laser job usually follows seven steps: the drawing, the nest, the cut, the skeleton, and, on a machine with a tower, the loading and unloading that keeps the job moving, then the check, and ready to ship.</p>
 </div>
 

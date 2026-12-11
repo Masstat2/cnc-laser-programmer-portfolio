@@ -26,7 +26,7 @@ image:
   <img alt="Full automation" title="Full automation" src="https://img.shields.io/badge/Full_automation-e3983a?style=for-the-badge&labelColor=1c1f24">
 </p>
 
-<p align="center">At <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a>, I do CNC laser programming and I run the lasers, including machines with full automation. I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, and galvanized steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.</p>
+<p align="center">At <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a>, I do CNC laser programming and I run the lasers, including machines with full automation. I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.</p>
 
 <p align="center"><em>Click any photo to zoom in.</em></p>
 
