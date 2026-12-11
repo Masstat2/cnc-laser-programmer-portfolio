@@ -68,6 +68,7 @@
   function goTo(view, name) {
     mv.cameraTarget = view.target;
     mv.cameraOrbit = view.orbit;
+    mv.fieldOfView = 'auto';
     if (typeof mv.jumpCameraToGoal === 'function' && reduceMotion) mv.jumpCameraToGoal();
     markView(name);
   }
