@@ -1,6 +1,6 @@
 ---
 title: "Laser Cutting Quick Reference"
-description: "A short reference for sheet-metal gauges and everyday laser programming and nesting habits."
+description: "A short reference for sheet-metal gauges and everyday CNC laser programming and nesting habits, from a CNC Laser Programmer & Operator."
 permalink: /tips/
 ---
 
