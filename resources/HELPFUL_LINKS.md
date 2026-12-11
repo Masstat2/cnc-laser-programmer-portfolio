@@ -1,6 +1,6 @@
 ---
 title: "Helpful Links"
-description: "Free resources I find useful for laser cutting, nesting, and shop safety"
+description: "Free resources I find useful for CNC laser cutting, nesting, sheet metal and shop safety, shared by a CNC Laser Programmer & Operator."
 ---
 
 <a id="top"></a>
