@@ -1,0 +1,432 @@
+/* "Cut It Yourself" scroll replay (Dec 11). Loaded only by /how-it-works/.
+   Original code and an original drawing, no libraries.
+   Uses the site's theme variables (--steel-plate, --ember, ...) from style.scss,
+   so the dark and light themes apply automatically.
+
+   How it works, in plain words:
+   - Everything is drawn from one number, --cut (0 = nothing cut, 1 = all cut).
+   - Browsers with CSS scroll-driven animations move --cut as you scroll (no script needed).
+   - Every other browser gets the same thing from scroll-cut.js, which sets --cut itself.
+   - With no script, an old browser, or "reduce motion", the finished outline is shown.
+   Demo illustration only. It is not a real cutting program. */
+
+@property --cut {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+
+.scroll-cut {
+  --sc-top: 4.3rem;                       /* where the pinned demo sticks (under the sticky menu) */
+  --sc-scroll: clamp(460px, 120vh, 1400px); /* how far you scroll to run the whole cut */
+  --sc-beam: #ffb000;
+  --sc-beam-hot: #ff8a00;
+  --sc-beam-core: #fff3d1;
+  --sc-screen: #11151a;
+  --sc-screen-edge: #3a424c;
+  position: relative;
+  z-index: 1;
+  margin: 0 0 1.2rem -2.6rem;            /* reaches left over the timeline line, which passes behind */
+  padding: 14px 18px 14px;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-radius: 8px;
+  box-shadow: inset 0 1px 0 var(--card-sheen);
+  min-width: 0;
+}
+@media (min-width: 701px) {
+  .scroll-cut { --sc-top: 6.5rem; }       /* menu is 2 lines tall on tablets... */
+}
+@media (min-width: 900px) {
+  .scroll-cut { --sc-top: 5rem; }         /* ...and 1 to 2 lines on wide screens */
+}
+@media (max-width: 600px) {
+  .scroll-cut { margin-left: -2.1rem; padding: 12px 12px 12px; }
+}
+
+/* ---------- header ---------- */
+.scroll-cut .sc-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin: 0 0 0.6rem;
+}
+.markdown-body .scroll-cut .sc-head h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--ember-hot);
+  font-size: 1.3rem;
+}
+.scroll-cut .sc-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 4px 12px;
+  color: var(--muted-bright);
+  background: var(--ember-wash);
+  border: 1px dashed var(--ember-dim);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.scroll-cut .sc-label-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ember);
+  box-shadow: 0 0 0 3px var(--ember-wash);
+  flex: none;
+}
+.scroll-cut .sc-intro { margin: 0 0 0.5rem; }
+.scroll-cut .sc-skip {
+  margin: 0 0 0.7rem;
+  font-size: 0.85rem;
+  text-align: right;
+}
+.scroll-cut .sc-skip a { color: var(--muted-bright); }
+
+/* ---------- the pinned stage ---------- */
+.scroll-cut .sc-runway { position: relative; }
+.scroll-cut .sc-spacer,
+.scroll-cut .sc-track { display: none; }
+
+.scroll-cut .sc-stage {
+  --cut: 1;                                /* finished outline unless something drives it */
+  position: relative;
+  padding: 10px;
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-edge);
+  border-radius: 10px;
+  box-shadow: inset 0 1px 0 var(--card-sheen), 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+html[data-theme="light"] .scroll-cut .sc-stage {
+  box-shadow: inset 0 1px 0 var(--card-sheen), 0 6px 18px rgba(80, 60, 20, 0.14);
+}
+
+.scroll-cut .sc-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 8px;
+  min-width: 0;
+}
+.scroll-cut .sc-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 5px 12px;
+  color: var(--btn-resume-fg);
+  background: var(--btn-resume-bg);
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  box-shadow: 0 0 0 2px var(--steel-plate), 0 0 0 3px var(--ember);
+}
+.scroll-cut .sc-pill-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  flex: none;
+  opacity: 0.85;
+}
+.scroll-cut .sc-pill-text { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.scroll-cut .sc-pct {
+  flex: none;
+  color: var(--muted-bright);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+.scroll-cut .sc-pct b {
+  display: inline-block;
+  min-width: 3ch;
+  text-align: right;
+  color: var(--ember-hot);
+  font-size: 1.05rem;
+}
+
+/* the dark "control screen" stays dark in both themes so the glow reads */
+.scroll-cut .sc-screen {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--sc-screen);
+  border: 1px solid var(--sc-screen-edge);
+  border-radius: 8px;
+  box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.55);
+}
+.scroll-cut .sc-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100svh - var(--sc-top) - 14.5rem);
+  min-height: 150px;
+}
+
+/* ---------- drawing parts ---------- */
+.scroll-cut .sc-table { fill: var(--sc-screen); }
+.scroll-cut .sc-sheet { fill: url(#sc-sheet-fill); stroke: #5b6672; stroke-width: 1.5; }
+.scroll-cut .sc-ticks { fill: none; stroke: #8a9ba8; stroke-width: 1; opacity: 0.55; }
+.scroll-cut .sc-demo-text {
+  fill: #c5d0d8;
+  opacity: 0.7;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+/* part: lights up and lifts a little when it comes free */
+.scroll-cut .sc-part {
+  --free: clamp(0, calc((var(--cut) - 0.97) / 0.03), 1);
+  fill: url(#sc-part-fill);
+  fill-opacity: calc(0.4 + 0.6 * var(--free));
+  stroke: var(--sc-beam);
+  stroke-width: 1.2;
+  stroke-opacity: calc(0.45 * var(--free));
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: translateY(calc(-5px * var(--free)));
+  filter: drop-shadow(0 calc(7px * var(--free)) calc(8px * var(--free)) rgba(0, 0, 0, 0.55));
+}
+/* the little round and slot cut-outs drop out when their cut finishes */
+.scroll-cut .sc-slug {
+  --done: clamp(0, calc((var(--cut) - var(--e)) / 0.02), 1);
+  fill: var(--sc-screen);
+  fill-opacity: var(--done);
+  stroke: none;
+}
+.scroll-cut .sc-f path { fill: none; stroke-linejoin: round; }
+.scroll-cut .sc-f {
+  --p: clamp(0, calc((var(--cut) - var(--s)) / (var(--e) - var(--s))), 1);
+  --fade: clamp(0, calc(1 - (var(--cut) - var(--e)) / 0.025), 1);
+}
+/* faint blueprint guide: where the laser will go */
+.scroll-cut .sc-guide {
+  stroke: #8fb4d6;
+  stroke-width: 1.4;
+  stroke-dasharray: 6px 5px;
+  opacity: 0.5;
+}
+/* the finished cut (kerf): a thin dark gap that follows the laser */
+.scroll-cut .sc-gap {
+  stroke: #07090b;
+  stroke-width: 3.2;
+  stroke-linecap: butt;
+  stroke-dasharray: 100px 100px;
+  stroke-dashoffset: calc(100px * (1 - var(--p)));
+}
+.scroll-cut .sc-f-outer .sc-gap { stroke-width: 3.6; }
+/* hot glowing bit just behind the laser dot, cooling off after */
+.scroll-cut .sc-hot {
+  stroke: var(--sc-beam);
+  stroke-width: 3.4;
+  stroke-linecap: round;
+  stroke-dasharray: 9px 400px;
+  stroke-dashoffset: calc(9px - 100px * var(--p));
+  opacity: calc(var(--fade) * clamp(0, calc(var(--p) * 400), 1));
+  filter: drop-shadow(0 0 3px var(--sc-beam-hot)) drop-shadow(0 0 7px var(--sc-beam-hot));
+}
+.scroll-cut .sc-f-outer .sc-hot { stroke-dasharray: 12px 400px; stroke-dashoffset: calc(12px - 100px * var(--p)); }
+
+/* ---------- laser dot ---------- */
+.scroll-cut .sc-dot { pointer-events: none; opacity: 0; } /* the script shows it */
+.scroll-cut .sc-halo { opacity: 0.9; }
+.scroll-cut .sc-ring { fill: none; stroke: var(--sc-beam-core); stroke-width: 1; opacity: 0.55; }
+.scroll-cut .sc-sparks {
+  stroke: #ffd27a;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.scroll-cut .is-cutting .sc-sparks { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-cut .is-cutting .sc-sparks { animation: sc-spark 0.22s steps(2, end) infinite; }
+  .scroll-cut .is-cutting .sc-halo { animation: sc-pulse 0.5s ease-in-out infinite alternate; }
+}
+@keyframes sc-spark {
+  0%   { transform: rotate(0deg) scale(1); }
+  50%  { transform: rotate(23deg) scale(0.78); }
+  100% { transform: rotate(-17deg) scale(1.12); }
+}
+@keyframes sc-pulse { from { opacity: 0.7; } to { opacity: 1; } }
+
+/* ---------- caption and controls ---------- */
+.scroll-cut .sc-caption {
+  margin: 8px 2px 8px;
+  min-height: 1.5em;
+  color: var(--muted-bright);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.scroll-cut .sc-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.scroll-cut .sc-controls[hidden] { display: none; }
+.scroll-cut .sc-play {
+  flex: none;
+  min-width: 6.4rem;
+  min-height: 44px;
+  padding: 8px 14px;
+  color: var(--btn-resume-fg);
+  background: var(--btn-resume-bg);
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 800;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+.scroll-cut .sc-play:hover { background: var(--btn-resume-bg-hover); }
+.scroll-cut .sc-play:focus-visible,
+.scroll-cut .sc-scrub:focus-visible,
+.scroll-cut .sc-skip a:focus-visible {
+  outline: 2px solid var(--ember-hot);
+  outline-offset: 3px;
+}
+.scroll-cut .sc-scrub {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 44px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.scroll-cut .sc-scrub::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: 999px;
+  border: 1px solid var(--steel-edge);
+  background: linear-gradient(90deg, var(--ember) 0, var(--ember-hot) calc(var(--cut) * 100%), var(--steel-night) calc(var(--cut) * 100%));
+}
+.scroll-cut .sc-scrub::-moz-range-track {
+  height: 8px;
+  border-radius: 999px;
+  border: 1px solid var(--steel-edge);
+  background: linear-gradient(90deg, var(--ember) 0, var(--ember-hot) calc(var(--cut) * 100%), var(--steel-night) calc(var(--cut) * 100%));
+}
+.scroll-cut .sc-scrub::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 24px;
+  height: 24px;
+  margin-top: -9px;
+  border-radius: 50%;
+  border: 3px solid var(--steel-plate);
+  background: var(--ember-hot);
+  box-shadow: 0 0 0 2px var(--ember), 0 0 12px var(--ember);
+}
+.scroll-cut .sc-scrub::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 3px solid var(--steel-plate);
+  background: var(--ember-hot);
+  box-shadow: 0 0 0 2px var(--ember), 0 0 12px var(--ember);
+}
+
+/* ---------- legend and notes ---------- */
+.scroll-cut .sc-legend {
+  margin: 0.9rem 0 0.6rem;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+.scroll-cut .sc-legend li {
+  margin: 0;
+  padding: 8px 12px;
+  background: var(--ember-wash);
+  border-left: 3px solid var(--steel-edge);
+  border-radius: 4px;
+  font-size: 0.93rem;
+}
+.scroll-cut .sc-legend li.is-now {
+  border-left-color: var(--ember);
+  background: color-mix(in srgb, var(--ember) 14%, transparent);
+}
+.scroll-cut .sc-legend strong { color: var(--ember-hot); }
+.scroll-cut .sc-note {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.scroll-cut .sc-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ================= live (pinned, scrolling) mode =================
+   Turned on by the script only when the browser can do it and motion is allowed. */
+.scroll-cut.sc-live .sc-runway { /* tall space to scroll through */ }
+.scroll-cut.sc-live .sc-stage {
+  --cut: 0;
+  position: sticky;
+  top: var(--sc-top);
+  z-index: 2;
+}
+.scroll-cut.sc-live .sc-spacer { display: block; height: var(--sc-scroll); }
+.scroll-cut.sc-live .sc-track {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: var(--sc-scroll);
+  pointer-events: none;
+}
+.scroll-cut.sc-live.sc-manual .sc-stage { animation: none; }
+
+/* Native CSS scroll-driven animation (Chrome, Edge, Safari 26+). The script then only
+   reads --cut for the dot, the step pill and the slider. */
+@supports (animation-timeline: view()) and (timeline-scope: --sc-t) {
+  @keyframes sc-cut-run { from { --cut: 0; } to { --cut: 1; } }
+  .scroll-cut.sc-live.sc-css { timeline-scope: --sc-t; }
+  .scroll-cut.sc-live.sc-css .sc-track {
+    view-timeline: --sc-t block;
+    view-timeline-inset: var(--sc-top) 0px;
+  }
+  .scroll-cut.sc-live.sc-css:not(.sc-manual) .sc-stage {
+    animation: sc-cut-run linear both;
+    animation-timeline: --sc-t;
+    /* start when the track's top meets the pin line, end when its bottom does */
+    animation-range: cover calc(100% - var(--sc-scroll)) cover 100%;
+  }
+}
+
+/* ---------- phones ---------- */
+@media (max-width: 600px) {
+  .scroll-cut { --sc-scroll: clamp(420px, 105vh, 1200px); }
+  .scroll-cut .sc-stage { padding: 8px; }
+  .scroll-cut .sc-pill { font-size: 0.82rem; padding: 4px 10px; }
+  .scroll-cut .sc-pct { font-size: 0.78rem; }
+  .scroll-cut .sc-svg { max-height: calc(100svh - var(--sc-top) - 15rem); }
+  .scroll-cut .sc-caption { font-size: 0.85rem; min-height: 3em; }
+  .scroll-cut .sc-play { min-width: 5.4rem; padding: 8px 10px; }
+  .scroll-cut .sc-controls { gap: 8px; }
+}
+
+/* ---------- reduce motion: the finished outline, no pinning, no autoplay ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-cut .sc-stage { animation: none !important; }
+  .scroll-cut .sc-play { display: none; }
+}
