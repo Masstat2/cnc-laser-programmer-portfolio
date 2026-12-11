@@ -514,6 +514,8 @@ The links below go to official Amada pages so you can see the equipment. I have 
 
 Photos of parts I have programmed and cut. Material and thickness are listed when I know them.
 
+**Spin a part in 3D:** [Spin my 12 gauge HRPO door latch in 3D on GitHub](https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/assets/models/hrpo-12ga-door-latch.stl). Display model made from a photo of my part, not a CAD file.
+
 <div class="photo-grid">
 <figure class="photo-tile is-wide is-new">
   <a href="projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" title="Open the full-size photo">
