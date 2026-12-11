@@ -1,6 +1,6 @@
 ---
 title: "Photo Gallery"
-description: "These are photos of parts I have programmed and cut, and of the Amada lasers I run at work. Material and thickness are listed when I know them."
+description: "Photos of parts I programmed and cut on Amada CNC lasers in HRPO, galvanized, 304 stainless and cold-rolled steel, plus the machines I run at work."
 permalink: /gallery/
 image:
   path: /assets/share/gallery.jpg
