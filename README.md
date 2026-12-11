@@ -40,7 +40,7 @@
 <p align="center">
   <img alt="CNC Laser Programming" title="CNC laser programming" src="https://img.shields.io/badge/CNC-Laser_Programming-ff8a00?style=for-the-badge&labelColor=1c1f24">
   <img alt="Amada Lasers" title="Amada 3015, FO 4020NT and F1" src="https://img.shields.io/badge/Amada-3015_%7C_FO_4020NT_%7C_F1-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Materials" title="Stainless steel, aluminum, HRPO, and galvanized steel" src="https://img.shields.io/badge/Materials-Stainless_%7C_Aluminum_%7C_HRPO_%7C_Galvanized-d2b48c?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Materials" title="Stainless steel, aluminum, HRPO, galvanized, and cold rolled steel" src="https://img.shields.io/badge/Materials-Stainless_%7C_Aluminum_%7C_HRPO_%7C_Galvanized_%7C_Cold_rolled-d2b48c?style=for-the-badge&labelColor=1c1f24">
   <img alt="Thickness" title="Usually 22 gauge sheet up to 10 gauge" src="https://img.shields.io/badge/Thickness-10%E2%80%9322_gauge-c5d0d8?style=for-the-badge&labelColor=1c1f24">
   <img alt="Plate" title="Plate from 1/8 inch to 1 1/4 inch" src="https://img.shields.io/badge/Plate-1%2F8_in_%E2%80%93_1_1%2F4_in-c5d0d8?style=for-the-badge&labelColor=1c1f24">
   <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Works_within_a_shop_tolerance_of_.003_inch-c5d0d8?style=for-the-badge&labelColor=1c1f24">
@@ -139,6 +139,10 @@
 <a id="whats-new"></a>
 ## 🆕 What's New
 
+- **Dec 10, 2026** — Added a QR code that opens my website to the top of my [resume PDF](./resume/Jason_Vines_Resume.pdf)
+- **Dec 10, 2026** — Added a [Save my contact](./assets/jason-vines.vcf) card to [Contact](#contact), so visitors can save my contact info to their phone or computer
+- **Dec 10, 2026** — On phones, visitors can now swipe sideways through the photos in the [Project Showcase](#project-showcase) and the [Gallery](./gallery/)
+- **Dec 10, 2026** — Added a thin line at the top of every page that fills as you scroll, to show how far down the page you are
 - **Dec 10, 2026** — Added 3 new helpful links: a guide to laser cutting aluminum, Amada's laser cutting machines page, and a fume safety page, to [Helpful Links](./resources/HELPFUL_LINKS.md)
 - **Dec 9, 2026** — Added a photo of a customer print to the drawing step on [How a Laser Job Runs](./how-it-works/#the-drawing) and to the [Gallery](./gallery/)
 - **Dec 9, 2026** — Added a photo of an SPI digital caliper and a tape measure to the check step on [How a Laser Job Runs](./how-it-works/#the-check) and to the [Gallery](./gallery/)
@@ -155,7 +159,7 @@
 <a id="what-i-do"></a>
 ## 🔧 What I Do
 
-At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I do CNC laser programming and I run the lasers, including machines with full automation. I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, and galvanized steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.
+At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I do CNC laser programming and I run the lasers, including machines with full automation. I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.
 
 <div class="photo-grid" style="grid-template-columns: minmax(0, 300px);">
 
@@ -243,6 +247,7 @@ The links below go to official Amada pages so you can see the equipment. I have 
   <img alt="Aluminum" title="Aluminum" src="https://img.shields.io/badge/Aluminum-d2b48c?style=for-the-badge&labelColor=1c1f24">
   <img alt="HRPO" title="HRPO (hot rolled pickled and oiled) steel" src="https://img.shields.io/badge/HRPO-d2b48c?style=for-the-badge&labelColor=1c1f24">
   <img alt="Galvanized" title="Galvanized steel" src="https://img.shields.io/badge/Galvanized-d2b48c?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Cold rolled" title="Cold rolled steel" src="https://img.shields.io/badge/Cold_rolled-d2b48c?style=for-the-badge&labelColor=1c1f24">
   <img alt="Usually 22 gauge sheet up to 10 gauge" title="Usually 22 gauge sheet up to 10 gauge" src="https://img.shields.io/badge/10%E2%80%9322_gauge-c5d0d8?style=for-the-badge&labelColor=1c1f24">
   <img alt="Plate from 1/8 inch to 1 1/4 inch" title="Plate from 1/8 inch to 1 1/4 inch" src="https://img.shields.io/badge/1%2F8_in_%E2%80%93_1_1%2F4_in_plate-c5d0d8?style=for-the-badge&labelColor=1c1f24">
   <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Works_within_a_shop_tolerance_of_.003_inch-c5d0d8?style=for-the-badge&labelColor=1c1f24">
@@ -272,7 +277,7 @@ The links below go to official Amada pages so you can see the equipment. I have 
     </td>
     <td width="50%" valign="top">
       <span class="skill-label">🔩 Materials</span>
-      <p>Stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, and galvanized steel</p>
+      <p>Stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel</p>
     </td>
   </tr>
   <tr>
@@ -327,7 +332,7 @@ The links below go to official Amada pages so you can see the equipment. I have 
     <ul>
       <li>Program the CNC lasers for the shop</li>
       <li>Run Amada lasers (3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation) on 2nd shift in a precision metal fabrication shop</li>
-      <li>Program and cut stainless steel, aluminum, HRPO steel, and galvanized steel, usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch</li>
+      <li>Program and cut stainless steel, aluminum, HRPO steel, galvanized steel, and cold rolled steel, usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch</li>
       <li>Apply setup, quality-control, and machine-maintenance experience to keep jobs accurate and on schedule</li>
     </ul>
   </div>
