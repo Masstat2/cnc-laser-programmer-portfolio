@@ -1,6 +1,6 @@
 ---
 title: "Materials I Cut"
-description: "The metals and thicknesses shown on this site, with links to the photos and project pages."
+description: "Metals I cut on Amada CNC lasers: 304 stainless, 5052 aluminum, HRPO, galvanized and cold-rolled steel, usually 22 gauge to 10 gauge, with photos."
 permalink: /materials/
 ---
 
