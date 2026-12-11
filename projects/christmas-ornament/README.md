@@ -1,6 +1,6 @@
 ---
-title: "Christmas Ornament with Company Logo"
-description: "Cut from 3/16\" stainless steel on the laser, then run through the Costa for a textured finish."
+title: "Christmas Ornament"
+description: "A company logo Christmas ornament cut from 3/16\" stainless steel on the laser, then run through the Costa for a textured finish."
 permalink: /projects/christmas-ornament/
 image:
   path: /assets/share/christmas-ornament.jpg

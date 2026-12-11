@@ -1,6 +1,6 @@
 ---
 title: "Machines I Run"
-description: "Amada lasers: 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation"
+description: "The Amada CNC lasers I program and run as a CNC Laser Programmer & Operator: 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation."
 permalink: /machines/
 image:
   path: /assets/share/machines.jpg

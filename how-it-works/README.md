@@ -1,6 +1,6 @@
 ---
 title: "How a Laser Job Runs"
-description: "This page is a simple walk-through for shop bosses and recruiters who have never stood next to a laser."
+description: "A simple walk-through of how a CNC laser job runs, from drawing to nest, cut, check and ready to ship, for shop bosses and recruiters."
 permalink: /how-it-works/
 image:
   path: /assets/share/how-it-works.jpg

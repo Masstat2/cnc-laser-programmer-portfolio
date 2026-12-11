@@ -18,8 +18,9 @@ relative_links:
 
 # Use a large photo when the site is shared. The photo is already
 # published on the site (Amada FOL 3015 AJ 4kW laser with automation).
-twitter:
-  card: summary_large_image
+# No "twitter:" block on purpose: jekyll-seo-tag already defaults to a
+# large card when a share photo is set, and a twitter block with no
+# username prints an empty twitter:site "@" tag on every page.
 
 # Use the custom default layout (theme toggle, GLightbox, site.js)
 # on every page, including Markdown files with no front matter.

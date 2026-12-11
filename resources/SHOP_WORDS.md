@@ -1,6 +1,6 @@
 ---
 title: "Shop Words Explained"
-description: "Simple definitions of shop terms used on this site, written for readers who may be new to laser cutting."
+description: "Simple definitions of CNC laser and sheet-metal shop terms used on this site, like HRPO, gauge, nest and kerf, for readers new to laser cutting."
 ---
 <a id="top"></a>
 <p align="center">
