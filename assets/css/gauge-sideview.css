@@ -1,0 +1,218 @@
+/* Gauge Thickness Side View. Loaded only by /materials/.
+   Uses the site's theme variables (--steel-plate, --ember, ...) from style.css,
+   so dark and light themes apply automatically. */
+
+.gsv {
+  margin: 1.5rem 0 2rem;
+  padding: 18px 18px 16px;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-radius: 10px;
+  box-shadow: inset 0 1px 0 var(--card-sheen);
+  min-width: 0;
+}
+.gsv *, .gsv *::before, .gsv *::after { box-sizing: border-box; }
+.markdown-body .gsv h2 {
+  margin: 0 0 0.4rem;
+  padding: 0;
+  border: 0;
+}
+.gsv .gsv-lead { margin: 0 0 0.9rem; color: var(--muted-bright); }
+.gsv .gsv-label {
+  margin: 0 0 6px;
+  color: var(--ember-hot);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Quick presets */
+.gsv .gsv-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.gsv .gsv-presets li { margin: 0; padding: 0; min-width: 0; }
+.gsv .gsv-btn {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--steel-edge);
+  border-radius: 999px;
+  background: var(--steel-night);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.15s;
+}
+.gsv .gsv-btn:hover { border-color: var(--ember); }
+.gsv .gsv-btn:active { transform: translateY(1px); }
+.gsv .gsv-btn[aria-pressed="true"] {
+  border-color: var(--ember);
+  background: var(--ember-wash);
+  box-shadow: 0 0 0 1px var(--ember);
+  color: var(--ember-hot);
+  font-weight: 600;
+}
+.gsv .gsv-btn small { display: block; color: var(--muted); font-size: 0.75rem; font-weight: 400; }
+.gsv .gsv-btn:focus-visible,
+.gsv select:focus-visible {
+  outline: 2px solid var(--ember-hot);
+  outline-offset: 2px;
+}
+
+/* Two pickers */
+.gsv .gsv-pickers {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 12px;
+  align-items: stretch;
+  margin: 0 0 1rem;
+}
+.gsv .gsv-card {
+  min-width: 0;
+  margin: 0;
+  padding: 10px 14px 14px;
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-edge);
+  border-radius: 8px;
+  border-top: 3px solid var(--gsv-accent, var(--ember));
+}
+.gsv .gsv-card.is-b { --gsv-accent: var(--ember-hot); }
+.gsv .gsv-card.is-a { --gsv-accent: var(--muted-bright); }
+.gsv .gsv-card legend {
+  padding: 0 6px;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1rem;
+}
+.gsv .gsv-field { display: flex; flex-direction: column; gap: 4px; margin: 8px 0 0; min-width: 0; }
+.gsv .gsv-field label { font-size: 0.85rem; color: var(--muted-bright); }
+.gsv select {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--steel-edge);
+  border-radius: 6px;
+  background: var(--steel-night);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+}
+.gsv .gsv-swap {
+  align-self: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--steel-edge);
+  border-radius: 50%;
+  background: var(--steel-night);
+  color: var(--ember-hot);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.gsv .gsv-swap:hover { border-color: var(--ember); }
+.gsv .gsv-swap:focus-visible { outline: 2px solid var(--ember-hot); outline-offset: 2px; }
+
+/* Drawing */
+.gsv .gsv-stage {
+  min-width: 0;
+  margin: 0 0 1rem;
+  border: 1px solid var(--steel-edge);
+  border-radius: 8px;
+  background:
+    linear-gradient(180deg, transparent 0, var(--ember-wash) 100%),
+    var(--steel-night);
+  overflow: hidden;
+}
+.gsv .gsv-svg { display: block; width: 100%; height: auto; }
+.gsv .gsv-svg text { font-family: var(--font-sans); fill: var(--text); }
+.gsv .gsv-svg .t-muted { fill: var(--muted-bright); }
+.gsv .gsv-svg .t-dim { fill: var(--muted); }
+.gsv .gsv-svg .t-hot { fill: var(--ember-hot); font-weight: 700; }
+.gsv .gsv-svg .t-b { font-weight: 700; }
+.gsv .gsv-svg .tick { stroke: var(--muted); stroke-width: 1; }
+.gsv .gsv-svg .axis { stroke: var(--muted-bright); stroke-width: 1.5; }
+.gsv .gsv-svg .grid { stroke: var(--steel-hairline); stroke-width: 1; stroke-dasharray: 3 4; }
+.gsv .gsv-svg .base { stroke: var(--muted-bright); stroke-width: 2; }
+.gsv .gsv-svg .slab { stroke: var(--text); stroke-opacity: 0.55; stroke-width: 1; filter: drop-shadow(0 4px 5px rgba(0, 0, 0, 0.35)); }
+.gsv .gsv-svg .shine { stroke: #fff; stroke-opacity: 0.55; stroke-width: 1; }
+.gsv .gsv-svg .tol { fill: var(--ember); stroke: var(--ember-hot); stroke-width: 1; }
+.gsv .gsv-svg .tol-line { stroke: var(--ember-hot); stroke-width: 1.5; fill: none; }
+.gsv .gsv-svg .dim { stroke: var(--ember-hot); stroke-width: 1.5; }
+.gsv .gsv-svg .halo { fill: none; stroke: var(--ember-hot); stroke-width: 1; stroke-dasharray: 3 3; opacity: 0.8; }
+
+/* Metal finishes (gradient stops). Dark theme default, light theme below. */
+.gsv .m-steel-1 { stop-color: #9aa5b0; } .gsv .m-steel-2 { stop-color: #6a7480; } .gsv .m-steel-3 { stop-color: #454c55; }
+.gsv .m-ss-1    { stop-color: #f2f6f9; } .gsv .m-ss-2    { stop-color: #b9c3cc; } .gsv .m-ss-3    { stop-color: #8a95a0; }
+.gsv .m-al-1    { stop-color: #e4e8ec; } .gsv .m-al-2    { stop-color: #c1c8cf; } .gsv .m-al-3    { stop-color: #a3acb5; }
+html[data-theme="light"] .gsv .m-steel-1 { stop-color: #8a95a1; }
+html[data-theme="light"] .gsv .m-steel-2 { stop-color: #5d6772; }
+html[data-theme="light"] .gsv .m-steel-3 { stop-color: #3a414a; }
+html[data-theme="light"] .gsv .m-ss-1 { stop-color: #e9eef2; }
+html[data-theme="light"] .gsv .m-ss-2 { stop-color: #aeb8c2; }
+html[data-theme="light"] .gsv .m-ss-3 { stop-color: #7d8893; }
+html[data-theme="light"] .gsv .m-al-1 { stop-color: #d3d9df; }
+html[data-theme="light"] .gsv .m-al-2 { stop-color: #b0b8c1; }
+html[data-theme="light"] .gsv .m-al-3 { stop-color: #939ca6; }
+html[data-theme="light"] .gsv .gsv-svg .shine { stroke: #fff; stroke-opacity: 0.8; }
+html[data-theme="light"] .gsv .gsv-svg .slab { stroke: #1c1f24; stroke-opacity: 0.5; }
+
+/* Readouts */
+.gsv .gsv-read {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 0.8rem;
+}
+.gsv .gsv-rcard {
+  min-width: 0;
+  margin: 0;
+  padding: 10px 14px;
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-edge);
+  border-left: 4px solid var(--gsv-accent, var(--ember));
+  border-radius: 8px;
+}
+.gsv .gsv-rcard.is-a { --gsv-accent: var(--muted-bright); }
+.gsv .gsv-rcard.is-b { --gsv-accent: var(--ember-hot); }
+.gsv .gsv-rcard h3 { margin: 0 0 2px; padding: 0; border: 0; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.gsv .gsv-rname { margin: 0 0 4px; color: var(--text); font-weight: 600; overflow-wrap: anywhere; }
+.gsv .gsv-rbig { margin: 0; color: var(--ember-hot); font-size: 1.5rem; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }
+.gsv .gsv-rbig span { color: var(--text); font-size: 1rem; font-weight: 600; }
+.gsv .gsv-rtol { margin: 4px 0 0; color: var(--muted-bright); font-size: 0.85rem; }
+.gsv .gsv-ratio {
+  margin: 0 0 0.8rem;
+  padding: 12px 16px;
+  background: var(--ember-wash);
+  border: 1px solid var(--ember);
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.gsv .gsv-ratio strong { color: var(--ember-hot); }
+.gsv .gsv-note { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.85rem; }
+.gsv .gsv-note a { color: var(--ember-hot); }
+
+@media (max-width: 760px) {
+  .gsv { padding: 14px 12px 12px; }
+  .gsv .gsv-pickers { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .gsv .gsv-swap { justify-self: center; width: 100%; max-width: 160px; border-radius: 22px; }
+  .gsv .gsv-read { grid-template-columns: minmax(0, 1fr); }
+  .gsv .gsv-presets { flex-direction: column; }
+  .gsv .gsv-presets .gsv-btn { width: 100%; border-radius: 10px; }
+  .gsv .gsv-ratio { font-size: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gsv .gsv-btn { transition: none; }
+}
