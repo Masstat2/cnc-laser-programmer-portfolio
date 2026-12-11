@@ -1,0 +1,10 @@
+# 3D Display Models
+
+Display model made from a photo of my part, not a CAD file.
+
+- `hrpo-12ga-door-latch.stl` — 12 gauge HRPO slider door latch (opens in GitHub's built-in 3D viewer)
+- `hrpo-12ga-door-latch.glb` — Same model for the website 3D viewer
+
+
+
+
