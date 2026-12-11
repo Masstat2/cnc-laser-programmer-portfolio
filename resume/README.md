@@ -1,6 +1,6 @@
 ---
 title: "Resume"
-description: "I am a CNC Laser Programmer & Operator with 3+ years of CNC experience."
+description: "Resume of Jason Vines, CNC Laser Programmer & Operator at Metalworking Solutions with 3+ years of CNC experience on Amada lasers. PDF download."
 permalink: /resume/
 ---
 
