@@ -229,8 +229,36 @@
     if (manual && live && Math.abs((window.pageYOffset || 0) - manualY) > 24) leaveManual();
     if (inView && !manual) queue();
   }, { passive: true });
-  window.addEventListener('resize', queue);
-  window.addEventListener('load', queue);
+  /* Phone only: the pinned card is short, so a tall empty gap shows below it while you
+     scroll through the cut. Lift the step list so it sits just under the card for as long
+     as the card is pinned. The list stays in normal page flow, so nothing below it jumps,
+     and it is back in its normal place once the card unpins. */
+  var legend = root.querySelector('.sc-legend');
+  var phoneQuery = window.matchMedia ? window.matchMedia('(max-width: 600px)') : null;
+  var legendShift = 0;
+  function placeLegend() {
+    if (!legend) return;
+    var shift = 0;
+    if (live && phoneQuery && phoneQuery.matches && spacer) {
+      var top = parseFloat(getComputedStyle(stage).top) || 0;
+      var span = spacer.offsetHeight;
+      var runwayTop = runway.getBoundingClientRect().top;
+      var pinned = span > 0 && runwayTop <= top + 0.5 && runwayTop >= top - span - 0.5;
+      if (pinned) {
+        var naturalTop = legend.getBoundingClientRect().top - legendShift;
+        var underCard = stage.getBoundingClientRect().bottom + 12;
+        shift = Math.min(0, underCard - naturalTop);
+      }
+    }
+    if (Math.abs(shift - legendShift) > 0.1) {
+      legendShift = shift;
+      legend.style.transform = shift ? 'translateY(' + shift.toFixed(1) + 'px)' : '';
+    }
+  }
+  window.addEventListener('scroll', placeLegend, { passive: true });
+
+  window.addEventListener('resize', function () { queue(); placeLegend(); });
+  window.addEventListener('load', function () { queue(); placeLegend(); });
 
   /* ---- go ---- */
   if (live) {
@@ -242,6 +270,7 @@
   if (controls) controls.hidden = false;
   scrub.value = Math.round((manual ? manualP : 0) * 1000);
   render();
+  placeLegend();
   announced = userMoved || false;
   setTimeout(function () { announced = true; }, 1500);
 })();

@@ -39,10 +39,10 @@ image:
 <div class="spin3d-layout">
 <div class="spin3d-stage">
 <span class="spin3d-badge" aria-hidden="true">3D display model</span>
-<model-viewer id="spin3d-model" src="{{ '/assets/models/hrpo-12ga-door-latch.glb' | relative_url }}" alt="3D display model of Jason's 12 gauge HRPO slider door latch" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" shadow-intensity="1" shadow-softness="0.8" exposure="1.05" environment-image="neutral" camera-orbit="20deg 68deg auto" interaction-prompt="none" loading="eager">
+<model-viewer id="spin3d-model" src="{{ '/assets/models/hrpo-12ga-door-latch.glb' | relative_url }}" alt="3D display model of Jason's 12 gauge HRPO slider door latch" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" shadow-intensity="1" shadow-softness="0.8" exposure="1.05" environment-image="neutral" camera-orbit="20deg 68deg auto" interaction-prompt="none" loading="eager" disable-zoom>
 <div slot="poster" class="spin3d-poster"><img src="{{ '/projects/images/slider-door-latch-12ga-800.webp' | relative_url }}" alt="Photo of the real 12 gauge HRPO slider door latch" width="800" height="884" decoding="async"></div>
 </model-viewer>
-<span class="spin3d-hint" aria-hidden="true"><span class="spin3d-hint-mouse">Drag to spin · Scroll to zoom</span><span class="spin3d-hint-touch">Drag to spin · Swipe up or down to scroll</span></span>
+<span class="spin3d-hint" aria-hidden="true"><span class="spin3d-hint-mouse">Drag to spin</span><span class="spin3d-hint-touch">Drag to spin · Swipe up or down to scroll</span></span>
 </div>
 <div class="spin3d-panel">
 <p class="spin3d-panel-title">Quick views</p>
