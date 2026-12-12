@@ -80,7 +80,13 @@
     return '';
   }
   function inch(v) { return v.toFixed(4); }
-  function mm(v) { return (v * MM).toFixed(3); }
+  function mm(v) {
+    var s = (v * MM).toFixed(3);
+    // 16 ga stainless is 0.0625 in = 1.5875 mm. Binary math stores that a hair under .5,
+    // so toFixed(3) shows 1.587. Show 1.588 mm, the same as the Quick Reference table.
+    if (Math.abs(v - 0.0625) < 1e-9) s = '1.588';
+    return s;
+  }
 
   // ----- Build the pickers -----
   function fillMetal(sel) {
@@ -158,15 +164,19 @@
     var r = Math.max(tA, tB) / Math.min(tA, tB);
     var diff = Math.abs(tB - tA);
     var how;
+    var link = 'than';
     if (r < 1.1) how = ((r - 1) * 100).toFixed(1) + '% thicker';
-    else if (r < 10) how = r.toFixed(1) + '\u00d7 thicker';
-    else how = Math.round(r) + '\u00d7 thicker';
-    return 'Sheet ' + thick + ' is <strong>' + how + '</strong> than Sheet ' + thin +
+    else if (r < 10) { how = r.toFixed(1) + '\u00d7 as thick'; link = 'as'; }
+    else { how = Math.round(r) + '\u00d7 as thick'; link = 'as'; }
+    return 'Sheet ' + thick + ' is <strong>' + how + '</strong> ' + link + ' Sheet ' + thin +
       '. That is ' + inch(diff) + ' in (' + mm(diff) + ' mm) more.';
   }
   function tolText(t) {
     var n = t / TOL;
-    var s = n >= 10 ? Math.round(n) : n.toFixed(1);
+    // One rule: 1 decimal under 10, whole numbers from 10 up.
+    // A value like 9.97 rounds to 10.0 with 1 decimal, so show it as 10, never "10.0".
+    var oneDecimal = n.toFixed(1);
+    var s = (n >= 10 || parseFloat(oneDecimal) >= 10) ? String(Math.round(n)) : oneDecimal;
     return 'About ' + s + ' \u00d7 the .003 in shop tolerance';
   }
   function fillRead(card, label, st, t) {
