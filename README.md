@@ -159,6 +159,10 @@
 <a id="whats-new"></a>
 ## 🆕 What's New
 
+- **Dec 11, 2026** — New: a real-size .003" tolerance ruler on the [home page](#tolerance-ruler), which shows how tiny three thousandths of an inch really is
+- **Dec 11, 2026** — New: Gauge Thickness Side View on [Materials](./materials/#gauge-side-view), where you can see sheets from 22 gauge up to 10 gauge side by side
+- **Dec 11, 2026** — New: "Cut It Yourself" scroll replay on [How a Laser Job Runs](./how-it-works/#cut-it-yourself), where you watch a laser cut a sample bracket as you scroll down
+- **Dec 11, 2026** — New: Spin-a-Part 3D viewer of my 12 gauge HRPO door latch on [Projects](./projects/#spin-a-part-3d). Drag to spin a 3D display model made from a photo of my part, not a CAD file
 - **Dec 10, 2026** — Added a QR code that opens my website to the top of my [resume PDF](./resume/Jason_Vines_Resume.pdf)
 - **Dec 10, 2026** — Added a [Save my contact](./assets/jason-vines.vcf) card to [Contact](#contact), so visitors can save my contact info to their phone or computer
 - **Dec 10, 2026** — On phones, visitors can now swipe sideways through the photos in the [Project Showcase](#project-showcase) and the [Gallery](./gallery/)
