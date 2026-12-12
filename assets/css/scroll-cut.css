@@ -416,6 +416,9 @@ html[data-theme="light"] .scroll-cut .sc-stage {
 /* ---------- phones ---------- */
 @media (max-width: 600px) {
   .scroll-cut { --sc-scroll: clamp(420px, 105vh, 1200px); }
+  /* Phone: while the card is pinned, scroll-cut.js lifts the step list up so it sits
+     just under the card instead of leaving a tall empty gap below it. */
+  .scroll-cut.sc-live .sc-legend { position: relative; z-index: 1; }
   .scroll-cut .sc-stage { padding: 8px; }
   .scroll-cut .sc-pill { font-size: 0.82rem; padding: 4px 10px; }
   .scroll-cut .sc-pct { font-size: 0.78rem; }
