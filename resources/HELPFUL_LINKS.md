@@ -102,6 +102,11 @@ These are free articles and charts from other sources, shared here as links.
 - [Guide to designing bend reliefs](https://sendcutsend.com/blog/guide-to-designing-bend-reliefs/) - Source: SendCutSend. Explains the small notches at the end of a bend line that keep metal from tearing when it is bent.
 - [Common line cutting](https://lasernest.co.uk/common-line-cutting/) - Source: LaserNest. Shows how two parts that share a straight edge can be cut in one pass, which saves metal and time.
 - [Overcoming the problems with laser cutting of aluminium](https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-problems-with-laser-cutting-of-aluminium-and-how-do-i-overcome-them) - Source: TWI. Explains why aluminum is harder to laser cut than steel and what helps.
+- [V-factory](https://www.amada.eu/me-en/products/amada-industry-40-solutions/v-factory-iot-remote-support/v-factory) - Source: Amada. Amada's own page about a tool that shows how Amada machines are running, like when they stop and how much material they use.
+- [Better material surface, better laser cutting](https://www.thefabricator.com/thefabricator/article/lasercutting/better-material-surface-better-laser-cutting) - Source: The Fabricator. Shows that clean pickled steel like HRPO cuts faster and more evenly than rough black hot-rolled steel.
+- [How to avoid collisions in laser cutting](https://www.thefabricator.com/thefabricator/article/lasercutting/how-to-avoid-collisions-in-laser-cutting) - Source: The Fabricator. Explains how to keep cut parts from tipping up and hitting the cutting head.
+- [Automated part sorting for laser cutting gets flexible](https://www.thefabricator.com/thefabricator/article/lasercutting/automated-part-sorting-for-laser-cutting-gets-flexible) - Source: The Fabricator. Covers robots that pick finished parts off the sheet, the next step after load and unload towers.
+- [Design Guidelines for Sheet Metal Fabrication](https://www.protolabs.com/services/sheet-metal-fabrication/design-guidelines/) - Source: Protolabs. Has charts of the smallest holes and features, and the tolerances, that sheet metal shops use.
 
 On this site: [G-Code & M-Code Quick Reference](./GCODE_CHEAT_SHEET.md), a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).
 {:.sheet-ref}
