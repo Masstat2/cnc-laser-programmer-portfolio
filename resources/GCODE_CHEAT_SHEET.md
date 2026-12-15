@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "G-Code & M-Code Quick Reference"
+title: "Code Reference (general)"
 description: "This is a general reference compiled from the sources listed at the bottom of the page. It is not a machine manual, and it is not tied to any one brand of control."
 body_class: gcode-sheet-page
 ---
@@ -9,7 +9,7 @@ body_class: gcode-sheet-page
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">
 </p>
 
-# G-Code & M-Code Quick Reference
+# Code Reference (general)
 
 This is a general reference compiled from the sources listed at the bottom of the page. It is not a machine manual, and it is not tied to any one brand of control.
 
