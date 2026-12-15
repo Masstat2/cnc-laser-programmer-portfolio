@@ -14,7 +14,7 @@ permalink: /materials/
 
 This page lists the metals and thicknesses already shown on this site. The [home page](../) says I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. The same range is also stated on [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and my [Resume](../resume/). The grades I cut include 304 stainless steel and 5052 aluminum.
 
-<link rel="stylesheet" href="{{ '/assets/css/gauge-sideview.css' | relative_url }}">
+<link rel="stylesheet" href="../assets/css/gauge-sideview.css">
 
 <section id="gauge-side-view" class="gsv" aria-labelledby="gsv-heading">
 <h2 id="gsv-heading">📐 Gauge Thickness Side View</h2>

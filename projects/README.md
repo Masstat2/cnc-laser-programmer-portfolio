@@ -30,7 +30,7 @@ image:
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
 </p>
 
-<link rel="stylesheet" href="{{ '/assets/css/part-3d-viewer.css' | relative_url }}">
+<link rel="stylesheet" href="../assets/css/part-3d-viewer.css">
 
 <section id="spin-a-part-3d" class="spin3d" aria-labelledby="spin-a-part-3d-title">
 <h2 id="spin-a-part-3d-title" class="spin3d-title">🔄 Spin a Part in 3D</h2>
@@ -39,8 +39,8 @@ image:
 <div class="spin3d-layout">
 <div class="spin3d-stage">
 <span class="spin3d-badge" aria-hidden="true">3D display model</span>
-<model-viewer id="spin3d-model" src="{{ '/assets/models/hrpo-12ga-door-latch.glb' | relative_url }}" alt="3D display model of Jason's 12 gauge HRPO slider door latch" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" shadow-intensity="1" shadow-softness="0.8" exposure="1.05" environment-image="neutral" camera-orbit="20deg 68deg auto" interaction-prompt="none" loading="eager" disable-zoom>
-<div slot="poster" class="spin3d-poster"><img src="{{ '/projects/images/slider-door-latch-12ga-800.webp' | relative_url }}" alt="Photo of the real 12 gauge HRPO slider door latch" width="800" height="884" decoding="async"></div>
+<model-viewer id="spin3d-model" src="../assets/models/hrpo-12ga-door-latch.glb" alt="3D display model of Jason's 12 gauge HRPO slider door latch" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" shadow-intensity="1" shadow-softness="0.8" exposure="1.05" environment-image="neutral" camera-orbit="20deg 68deg auto" interaction-prompt="none" loading="eager" disable-zoom>
+<div slot="poster" class="spin3d-poster"><img src="images/slider-door-latch-12ga-800.webp" alt="Photo of the real 12 gauge HRPO slider door latch" width="800" height="884" decoding="async"></div>
 </model-viewer>
 <span class="spin3d-hint" aria-hidden="true"><span class="spin3d-hint-mouse">Drag to spin</span><span class="spin3d-hint-touch">Drag to spin · Swipe up or down to scroll</span></span>
 </div>
@@ -58,7 +58,7 @@ image:
 <li><strong>Material:</strong> 12 gauge HRPO steel</li>
 </ul>
 <div class="spin3d-links">
-<a class="spin3d-link" href="{{ '/projects/images/slider-door-latch-12ga.jpg' | relative_url }}">📷 See the real part photo</a>
+<a class="spin3d-link" href="images/slider-door-latch-12ga.jpg">📷 See the real part photo</a>
 <a class="spin3d-link" href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/assets/models/hrpo-12ga-door-latch.stl">🧊 Open the 3D file on GitHub</a>
 </div>
 </div>

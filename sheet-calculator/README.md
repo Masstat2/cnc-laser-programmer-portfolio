@@ -4,7 +4,7 @@ description: "Type a sheet size, a part size and the spacing to see how many rec
 permalink: /sheet-calculator/
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/sheet-calculator.css' | relative_url }}">
+<link rel="stylesheet" href="../assets/css/sheet-calculator.css">
 
 <a id="top"></a>
 <p align="center">
