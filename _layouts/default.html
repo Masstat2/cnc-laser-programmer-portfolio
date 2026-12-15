@@ -171,6 +171,23 @@
     <!-- Panzoom 4.6.2, MIT License, Copyright Timmy Willison. Self-hosted; see assets/vendor/panzoom/LICENSE. -->
     <script src="{{ "/assets/vendor/panzoom/panzoom.min.js?v=" | append: site.github.build_revision | relative_url }}"></script>
     <script src="{{ "/assets/js/pizzazz.js?v=" | append: site.github.build_revision | relative_url }}"></script>
+    <!-- Dec 15: page widget scripts moved here from the .md files, because GitHub's README view showed each <script> tag as raw text. Same files, same order, defer. -->
+    {%- if page.url == '/' or page.url == '/index.html' %}
+    <script src="{{ "/assets/js/tolerance-ruler.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
+    {%- endif %}
+    {%- if page.url == '/how-it-works/' %}
+    <script src="{{ "/assets/js/scroll-cut.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
+    {%- endif %}
+    {%- if page.url == '/materials/' %}
+    <script src="{{ "/assets/js/gauge-sideview.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
+    {%- endif %}
+    {%- if page.url == '/projects/' %}
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+    <script src="{{ "/assets/js/part-3d-viewer.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
+    {%- endif %}
+    {%- if page.url == '/sheet-calculator/' %}
+    <script src="{{ "/assets/js/sheet-calculator.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
+    {%- endif %}
     {% include look-foot.html %}
   <script data-goatcounter="https://masstat2.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   </body>
