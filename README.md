@@ -430,8 +430,13 @@ The links below go to official Amada pages so you can see the equipment. I have 
 
 <div class="job-strip">
 
-<figure class="job-strip-item job-strip-text">
-  <a href="how-it-works/#the-drawing" title="See this step on How a Laser Job Runs"><span class="job-strip-box" aria-hidden="true">1</span></a>
+<figure class="job-strip-item">
+  <a href="projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/drawing-hinge-guard-dec9-800.webp">
+      <img src="projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
   <figcaption class="photo-caption"><strong>The drawing</strong><br><em>A laser job starts from the drawing of the part. The nest is lined up with the print or the forming plan.</em></figcaption>
 </figure>
 
@@ -475,9 +480,14 @@ The links below go to official Amada pages so you can see the equipment. I have 
   <figcaption class="photo-caption"><strong>The tower</strong><br><em>Amada AS LUL 3015 tower automation (photo I took at work)</em></figcaption>
 </figure>
 
-<figure class="job-strip-item job-strip-text">
-  <a href="how-it-works/#the-check" title="See this step on How a Laser Job Runs"><span class="job-strip-box" aria-hidden="true">6</span></a>
-  <figcaption class="photo-caption"><strong>The check</strong><br><em>Checking is part of the job. Quality control is one of my skills.</em></figcaption>
+<figure class="job-strip-item">
+  <a href="projects/images/caliper-and-tape-check-dec9.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/caliper-and-tape-check-dec9-800.webp">
+      <img src="projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" height="1136" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><strong>The check</strong><br><em>Checking parts with an SPI digital caliper and a tape measure. Quality control is one of my skills.</em></figcaption>
 </figure>
 
 <figure class="job-strip-item">
