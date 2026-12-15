@@ -74,6 +74,34 @@ image:
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
 </p>
 
+<a id="part-stories"></a>
+## Part stories
+
+### 12 gauge HRPO slider door latch
+
+- This is a slider door latch, cut from 12 gauge HRPO steel.
+- It was cut on the Amada FO 4020NT.
+- It is one of the parts I have programmed and cut.
+- You can [spin a 3D display model](#spin-a-part-3d) of it on my Projects page. The model was made from a photo of my part, not a CAD file.
+- I work within a shop tolerance of .003 inch.
+
+### 14 gauge galvanized plate
+
+- This is a 14 gauge galvanized plate, cut on the Amada FOL 3015 AJ 4kW.
+- It is one of the parts I have programmed and cut.
+- Another photo shows the plate with two rows of holes and corner chamfers, on a pallet.
+- A close-up shows a small laser-etched marking on the plate.
+- I work within a shop tolerance of .003 inch.
+
+### [Slotted panel in 11 gauge HRPO](slotted-panel/)
+
+- This slotted panel was laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled) on the Amada FOL 3015 AJ 4kW.
+- I laser engraved the marking first, then cut the part out.
+- I put a .001" micro tab in each slot so the knockouts stay in place while the sheet is cut, so they can't tip up and hit the cutting head.
+- After cutting, I knocked them out with an air hammer.
+- Every slot came out clean, even and the same size from row to row.
+- I work within a shop tolerance of .003 inch.
+
 <a id="slotted-panel"></a>
 ## 🔩 [Slotted Panel in 11 Gauge HRPO](slotted-panel/)
 
