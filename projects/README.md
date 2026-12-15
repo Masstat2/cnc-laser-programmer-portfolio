@@ -67,8 +67,6 @@ image:
 <p class="spin3d-status" role="status" aria-live="polite"></p>
 </section>
 
-<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
-<script src="{{ '/assets/js/part-3d-viewer.js' | relative_url }}" defer></script>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">

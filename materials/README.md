@@ -43,7 +43,6 @@ This page lists the metals and thicknesses already shown on this site. The [home
 </div>
 <p class="gsv-note">Both sheets are drawn edge-on at the same scale, so the ruler on the left tells you the real thickness. The small orange mark on the right is .003 in, the shop tolerance I work within, drawn at that same scale. It is tiny on purpose. This is a simple drawing from nominal gauge numbers, not a measurement of my parts. Real sheet can vary a little, so use a caliper or the material cert when it matters. Thicknesses come from <a href="https://www.engineeringtoolbox.com/gauge-sheet-d_915.html">The Engineering Toolbox, "Weight vs. Gauges Chart"</a>, the same chart as the <a href="../tips/">Laser Cutting Quick Reference</a>. That chart lists galvanized gauges a little thicker than plain steel (14 gauge galvanized is 0.079 in), so check galvanized with a caliper. The 1/8", 3/16", 1/4" and 3/4" sizes are the thicknesses of parts shown in the photos on this page.</p>
 </section>
-<script src="{{ '/assets/js/gauge-sideview.js' | relative_url }}" defer></script>
 
 The table below lists only the specific gauges and thicknesses that appear in photo captions, file names, or project write-ups. A gauge-to-thickness chart is on the [Laser Cutting Quick Reference](../tips/) page.
 

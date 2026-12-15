@@ -103,36 +103,10 @@
 </p>
 
 <figure class="laser-line-wrap">
-<svg class="laser-line-drawing" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-labelledby="laser-line-title">
-  <title id="laser-line-title">Original decorative drawing — not a real cutting program, and not a photo of parts or equipment.</title>
-  <style>
-    .ll {
-      fill: none;
-      stroke: #ffb000;
-      stroke-width: 2.2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-    .ll-draw {
-      stroke-dasharray: 1;
-      stroke-dashoffset: 1;
-      animation: ll-draw 3.2s ease forwards;
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .ll-draw { animation: none; stroke-dashoffset: 0; }
-    }
-    @keyframes ll-draw { to { stroke-dashoffset: 0; } }
-  </style>
-  <!-- Original decorative plate outline. Not a production part and not a cutting program. -->
-  <g class="ll ll-draw" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
-    <path pathLength="1" d="M40 44 h248 a16 16 0 0 1 16 16 v120 H220 v-40 h-56 v40 H40 Z"/>
-    <rect pathLength="1" x="64" y="72" width="80" height="22" rx="7"/>
-    <rect pathLength="1" x="64" y="108" width="80" height="22" rx="7"/>
-    <circle pathLength="1" cx="86" cy="164" r="8"/>
-    <circle pathLength="1" cx="154" cy="164" r="8"/>
-    <animate attributeName="stroke-dashoffset" from="1" to="0" dur="3.2s" fill="freeze" begin="0s"/>
-  </g>
-</svg>
+<picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/laser-line-decoration-static.svg">
+    <img class="laser-line-drawing" src="assets/laser-line-decoration.svg" alt="Original decorative drawing — not a real cutting program, and not a photo of parts or equipment." width="400" height="240">
+  </picture>
   <figcaption class="photo-caption">Original decorative drawing — not a real cutting program, and not a photo of parts or equipment.</figcaption>
 </figure>
 
@@ -154,7 +128,6 @@
 </div>
 </section>
 
-<script src="assets/js/tolerance-ruler.js" defer></script>
 
 <a id="whats-new"></a>
 ## 🆕 What's New
@@ -411,29 +384,29 @@ The links below go to official Amada pages so you can see the equipment. I have 
     <details>
     <summary>Earlier work (2011 – 2023)</summary>
 
-    <h3>👥 Production Supervisor</h3>
-    <p><strong>Old Mill Kettle Corn</strong> — Chickamauga, GA</p>
-    <p class="timeline-dates"><em>March 2020 – January 2023</em></p>
-    <ul>
-      <li>Trained staff, reducing errors by 40%; collaborated with engineering to improve product quality by 20%</li>
-      <li>Managed inventory, cutting costs by 15% annually; achieved a 98% on-time delivery rate</li>
-    </ul>
+<h3>👥 Production Supervisor</h3>
+<p><strong>Old Mill Kettle Corn</strong> — Chickamauga, GA</p>
+<p class="timeline-dates"><em>March 2020 – January 2023</em></p>
+<ul>
+  <li>Trained staff, reducing errors by 40%; collaborated with engineering to improve product quality by 20%</li>
+  <li>Managed inventory, cutting costs by 15% annually; achieved a 98% on-time delivery rate</li>
+</ul>
 
-    <h3>📦 Picker</h3>
-    <p><strong>Amazon</strong> — Chattanooga, TN</p>
-    <p class="timeline-dates"><em>July 2015 – March 2020</em></p>
-    <ul>
-      <li>Achieved 99% picking accuracy and exceeded daily targets by 20% using scanning technology for real-time inventory tracking</li>
-    </ul>
+<h3>📦 Picker</h3>
+<p><strong>Amazon</strong> — Chattanooga, TN</p>
+<p class="timeline-dates"><em>July 2015 – March 2020</em></p>
+<ul>
+  <li>Achieved 99% picking accuracy and exceeded daily targets by 20% using scanning technology for real-time inventory tracking</li>
+</ul>
 
-    <h3>🏠 Restoration Technician</h3>
-    <p><strong>ServPro</strong> — LaFayette, GA</p>
-    <p class="timeline-dates"><em>May 2011 – July 2015</em></p>
-    <ul>
-      <li>Restored properties after water, fire, and mold damage while maintaining high safety standards</li>
-    </ul>
+<h3>🏠 Restoration Technician</h3>
+<p><strong>ServPro</strong> — LaFayette, GA</p>
+<p class="timeline-dates"><em>May 2011 – July 2015</em></p>
+<ul>
+  <li>Restored properties after water, fire, and mold damage while maintaining high safety standards</li>
+</ul>
 
-    </details>
+</details>
   </div>
 </div>
 
