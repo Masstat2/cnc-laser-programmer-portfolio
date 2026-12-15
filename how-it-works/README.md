@@ -183,9 +183,7 @@ image:
         <span class="sc-pct"><b class="sc-pct-num">100</b>% cut</span>
       </div>
       <div class="sc-screen">
-      <svg class="sc-svg" viewBox="0 0 640 400" role="img" aria-labelledby="sc-svg-title sc-svg-desc" focusable="false">
-        <title id="sc-svg-title">Demo illustration: a made-up sample bracket being cut</title>
-        <desc id="sc-svg-desc">An original drawing of a flat sample bracket with two round bolt holes, a long center slot and a chamfered outer edge. A glowing laser dot cuts the holes first, then the slot, then the outer edge. This is a demo illustration, not a real cutting program.</desc>
+      <svg class="sc-svg" viewBox="0 0 640 400" role="img" aria-label="Demo illustration: a made-up sample bracket being cut. An original drawing of a flat sample bracket with two round bolt holes, a long center slot and a chamfered outer edge. A glowing laser dot cuts the holes first, then the slot, then the outer edge. This is a demo illustration, not a real cutting program." focusable="false">
         <defs>
           <linearGradient id="sc-sheet-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a424c"/><stop offset=".55" stop-color="#2b3138"/><stop offset="1" stop-color="#343b44"/></linearGradient>
           <linearGradient id="sc-part-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b6672"/><stop offset=".5" stop-color="#46505b"/><stop offset="1" stop-color="#58626e"/></linearGradient>
@@ -246,7 +244,6 @@ image:
   </ol>
   <p class="sc-note">This is an original drawing made for this page. It is not a customer part, and it is not a program from the machine.</p>
   <p class="sc-sr" role="status" aria-live="polite"></p>
-  <script src="{{ "/assets/js/scroll-cut.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
 </section>
 
 <a id="the-skeleton"></a>
