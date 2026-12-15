@@ -71,4 +71,3 @@ permalink: /sheet-calculator/
 - Sheet used is the area of all the parts divided by the area of the whole sheet.
 - A real nest can mix part sizes and shapes, so it can fit more or fewer than this grid.
 
-<script src="{{ '/assets/js/sheet-calculator.js' | relative_url }}" defer></script>
