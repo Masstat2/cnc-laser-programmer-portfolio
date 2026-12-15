@@ -169,7 +169,7 @@ image:
 </div>
 
 <section id="cut-it-yourself" class="scroll-cut" aria-labelledby="sc-title">
-  <link rel="stylesheet" href="{{ "/assets/css/scroll-cut.css?v=" | append: site.github.build_revision | relative_url }}">
+  <link rel="stylesheet" href="../assets/css/scroll-cut.css">
   <div class="sc-head">
     <h2 id="sc-title">🔥 Cut It Yourself</h2>
     <p class="sc-label"><span class="sc-label-dot" aria-hidden="true"></span>Demo illustration — not a real cutting program</p>
