@@ -178,7 +178,7 @@
 - **Dec 2, 2026** — New: [Shop Words Explained](./resources/SHOP_WORDS.md) — simple definitions of shop terms used on this site
 - **Dec 2, 2026** — Added 5 new 14 gauge galvanized part photos to the [Gallery](./gallery/) and the [Project Showcase](#project-showcase)
 - **Dec 2, 2026** and **Dec 1, 2026** — Added new guides to [Helpful Links](./resources/HELPFUL_LINKS.md) (3 links on Dec 2, and 5 links on Dec 1)
-- **Nov 30, 2026** — New: [G-Code & M-Code Quick Reference](./resources/GCODE_CHEAT_SHEET.md)
+- **Nov 30, 2026** — New: [Code Reference (general)](./resources/GCODE_CHEAT_SHEET.md)
 
 <a id="what-i-do"></a>
 ## 🔧 What I Do
@@ -1070,7 +1070,7 @@ Write-ups for the [Slotted Panel in 11 Gauge HRPO](./projects/slotted-panel/) an
 - [🧱 Materials I Cut](./materials/) — the metals and thicknesses shown on this site, with links to the photos
 - [📖 Shop Words Explained](./resources/SHOP_WORDS.md) — simple definitions of shop terms used on this site
 - [🔗 Helpful Links](./resources/HELPFUL_LINKS.md) — free laser cutting, nesting, and safety resources from other sources, with credit to each one
-- [📋 G-Code & M-Code Quick Reference](./resources/GCODE_CHEAT_SHEET.md) — a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual)
+- [📋 Code Reference (general)](./resources/GCODE_CHEAT_SHEET.md) — a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual)
 - [📸 Photo Gallery](./gallery/) — every part and machine photo in one place
 - [🏭 Machines I Run](./machines/) — the Amada lasers and automation I run, with photos
 - [📄 Resume](./resume/) — my resume on one page · [PDF](./resume/Jason_Vines_Resume.pdf)
