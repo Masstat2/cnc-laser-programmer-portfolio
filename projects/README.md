@@ -102,12 +102,22 @@ image:
 - Every slot came out clean, even and the same size from row to row.
 - I work within a shop tolerance of .003 inch.
 
+### [Christmas ornament in 3/16" stainless](christmas-ornament/)
+
+- This is a Christmas ornament with a company logo, cut from 3/16" stainless steel on the Amada FOL 3015 AJ 4kW.
+- After cutting, it was run through the Costa for a textured finish.
+- The hard part was the small letters in "INTO THE STORM." With tiny cutouts in thick stainless, heat builds up fast and the letters can come out uneven or melted.
+- To stop that, I ran a few engraving passes on the letters first to keep the heat down, then made the final cut through.
+- Every letter came out clean and the same.
+- The result: sharp, even letters and a clean bison outline, with a finish that's ready to hang.
+- I work within a shop tolerance of .003 inch.
+
 <a id="slotted-panel"></a>
 ## 🔩 [Slotted Panel in 11 Gauge HRPO](slotted-panel/)
 
 Laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled).
 
-**How I did it:** I laser engraved the part number first, then cut the part out. I put a .001" micro tab in each slot so the knockouts stay in place while the sheet is cut, so they can't tip up and hit the cutting head. After cutting, I knocked them out with an air hammer.
+**How I did it:** I laser engraved the marking first, then cut the part out. I put a .001" micro tab in each slot so the knockouts stay in place while the sheet is cut, so they can't tip up and hit the cutting head. After cutting, I knocked them out with an air hammer.
 
 **The result:** Every slot came out clean, even and the same size from row to row.
 
