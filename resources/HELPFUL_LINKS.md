@@ -108,8 +108,7 @@ These are free articles and charts from other sources, shared here as links.
 - [Automated part sorting for laser cutting gets flexible](https://www.thefabricator.com/thefabricator/article/lasercutting/automated-part-sorting-for-laser-cutting-gets-flexible) - Source: The Fabricator. Covers robots that pick finished parts off the sheet, the next step after load and unload towers.
 - [Design Guidelines for Sheet Metal Fabrication](https://www.protolabs.com/services/sheet-metal-fabrication/design-guidelines/) - Source: Protolabs. Has charts of the smallest holes and features, and the tolerances, that sheet metal shops use.
 
-On this site: [Code Reference (general)](./GCODE_CHEAT_SHEET.md), a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).
-{:.sheet-ref}
+<p class="sheet-ref">On this site: <a href="./GCODE_CHEAT_SHEET.md">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
