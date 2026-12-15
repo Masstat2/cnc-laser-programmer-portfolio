@@ -53,7 +53,7 @@ image:
 
 <p>Laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled).</p>
 
-<p><strong>How I did it:</strong> I laser engraved the part number first, then cut the part out. I put a .001" micro tab in each slot so the knockouts stay in place while the sheet is cut, so they can't tip up and hit the cutting head. After cutting, I knocked them out with an air hammer.</p>
+<p><strong>How I did it:</strong> I laser engraved the marking first, then cut the part out. I put a .001" micro tab in each slot so the knockouts stay in place while the sheet is cut, so they can't tip up and hit the cutting head. After cutting, I knocked them out with an air hammer.</p>
 
 <p><strong>The result:</strong> Every slot came out clean, even and the same size from row to row.</p>
 
