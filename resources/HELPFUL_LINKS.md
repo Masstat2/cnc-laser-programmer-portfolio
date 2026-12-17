@@ -111,6 +111,10 @@ These are free articles and charts from other sources, shared here as links.
 - [7 habits of highly effective material nesting programmers](https://www.thefabricator.com/thefabricator/article/cadcamsoftware/7-habits-of-highly-effective-material-nesting-programmers) - Source: The Fabricator. Simple habits that help a programmer fit parts on a sheet with less waste and fewer problems.
 - [The purpose of microjoints in laser cutting](https://247tailorsteel.com/en/about-us/knowledge-centre/blog/microjoints-in-laser-cutting) - Source: 247TailorSteel. Explains the tiny tabs that hold cut parts in the sheet so they don't fall or tip up, and when to use them.
 - [Guidelines for laser cutting](https://247tailorsteel.com/en/submission-guidelines/guidelines-for-laser-cutting) - Source: 247TailorSteel. A plain list of design rules, like the smallest hole size and the space between cuts, so parts cut cleanly.
+- [FOL-AJ Series Laser Cutting Machine](https://www.amada.co.jp/english/products/bankin/laser/fol_aj_series.html) - Source: AMADA. Amada's official page for the FOL-3015AJ laser, showing what the machine is and what it can do.
+- [Maximize material utilization in laser cutting](https://www.canadianmetalworking.com/canadianfabricatingandwelding/article/automationsoftware/maximize-material-utilization-in-laser-cutting) - Source: Canadian Metalworking. A plain guide to fitting more parts on each sheet, making less scrap, and reusing leftover pieces (remnants).
+- [Laser Cut Edge Quality](https://lapas.io/blog/laser-cut-edge-quality-defects/) - Source: Lapas. A chart that helps figure out why a cut edge looks bad (dross, burrs, rough lines) and how to fix it.
+- [FireShare CNC Project Files](https://fireshare.langmuirsystems.com/) - Source: Langmuir Systems. A free library of ready-to-cut CNC project files, including steel parts like brackets and bottle openers for side projects or practice nests.
 
 <p class="sheet-ref">On this site: <a href="./GCODE_CHEAT_SHEET.md">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
 
