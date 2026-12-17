@@ -19,9 +19,9 @@ image:
 <p align="center"><strong>Photos of parts I have programmed and cut.</strong></p>
 
 <p align="center">
-  <img alt="Parts programmed and cut" title="Parts programmed and cut" src="https://img.shields.io/badge/Parts-Programmed_and_Cut-ff8a00?style=for-the-badge&labelColor=1c1f24">
-  <img alt="14 ga HRPO" title="14 ga HRPO" src="https://img.shields.io/badge/Material-14_ga_HRPO-c5d0d8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="11 ga Stainless" title="11 ga Stainless" src="https://img.shields.io/badge/Material-11_ga_Stainless-e8edf2?style=for-the-badge&labelColor=1c1f24">
+  <span class="chip" style="--chip-accent:#ff8a00" title="Parts programmed and cut"><span class="chip-k">Parts</span> <span class="chip-v">Programmed and Cut</span></span>
+  <span class="chip" style="--chip-accent:#c5d0d8" title="14 ga HRPO"><span class="chip-k">Material</span> <span class="chip-v">14 ga HRPO</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="11 ga Stainless"><span class="chip-k">Material</span> <span class="chip-v">11 ga Stainless</span></span>
 </p>
 
 <p align="center"><em>Material and thickness are listed when I know them.</em></p>
