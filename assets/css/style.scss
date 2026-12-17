@@ -2319,3 +2319,17 @@ main.markdown-body {
   line-height: 1;
   pointer-events: none;
 }
+
+/* No layout jump while pictures load (Dec 15).
+   The nameplate, footer wave and laser-line dividers are full-width pictures
+   with no height in the page, so the text under them jumped down when they
+   loaded (phone CLS 0.24-0.28). Give each one its real shape up front. */
+.markdown-body img[src$="wordmark.svg"] { aspect-ratio: 1280 / 150; height: auto; }
+.markdown-body img[src$="footer-wave.svg"] { aspect-ratio: 1280 / 140; height: auto; }
+.markdown-body img[src$="divider-kerf.svg"],
+.markdown-body img[src$="divider-kerf-animated.svg"] { aspect-ratio: 1280 / 28; height: auto; }
+.markdown-body img[src$="banner-steel-light-animated.svg"],
+.markdown-body img[src$="banner-steel-dark-animated.svg"] { aspect-ratio: 1280 / 320; height: auto; }
+/* Badge pictures keep their height while they load, so lines of badges do not push the page down. */
+.markdown-body img[src*="img.shields.io"][src*="for-the-badge"] { height: 28px; width: auto; }
+.markdown-body img[src*="img.shields.io"][src*="flat-square"] { height: 20px; width: auto; }
