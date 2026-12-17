@@ -14,9 +14,9 @@ permalink: /tips/
 <p align="center"><strong>A short reference for sheet-metal gauges and everyday laser programming and nesting habits.</strong></p>
 
 <p align="center">
-  <img alt="Gauge Chart" title="Gauge Chart" src="https://img.shields.io/badge/Gauge_Chart-10_to_16-c5d0d8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Materials" title="Materials" src="https://img.shields.io/badge/Materials-Steel_%7C_Stainless_%7C_Aluminum-d2b48c?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Programming and Nesting Tips" title="Programming and Nesting Tips" src="https://img.shields.io/badge/Programming-Nesting_Tips-ff8a00?style=for-the-badge&labelColor=1c1f24">
+  <span class="chip" style="--chip-accent:#c5d0d8" title="Gauge Chart"><span class="chip-k">Gauge Chart</span> <span class="chip-v">10 to 16</span></span>
+  <span class="chip" style="--chip-accent:#d2b48c" title="Materials"><span class="chip-k">Materials</span> <span class="chip-v">Steel | Stainless | Aluminum</span></span>
+  <span class="chip" style="--chip-accent:#ff8a00" title="Programming and Nesting Tips"><span class="chip-k">Programming</span> <span class="chip-v">Nesting Tips</span></span>
 </p>
 
 <p align="center"><em>These are general good practices, not a description of any one shop's process.</em></p>
