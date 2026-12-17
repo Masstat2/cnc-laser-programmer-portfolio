@@ -19,8 +19,8 @@ image:
 <p align="center"><strong>These are photos of parts I have programmed and cut, and of the Amada lasers I run at work. Material and thickness are listed when I know them.</strong></p>
 
 <p align="center">
-  <img alt="Parts" title="Parts" src="https://img.shields.io/badge/Parts-Programmed_and_Cut-ff8a00?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Amada lasers" title="Amada lasers" src="https://img.shields.io/badge/Amada-3015_%7C_4020-e8edf2?style=for-the-badge&labelColor=1c1f24">
+  <span class="chip" style="--chip-accent:#ff8a00" title="Parts"><span class="chip-k">Parts</span> <span class="chip-v">Programmed and Cut</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="Amada lasers"><span class="chip-k">Amada</span> <span class="chip-v">3015 | 4020</span></span>
 </p>
 
 <p align="center"><em>Click any photo to zoom in. Use the arrows to flip through them.</em></p>

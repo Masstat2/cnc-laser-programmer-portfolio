@@ -19,15 +19,15 @@ image:
 <p align="center"><strong>This page is a simple walk-through for shop bosses and recruiters who have never stood next to a laser.</strong></p>
 
 <p align="center">
-  <a href="#how-a-laser-cutter-works"><img alt="How a laser cutter works" title="How a laser cutter works" src="https://img.shields.io/badge/How_a_laser_cutter_works-d2b48c?style=for-the-badge&labelColor=1c1f24"></a>
-  <a href="#the-drawing"><img alt="1 The drawing" title="1 The drawing" src="https://img.shields.io/badge/1-The_drawing-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
-  <a href="#the-nest"><img alt="2 The nest" title="2 The nest" src="https://img.shields.io/badge/2-The_nest-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
-  <a href="#the-cut"><img alt="3 The cut" title="3 The cut" src="https://img.shields.io/badge/3-The_cut-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
-  <a href="#cut-it-yourself"><img alt="Try it: Cut it yourself" title="Try it: Cut it yourself" src="https://img.shields.io/badge/Try_it-Cut_it_yourself-ffb000?style=for-the-badge&labelColor=1c1f24"></a>
-  <a href="#the-skeleton"><img alt="4 The skeleton" title="4 The skeleton" src="https://img.shields.io/badge/4-The_skeleton-e8edf2?style=for-the-badge&labelColor=1c1f24"></a>
-  <a href="#the-tower"><img alt="5 The tower" title="5 The tower" src="https://img.shields.io/badge/5-The_tower-e3983a?style=for-the-badge&labelColor=1c1f24"></a>
-  <a href="#the-check"><img alt="6 The check" title="6 The check" src="https://img.shields.io/badge/6-The_check-e8edf2?style=for-the-badge&labelColor=1c1f24"></a>
-  <a href="#ready-to-ship"><img alt="7 Ready to ship" title="7 Ready to ship" src="https://img.shields.io/badge/7-Ready_to_ship-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
+  <a href="#how-a-laser-cutter-works"><span class="chip" style="--chip-accent:#d2b48c" title="How a laser cutter works"><span class="chip-v">How a laser cutter works</span></span></a>
+  <a href="#the-drawing"><span class="chip" style="--chip-accent:#ff8a00" title="1 The drawing"><span class="chip-k">1</span> <span class="chip-v">The drawing</span></span></a>
+  <a href="#the-nest"><span class="chip" style="--chip-accent:#ff8a00" title="2 The nest"><span class="chip-k">2</span> <span class="chip-v">The nest</span></span></a>
+  <a href="#the-cut"><span class="chip" style="--chip-accent:#ff8a00" title="3 The cut"><span class="chip-k">3</span> <span class="chip-v">The cut</span></span></a>
+  <a href="#cut-it-yourself"><span class="chip" style="--chip-accent:#ffb000" title="Try it: Cut it yourself"><span class="chip-k">Try it</span> <span class="chip-v">Cut it yourself</span></span></a>
+  <a href="#the-skeleton"><span class="chip" style="--chip-accent:#e8edf2" title="4 The skeleton"><span class="chip-k">4</span> <span class="chip-v">The skeleton</span></span></a>
+  <a href="#the-tower"><span class="chip" style="--chip-accent:#e3983a" title="5 The tower"><span class="chip-k">5</span> <span class="chip-v">The tower</span></span></a>
+  <a href="#the-check"><span class="chip" style="--chip-accent:#e8edf2" title="6 The check"><span class="chip-k">6</span> <span class="chip-v">The check</span></span></a>
+  <a href="#ready-to-ship"><span class="chip" style="--chip-accent:#ff8a00" title="7 Ready to ship"><span class="chip-k">7</span> <span class="chip-v">Ready to ship</span></span></a>
 </p>
 
 <p align="center">

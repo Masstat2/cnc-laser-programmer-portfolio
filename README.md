@@ -38,18 +38,18 @@
 </p>
 
 <p align="center">
-  <img alt="CNC Laser Programming" title="CNC laser programming" src="https://img.shields.io/badge/CNC-Laser_Programming-ff8a00?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Amada Lasers" title="Amada 3015, FO 4020NT and F1" src="https://img.shields.io/badge/Amada-3015_%7C_FO_4020NT_%7C_F1-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Materials" title="Stainless steel, aluminum, HRPO, galvanized, and cold rolled steel" src="https://img.shields.io/badge/Materials-Stainless_%7C_Aluminum_%7C_HRPO_%7C_Galvanized_%7C_Cold_rolled-d2b48c?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Thickness" title="Usually 22 gauge sheet up to 10 gauge" src="https://img.shields.io/badge/Thickness-10%E2%80%9322_gauge-c5d0d8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Plate" title="Plate from 1/8 inch to 1 1/4 inch" src="https://img.shields.io/badge/Plate-1%2F8_in_%E2%80%93_1_1%2F4_in-c5d0d8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Works_within_a_shop_tolerance_of_.003_inch-c5d0d8?style=for-the-badge&labelColor=1c1f24">
+  <span class="chip" style="--chip-accent:#ff8a00" title="CNC laser programming"><span class="chip-k">CNC</span> <span class="chip-v">Laser Programming</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="Amada 3015, FO 4020NT and F1"><span class="chip-k">Amada</span> <span class="chip-v">3015 | FO 4020NT | F1</span></span>
+  <span class="chip" style="--chip-accent:#d2b48c" title="Stainless steel, aluminum, HRPO, galvanized, and cold rolled steel"><span class="chip-k">Materials</span> <span class="chip-v">Stainless | Aluminum | HRPO | Galvanized | Cold rolled</span></span>
+  <span class="chip" style="--chip-accent:#c5d0d8" title="Usually 22 gauge sheet up to 10 gauge"><span class="chip-k">Thickness</span> <span class="chip-v">Usually 22–10 gauge</span></span>
+  <span class="chip" style="--chip-accent:#c5d0d8" title="Plate from 1/8 inch to 1 1/4 inch"><span class="chip-k">Plate</span> <span class="chip-v">1/8 in – 1 1/4 in</span></span>
+  <span class="chip" style="--chip-accent:#c5d0d8" title="Works within a shop tolerance of .003 inch"><span class="chip-v">Works within a shop tolerance of .003 inch</span></span>
 </p>
 
 <p align="center">📍 Fairview, Georgia &nbsp;·&nbsp; ✉️ <a href="mailto:masstat.jv@gmail.com">masstat.jv@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/Masstat2">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jason-vines-cnc/">LinkedIn</a></p>
 
 <p align="center">
-  <a href="https://github.com/Masstat2"><img alt="View my GitHub profile" title="View my GitHub profile" src="https://img.shields.io/badge/View_my_GitHub_profile-E60012?style=for-the-badge&labelColor=1c1f24"></a>
+  <a href="https://github.com/Masstat2"><span class="chip" style="--chip-accent:#E60012" title="View my GitHub profile"><span class="chip-v">View my GitHub profile</span></span></a>
 </p>
 
 <p align="center">
@@ -70,7 +70,7 @@
     <div class="stat-label">Amada lasers</div>
   </div>
   <div class="stat-tile">
-    <div class="stat-value">10–22 gauge</div>
+    <div class="stat-value">Usually 22–10 gauge</div>
     <div class="stat-label">Thickness</div>
   </div>
   <div class="stat-tile">
@@ -232,39 +232,39 @@ The links below go to official Amada pages so you can see the equipment. I have 
 ## 🧰 Core Skills
 
 <p align="center" class="skill-badges">
-  <img alt="Amada 3015" title="Amada 3015" src="https://img.shields.io/badge/Amada-3015-ff8a00?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Amada FO 4020NT" title="Amada FO 4020NT" src="https://img.shields.io/badge/Amada-FO_4020NT-ff8a00?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Amada F1" title="Amada F1" src="https://img.shields.io/badge/Amada-F1-ff8a00?style=for-the-badge&labelColor=1c1f24">
-  <img alt="4kW" title="4kW" src="https://img.shields.io/badge/4kW-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="6kW" title="6kW" src="https://img.shields.io/badge/6kW-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="15kW" title="15kW" src="https://img.shields.io/badge/15kW-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Full automation" title="Full automation" src="https://img.shields.io/badge/Full_automation-e3983a?style=for-the-badge&labelColor=1c1f24">
+  <span class="chip" style="--chip-accent:#ff8a00" title="Amada 3015"><span class="chip-k">Amada</span> <span class="chip-v">3015</span></span>
+  <span class="chip" style="--chip-accent:#ff8a00" title="Amada FO 4020NT"><span class="chip-k">Amada</span> <span class="chip-v">FO 4020NT</span></span>
+  <span class="chip" style="--chip-accent:#ff8a00" title="Amada F1"><span class="chip-k">Amada</span> <span class="chip-v">F1</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="4kW"><span class="chip-v">4kW</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="6kW"><span class="chip-v">6kW</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="15kW"><span class="chip-v">15kW</span></span>
+  <span class="chip" style="--chip-accent:#e3983a" title="Full automation"><span class="chip-v">Full automation</span></span>
 </p>
 <p align="center" class="skill-badges">
-  <img alt="Stainless steel" title="Stainless steel" src="https://img.shields.io/badge/Stainless_steel-d2b48c?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Aluminum" title="Aluminum" src="https://img.shields.io/badge/Aluminum-d2b48c?style=for-the-badge&labelColor=1c1f24">
-  <img alt="HRPO" title="HRPO (hot rolled pickled and oiled) steel" src="https://img.shields.io/badge/HRPO-d2b48c?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Galvanized" title="Galvanized steel" src="https://img.shields.io/badge/Galvanized-d2b48c?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Cold rolled" title="Cold rolled steel" src="https://img.shields.io/badge/Cold_rolled-d2b48c?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Usually 22 gauge sheet up to 10 gauge" title="Usually 22 gauge sheet up to 10 gauge" src="https://img.shields.io/badge/10%E2%80%9322_gauge-c5d0d8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Plate from 1/8 inch to 1 1/4 inch" title="Plate from 1/8 inch to 1 1/4 inch" src="https://img.shields.io/badge/1%2F8_in_%E2%80%93_1_1%2F4_in_plate-c5d0d8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Works_within_a_shop_tolerance_of_.003_inch-c5d0d8?style=for-the-badge&labelColor=1c1f24">
+  <span class="chip" style="--chip-accent:#d2b48c" title="Stainless steel"><span class="chip-v">Stainless steel</span></span>
+  <span class="chip" style="--chip-accent:#d2b48c" title="Aluminum"><span class="chip-v">Aluminum</span></span>
+  <span class="chip" style="--chip-accent:#d2b48c" title="HRPO (hot rolled pickled and oiled) steel"><span class="chip-v">HRPO</span></span>
+  <span class="chip" style="--chip-accent:#d2b48c" title="Galvanized steel"><span class="chip-v">Galvanized</span></span>
+  <span class="chip" style="--chip-accent:#d2b48c" title="Cold rolled steel"><span class="chip-v">Cold rolled</span></span>
+  <span class="chip" style="--chip-accent:#c5d0d8" title="Usually 22 gauge sheet up to 10 gauge"><span class="chip-v">Usually 22–10 gauge</span></span>
+  <span class="chip" style="--chip-accent:#c5d0d8" title="Plate from 1/8 inch to 1 1/4 inch"><span class="chip-v">1/8 in – 1 1/4 in plate</span></span>
+  <span class="chip" style="--chip-accent:#c5d0d8" title="Works within a shop tolerance of .003 inch"><span class="chip-v">Works within a shop tolerance of .003 inch</span></span>
 </p>
 <p align="center" class="skill-badges">
-  <img alt="CNC laser programming" title="CNC laser programming" src="https://img.shields.io/badge/CNC_laser_programming-ff8a00?style=for-the-badge&labelColor=1c1f24">
-  <img alt="CAD/CAM" title="CAD/CAM" src="https://img.shields.io/badge/CAD%2FCAM-ff8a00?style=for-the-badge&labelColor=1c1f24">
-  <img alt="CNC machine setup" title="CNC machine setup" src="https://img.shields.io/badge/CNC_machine_setup-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="CNC operation" title="CNC operation" src="https://img.shields.io/badge/CNC_operation-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="CNC laser operation" title="CNC laser operation" src="https://img.shields.io/badge/CNC_laser_operation-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Manual machining" title="Manual machining" src="https://img.shields.io/badge/Manual_machining-e8edf2?style=for-the-badge&labelColor=1c1f24">
+  <span class="chip" style="--chip-accent:#ff8a00" title="CNC laser programming"><span class="chip-v">CNC laser programming</span></span>
+  <span class="chip" style="--chip-accent:#ff8a00" title="CAD/CAM"><span class="chip-v">CAD/CAM</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="CNC machine setup"><span class="chip-v">CNC machine setup</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="CNC operation"><span class="chip-v">CNC operation</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="CNC laser operation"><span class="chip-v">CNC laser operation</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="Manual machining"><span class="chip-v">Manual machining</span></span>
 </p>
 <p align="center" class="skill-badges">
-  <img alt="Quality control" title="Quality control" src="https://img.shields.io/badge/Quality_control-8a9ba8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Workflow and process improvement" title="Workflow and process improvement" src="https://img.shields.io/badge/Workflow_and_process_improvement-8a9ba8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Equipment maintenance" title="Equipment maintenance" src="https://img.shields.io/badge/Equipment_maintenance-8a9ba8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Training new operators" title="Training new operators" src="https://img.shields.io/badge/Training_new_operators-8a9ba8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Production supervision" title="Production supervision" src="https://img.shields.io/badge/Production_supervision-8a9ba8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Inventory control" title="Inventory control" src="https://img.shields.io/badge/Inventory_control-8a9ba8?style=for-the-badge&labelColor=1c1f24">
+  <span class="chip" style="--chip-accent:#8a9ba8" title="Quality control"><span class="chip-v">Quality control</span></span>
+  <span class="chip" style="--chip-accent:#8a9ba8" title="Workflow and process improvement"><span class="chip-v">Workflow and process improvement</span></span>
+  <span class="chip" style="--chip-accent:#8a9ba8" title="Equipment maintenance"><span class="chip-v">Equipment maintenance</span></span>
+  <span class="chip" style="--chip-accent:#8a9ba8" title="Training new operators"><span class="chip-v">Training new operators</span></span>
+  <span class="chip" style="--chip-accent:#8a9ba8" title="Production supervision"><span class="chip-v">Production supervision</span></span>
+  <span class="chip" style="--chip-accent:#8a9ba8" title="Inventory control"><span class="chip-v">Inventory control</span></span>
 </p>
 
 <table class="skill-cards">

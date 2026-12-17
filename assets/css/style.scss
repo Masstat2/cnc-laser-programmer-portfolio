@@ -2330,6 +2330,38 @@ main.markdown-body {
 .markdown-body img[src$="divider-kerf-animated.svg"] { aspect-ratio: 1280 / 28; height: auto; }
 .markdown-body img[src$="banner-steel-light-animated.svg"],
 .markdown-body img[src$="banner-steel-dark-animated.svg"] { aspect-ratio: 1280 / 320; height: auto; }
-/* Badge pictures keep their height while they load, so lines of badges do not push the page down. */
-.markdown-body img[src*="img.shields.io"][src*="for-the-badge"] { height: 28px; width: auto; }
-.markdown-body img[src*="img.shields.io"][src*="flat-square"] { height: 20px; width: auto; }
+/* ---------- Built-in chips (Dec 15) ----------
+   Replace the shields.io badge pictures. Plain text, so they load instantly,
+   never break, and read well in both themes. --chip-accent is the old badge color. */
+.markdown-body .chip {
+  display: inline-flex;
+  align-items: stretch;
+  max-width: 100%;
+  margin: 3px 2px;
+  vertical-align: middle;
+  overflow: hidden;
+  color: var(--text);
+  background: var(--steel-night);
+  border: 1px solid var(--steel-edge);
+  border-left: 4px solid var(--chip-accent, var(--ember));
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: normal;
+  text-align: left;
+}
+.markdown-body .chip > span { display: inline-flex; align-items: center; padding: 6px 10px; }
+.markdown-body .chip .chip-k {
+  color: var(--muted-bright);
+  background: var(--steel-ridge);
+  border-right: 1px solid var(--steel-edge);
+}
+.markdown-body .chip.chip-sm { font-size: 0.7rem; letter-spacing: 0.03em; }
+.markdown-body .chip.chip-sm > span { padding: 3px 8px; }
+.markdown-body a:has(> .chip) { text-decoration: none; }
+.markdown-body a:hover > .chip,
+.markdown-body a:focus-visible > .chip { border-color: var(--ember); color: var(--ember-hot); }
