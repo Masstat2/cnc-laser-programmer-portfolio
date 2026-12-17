@@ -19,11 +19,11 @@ image:
 <p align="center"><strong>Amada lasers: 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation</strong></p>
 
 <p align="center">
-  <img alt="Amada Lasers" title="Amada Lasers" src="https://img.shields.io/badge/Amada-3015_%7C_FO_4020NT_%7C_F1-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="4kW" title="4kW" src="https://img.shields.io/badge/4kW-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="6kW" title="6kW" src="https://img.shields.io/badge/6kW-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="15kW" title="15kW" src="https://img.shields.io/badge/15kW-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Full automation" title="Full automation" src="https://img.shields.io/badge/Full_automation-e3983a?style=for-the-badge&labelColor=1c1f24">
+  <span class="chip" style="--chip-accent:#e8edf2" title="Amada Lasers"><span class="chip-k">Amada</span> <span class="chip-v">3015 | FO 4020NT | F1</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="4kW"><span class="chip-v">4kW</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="6kW"><span class="chip-v">6kW</span></span>
+  <span class="chip" style="--chip-accent:#e8edf2" title="15kW"><span class="chip-v">15kW</span></span>
+  <span class="chip" style="--chip-accent:#e3983a" title="Full automation"><span class="chip-v">Full automation</span></span>
 </p>
 
 <p align="center">At <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a>, I do CNC laser programming and I run the lasers, including machines with full automation. I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.</p>
