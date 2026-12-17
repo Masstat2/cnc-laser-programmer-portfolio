@@ -500,10 +500,6 @@ The links below go to official Amada pages so you can see the equipment. I have 
   <figcaption class="photo-caption"><strong>Ready to ship</strong><br><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></figcaption>
 </figure>
 
-</div>
-
-<div class="job-strip job-strip-extra">
-
 <figure class="job-strip-item">
   <a href="projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
     <picture>
