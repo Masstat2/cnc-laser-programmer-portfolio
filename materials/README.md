@@ -14,6 +14,10 @@ permalink: /materials/
 
 This page lists the metals and thicknesses already shown on this site. The [home page](../) says I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. The same range is also stated on [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and my [Resume](../resume/). The grades I cut include 304 stainless steel and 5052 aluminum.
 
+<p align="center">
+  <img src="../assets/divider-kerf.svg" alt="" width="100%">
+</p>
+
 <link rel="stylesheet" href="../assets/css/gauge-sideview.css">
 
 <section id="gauge-side-view" class="gsv" aria-labelledby="gsv-heading">
@@ -56,7 +60,11 @@ The table below lists only the specific gauges and thicknesses that appear in ph
 
 The usual range of 22 gauge up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch, is stated on the pages above. The photos on this site show 11, 12, 14, and 16 gauge, plus 3/16 inch stainless plate. There are not yet photos labeled 10 gauge, 22 gauge, 1/8 inch plate, or 1 1/4 inch plate. Photos added Dec 2, 2026 also show 1/8 inch 304 stainless steel (washers), 1/4 inch cold rolled steel, and a 3/4 inch HRPO steel part.
 
-## Photos
+<p align="center">
+  <img src="../assets/divider-kerf.svg" alt="" width="100%">
+</p>
+
+## 📸 Photos
 
 Thumbnails below use the smaller photos already on the site. Click a photo to open the full-size picture.
 
@@ -222,4 +230,14 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 
 1/4 inch cold rolled steel plates with slots and chamfered corners, photos added Dec 2, 2026. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
 
+<p align="center">
+  <img src="../assets/divider-kerf.svg" alt="" width="100%">
+</p>
+
+<p align="center">⬅️ <a href="../">Back to my portfolio</a></p>
+
 <p align="right"><a href="#top">↑ Back to top</a></p>
+
+<p align="center">
+  <img src="../assets/footer-wave.svg" alt="Fairview, Georgia" width="100%">
+</p>

@@ -673,3 +673,48 @@ img[src*="images/slotted-panel.jpg"], img[src*="images/slotted-panel-800"] { --p
 img[src*="cutting-area-dec2"] { --photo-pos: 38% 50%; }
 img[src*="panorama-dec2"] { --photo-pos: 40% 50%; }
 img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
+
+/* ---------- 16. Same look on every page: titles, buttons and chips (Dec 17 uniformity) ----------
+   Added after section 15 (same-size photos). Nothing here changes photo grids, photo cards or captions. */
+
+/* H5. Every page title is centered, like the titles written with <h1 align="center">. */
+.markdown-body h1 { text-align: center; }
+
+/* B4/B5/C3. One chip shape: 8px corners (the site's most common button shape), at least 44px tall.
+   Gallery filter buttons, the Sheet Calculator "Clear" button and the Materials quick picks. */
+.gallery-filters button,
+.markdown-body .sheet-calc .sc-clear,
+.markdown-body .gsv .gsv-presets .gsv-btn {
+  border-radius: 8px;
+  min-height: 44px;
+}
+
+/* Same hover everywhere: an orange border. Machine labels keep their full-width bar shape
+   (they are photo captions) and only get the matching hover and focus. */
+@media (hover: hover) {
+  .gallery-filters button:hover,
+  .sheet-calc .sc-clear:hover,
+  .gsv .gsv-presets .gsv-btn:hover,
+  .machine-label:hover {
+    border-color: var(--ember);
+  }
+  .machine-label:hover { box-shadow: inset 0 0 0 1px var(--ember); }
+}
+.gallery-filters button:focus-visible,
+.sheet-calc .sc-clear:focus-visible,
+.gsv .gsv-presets .gsv-btn:focus-visible,
+.machine-label:focus-visible {
+  outline: 2px solid var(--ember-hot);
+  outline-offset: 2px;
+}
+
+/* N2. Phone menu: "Code Reference (general)" is as wide as its button, so the words touch the sides.
+   Let long menu labels wrap onto a second line and keep space at the sides. Only phones (700px and under). */
+@media (max-width: 700px) {
+  nav:has(> .page-nav) .page-nav a,
+  .home-nav > a {
+    white-space: normal;
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+  }
+}

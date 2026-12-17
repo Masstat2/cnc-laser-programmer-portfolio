@@ -5,7 +5,7 @@
     <p class="hire-strip-sub"><span class="hire-strip-line">at Metalworking Solutions &nbsp;·&nbsp; Chattanooga, Tennessee</span></p>
   </div>
   <div class="hire-strip-links">
-    <a class="hire-btn hire-btn-primary" href="./resume/">See my resume</a>
+    <a class="hire-btn hire-btn-primary" href="./resume/">View my resume</a>
     <a class="hire-btn" href="mailto:masstat.jv@gmail.com">Email me</a>
     <a class="hire-btn" href="https://www.linkedin.com/in/jason-vines-cnc/">LinkedIn</a>
   </div>
@@ -53,7 +53,7 @@
 </p>
 
 <p align="center">
-  <a class="btn-resume" href="resume/Jason_Vines_Resume.pdf">Download Resume</a>
+  <a class="btn-resume" href="resume/Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
 </p>
 
 <div class="stats-row">
@@ -95,6 +95,7 @@
   </span><a href="./materials/"><span class="menu-icon" aria-hidden="true">🧱</span> Materials I Cut</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
   </span><a href="./resources/SHOP_WORDS.html"><span class="menu-icon" aria-hidden="true">📖</span> Shop Words Explained</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
   </span><a href="./resources/HELPFUL_LINKS.html"><span class="menu-icon" aria-hidden="true">🔗</span> Helpful Links</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./resources/GCODE_CHEAT_SHEET.md"><span class="menu-icon" aria-hidden="true">📋</span> Code Reference (general)</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
   </span><a href="#contact"><span class="menu-icon" aria-hidden="true">📬</span> Contact</a>
 </p>
 
@@ -426,7 +427,7 @@ The links below go to official Amada pages so you can see the equipment. I have 
   <img src="assets/divider-kerf.svg" alt="" width="100%">
 </p>
 
-## [How a Laser Job Runs](./how-it-works/)
+## ⚙️ [How a Laser Job Runs](./how-it-works/)
 
 <div class="job-strip">
 
