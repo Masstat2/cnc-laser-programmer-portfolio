@@ -17,7 +17,8 @@ This is a general reference compiled from the sources listed at the bottom of th
 
 The sources below write these codes without a leading zero (for example, G0 or M3). This sheet also shows the two-digit form (G00, M03), which many controls treat as the same codes.
 
-## G codes
+<a id="g-codes"></a>
+## 🧭 G codes
 
 | Code | Meaning |
 | --- | --- |
@@ -43,7 +44,8 @@ The sources below write these codes without a leading zero (for example, G0 or M
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
 </p>
 
-## M codes
+<a id="m-codes"></a>
+## 🔢 M codes
 
 | Code | Meaning |
 | --- | --- |
@@ -67,7 +69,8 @@ M98 and M99 are covered in the LinuxCNC M-code and O-code documentation as Fanuc
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
 </p>
 
-## Sources
+<a id="sources"></a>
+## 📚 Sources
 
 - Kramer, Thomas R., Frederick M. Proctor, and Elena Messina. *The NIST RS274NGC Interpreter - Version 3*. NISTIR 6556. National Institute of Standards and Technology, August 2000. [Publication page](https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3).
 - LinuxCNC. *G-Codes*. [https://linuxcnc.org/docs/html/gcode/g-code.html](https://linuxcnc.org/docs/html/gcode/g-code.html).
