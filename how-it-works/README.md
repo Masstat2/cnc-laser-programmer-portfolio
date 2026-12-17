@@ -42,7 +42,7 @@ image:
 <a id="how-a-laser-cutter-works"></a>
 <div class="step-card">
   <div class="step-head">
-    <h2>How a Laser Cutter Works</h2>
+    <h2>🔦 How a Laser Cutter Works</h2>
   </div>
   <ol>
     <li><strong>The beam.</strong> The machine makes a very strong beam of light and focuses it down to a tiny spot, thinner than a pencil line.</li>
@@ -60,7 +60,7 @@ image:
 <div class="step-card">
   <div class="step-head">
     <span class="step-num" aria-hidden="true">1</span>
-    <h2>The drawing</h2>
+    <h2>✏️ The drawing</h2>
   </div>
   <p>A laser job starts from the drawing of the part. The nest is lined up with the print or the forming plan.</p>
   <div class="step-photos step-photos-single">
@@ -80,7 +80,7 @@ image:
 <div class="step-card">
   <div class="step-head">
     <span class="step-num" aria-hidden="true">2</span>
-    <h2>The nest</h2>
+    <h2>🧩 The nest</h2>
   </div>
   <p>A nest is the layout of parts on a metal sheet. A sheet is a flat piece of metal. Before the laser starts, the parts are arranged on that sheet so they fit well and less material is wasted.</p>
   <p>A laser job usually starts with a nest. A nest is usually checked before it runs, so the right parts, material, and thickness are on the sheet, and so no part hangs off the edge.</p>
@@ -124,7 +124,7 @@ image:
 <div class="step-card">
   <div class="step-head">
     <span class="step-num" aria-hidden="true">3</span>
-    <h2>The cut</h2>
+    <h2>⚡ The cut</h2>
   </div>
   <p>Once the nest is ready, the laser cuts the parts out of the sheet. The cutting head is the part of the machine that does the cutting. It follows the paths in the program and cuts each part.</p>
   <p>Here is what that looks like on the lasers I run.</p>
@@ -250,7 +250,7 @@ image:
 <div class="step-card">
   <div class="step-head">
     <span class="step-num" aria-hidden="true">4</span>
-    <h2>The skeleton</h2>
+    <h2>🦴 The skeleton</h2>
   </div>
   <p>After the parts are cut out, a frame of leftover metal is still on the table. That leftover frame is called a skeleton.</p>
   <p>The first photo below is a skeleton from a nested run. The open spaces are where the parts used to be.</p>
@@ -290,7 +290,7 @@ image:
 <div class="step-card">
   <div class="step-head">
     <span class="step-num" aria-hidden="true">5</span>
-    <h2>How the tower keeps the job moving</h2>
+    <h2>🏗️ How the tower keeps the job moving</h2>
   </div>
   <p>On some of the lasers I run, a load and unload tower does the heavy lifting of moving sheets. The tower I run is an Amada AS LUL 3015. A load and unload tower is a tall rack that holds metal sheets and can move them on and off the laser.</p>
   <p>The tower has 7 material shelves, 3 cutting shelves, and 1 finished-goods shelf. The 3 cutting shelves allow continuous loading and unloading when running large jobs. That means a new sheet can be going in while a finished sheet is coming off, so a large job can keep running.</p>
@@ -329,7 +329,7 @@ image:
 <div class="step-card">
   <div class="step-head">
     <span class="step-num" aria-hidden="true">6</span>
-    <h2>The check</h2>
+    <h2>🔍 The check</h2>
   </div>
   <p>Checking is part of the job. Quality control is one of my skills.</p>
   <div class="step-photos step-photos-single">
@@ -349,7 +349,7 @@ image:
 <div class="step-card">
   <div class="step-head">
     <span class="step-num" aria-hidden="true">7</span>
-    <h2>Ready to ship</h2>
+    <h2>📦 Ready to ship</h2>
   </div>
   <p>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</p>
   <div class="step-photos step-photos-single">
