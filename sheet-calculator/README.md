@@ -57,7 +57,7 @@ permalink: /sheet-calculator/
 <div class="sc-actions"><button type="reset" class="sc-clear">Clear</button></div>
 </form>
 <div class="sc-output">
-<h2 id="sc-results-heading">Result</h2>
+<h2 id="sc-results-heading">📊 Result</h2>
 <div id="sc-results" aria-live="polite" aria-labelledby="sc-results-heading"><p class="sc-message">Type a sheet size and a part size to see how many parts fit.</p></div>
 <svg id="sc-drawing" class="sc-drawing" role="img" aria-label="Drawing of the parts on the sheet" preserveAspectRatio="xMidYMid meet" hidden></svg>
 <p id="sc-caption" class="sc-caption" hidden></p>
@@ -68,7 +68,8 @@ permalink: /sheet-calculator/
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
 </p>
 
-## How the estimate works
+<a id="how-the-estimate-works"></a>
+## 📝 How the estimate works
 
 - Parts go in a plain grid of rows and columns, all facing the same way.
 - The space between parts is the number you type. The margin is the number you type. The calculator adds nothing of its own.
