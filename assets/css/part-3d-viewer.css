@@ -295,3 +295,6 @@ html[data-theme="light"] .spin3d .spin3d-stage {
   .spin3d .spin3d-btn,
   .spin3d .spin3d-hint { transition: none; }
 }
+/* Before the 3D library loads (Dec 15 lazy start), keep the poster photo
+   inside the viewer box, where the 3D model will appear. */
+.spin3d model-viewer:not(:defined) { position: relative; }
