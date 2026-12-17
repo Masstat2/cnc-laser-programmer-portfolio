@@ -134,8 +134,16 @@ In laser cutting, tabs often means the same thing as [micro-joints](#micro-joint
 
 A load and unload tower is a tall rack beside a laser that stores raw metal sheets and can move them on and off the machine. It can also take finished sheets away, so a new sheet can be going in while a finished sheet is coming off. One common system of this kind is Amada's AS-LUL (also written AS LUL).
 
----
+<p align="center">
+  <img src="../assets/divider-kerf.svg" alt="" width="100%">
+</p>
 
 Learn more: many of these topics have longer, credited guides on the [Helpful Links](./HELPFUL_LINKS.md) page.
 
+<p align="center">⬅️ <a href="../">Back to my portfolio</a></p>
+
 <p align="right"><a href="#top">↑ Back to top</a></p>
+
+<p align="center">
+  <img src="../assets/footer-wave.svg" alt="Fairview, Georgia" width="100%">
+</p>

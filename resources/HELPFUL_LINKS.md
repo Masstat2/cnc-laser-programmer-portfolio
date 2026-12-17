@@ -29,30 +29,30 @@ description: "Free resources I find useful for CNC laser cutting, nesting, sheet
 
 | 📄 Resource | 🏷️ Source | 💡 Why it's useful |
 |---|---|---|
-| [AS LUL 3015 Automatic Storage with Load and Unload Functions (PDF brochure)](https://www.amada.eu/fileadmin/Repository/Products/Brochures/ASLUL_3015_2pages_2021_EN.pdf) | <img alt="AMADA EUROPE" title="AMADA EUROPE" src="https://img.shields.io/badge/AMADA-EUROPE-e8edf2?style=flat-square&labelColor=1c1f24"> | Overview of the Amada AS LUL 3015 tower that loads raw sheets and unloads finished sheets. |
-| [Laser Cutting Systems](https://www.amada.com/america/laser-cutting-systems) | <img alt="Amada America" title="Amada America" src="https://img.shields.io/badge/Amada-America-e8edf2?style=flat-square&labelColor=1c1f24"> | Amada's own page listing the laser cutting machines it makes. |
+| [AS LUL 3015 Automatic Storage with Load and Unload Functions (PDF brochure)](https://www.amada.eu/fileadmin/Repository/Products/Brochures/ASLUL_3015_2pages_2021_EN.pdf) | <img alt="AMADA EUROPE" title="AMADA EUROPE" src="https://img.shields.io/badge/AMADA-EUROPE-e8edf2?style=for-the-badge&labelColor=1c1f24"> | Overview of the Amada AS LUL 3015 tower that loads raw sheets and unloads finished sheets. |
+| [Laser Cutting Systems](https://www.amada.com/america/laser-cutting-systems) | <img alt="Amada America" title="Amada America" src="https://img.shields.io/badge/Amada-America-e8edf2?style=for-the-badge&labelColor=1c1f24"> | Amada's own page listing the laser cutting machines it makes. |
 
 ## 🧩 Nesting
 
 | 📄 Resource | 🏷️ Source | 💡 Why it's useful |
 |---|---|---|
-| [Nesting fundamentals for laser cutting stability](https://www.thefabricator.com/thefabricator/article/lasercutting/nesting-fundamentals-for-laser-cutting-stability) | <img alt="The Fabricator" title="The Fabricator" src="https://img.shields.io/badge/The-Fabricator-ff8a00?style=flat-square&labelColor=1c1f24"> <br> by Tim Heston | Tips on laying out parts so they stay stable during cutting. |
+| [Nesting fundamentals for laser cutting stability](https://www.thefabricator.com/thefabricator/article/lasercutting/nesting-fundamentals-for-laser-cutting-stability) | <img alt="The Fabricator" title="The Fabricator" src="https://img.shields.io/badge/The-Fabricator-ff8a00?style=for-the-badge&labelColor=1c1f24"> <br> by Tim Heston | Tips on laying out parts so they stay stable during cutting. |
 
 ## 🦺 Safety
 
 | 📄 Resource | 🏷️ Source | 💡 Why it's useful |
 |---|---|---|
-| [Laser Hazards - Overview](https://www.osha.gov/laser-hazards) | <img alt="OSHA" title="OSHA" src="https://img.shields.io/badge/U.S.-OSHA-8a9ba8?style=flat-square&labelColor=1c1f24"> | How lasers can affect eyes and skin, and where to find official guidance. |
-| [Laser Safety Standards](https://www.lia.org/resources/laser-safety-information/laser-safety-standards) | <img alt="Laser Institute" title="Laser Institute" src="https://img.shields.io/badge/Laser_Institute-LIA-8a9ba8?style=flat-square&labelColor=1c1f24"> | Overview of the ANSI Z136 laser safety standards. |
-| [Welding - Ventilation](https://www.ccohs.ca/oshanswers/safety_haz/welding/ventilation.html) | <img alt="CCOHS" title="CCOHS (Canadian Centre for Occupational Health and Safety)" src="https://img.shields.io/badge/CCOHS-Canada-8a9ba8?style=flat-square&labelColor=1c1f24"> | Explains why metal fumes need fresh air or a fume extractor to keep workers safe. |
+| [Laser Hazards - Overview](https://www.osha.gov/laser-hazards) | <img alt="OSHA" title="OSHA" src="https://img.shields.io/badge/U.S.-OSHA-8a9ba8?style=for-the-badge&labelColor=1c1f24"> | How lasers can affect eyes and skin, and where to find official guidance. |
+| [Laser Safety Standards](https://www.lia.org/resources/laser-safety-information/laser-safety-standards) | <img alt="Laser Institute" title="Laser Institute" src="https://img.shields.io/badge/Laser_Institute-LIA-8a9ba8?style=for-the-badge&labelColor=1c1f24"> | Overview of the ANSI Z136 laser safety standards. |
+| [Welding - Ventilation](https://www.ccohs.ca/oshanswers/safety_haz/welding/ventilation.html) | <img alt="CCOHS" title="CCOHS (Canadian Centre for Occupational Health and Safety)" src="https://img.shields.io/badge/CCOHS-Canada-8a9ba8?style=for-the-badge&labelColor=1c1f24"> | Explains why metal fumes need fresh air or a fume extractor to keep workers safe. |
 
 ## ✂️ Free Files to Cut
 
 | 📄 Resource | 🏷️ Source | 💡 Why it's useful |
 |---|---|---|
-| [3axis.co free laser cut files](https://3axis.co/) | <img alt="3axis.co" title="3axis.co" src="https://img.shields.io/badge/3axis-.co-8a9ba8?style=flat-square&labelColor=1c1f24"> | A big library of free design files for signs, ornaments, and wall art. |
-| [Laser cut designs on Thingiverse](https://www.thingiverse.com/tag:laser_cut) | <img alt="Thingiverse" title="Thingiverse" src="https://img.shields.io/badge/Thingiverse-Community-8a9ba8?style=flat-square&labelColor=1c1f24"> | Thousands of free designs shared by makers, many with cut files included. |
-| [Laser cutting projects on Instructables](https://www.instructables.com/workshop/laser-cutting/projects/) | <img alt="Instructables" title="Instructables" src="https://img.shields.io/badge/Instructables-Community-8a9ba8?style=flat-square&labelColor=1c1f24"> | Step-by-step projects that usually include the files to cut. |
+| [3axis.co free laser cut files](https://3axis.co/) | <img alt="3axis.co" title="3axis.co" src="https://img.shields.io/badge/3axis-.co-8a9ba8?style=for-the-badge&labelColor=1c1f24"> | A big library of free design files for signs, ornaments, and wall art. |
+| [Laser cut designs on Thingiverse](https://www.thingiverse.com/tag:laser_cut) | <img alt="Thingiverse" title="Thingiverse" src="https://img.shields.io/badge/Thingiverse-Community-8a9ba8?style=for-the-badge&labelColor=1c1f24"> | Thousands of free designs shared by makers, many with cut files included. |
+| [Laser cutting projects on Instructables](https://www.instructables.com/workshop/laser-cutting/projects/) | <img alt="Instructables" title="Instructables" src="https://img.shields.io/badge/Instructables-Community-8a9ba8?style=for-the-badge&labelColor=1c1f24"> | Step-by-step projects that usually include the files to cut. |
 
 <p><em>Each design belongs to the person who made it. Check its license before cutting or selling it.</em></p>
 

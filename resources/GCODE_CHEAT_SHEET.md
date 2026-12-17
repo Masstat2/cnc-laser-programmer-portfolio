@@ -9,7 +9,7 @@ body_class: gcode-sheet-page
   <img src="../assets/wordmark.svg" alt="Jason Vines. Original decorative steel nameplate artwork — not a photo of parts or equipment." width="100%">
 </p>
 
-# Code Reference (general)
+# 📋 Code Reference (general)
 
 This is a general reference compiled from the sources listed at the bottom of the page. It is not a machine manual, and it is not tied to any one brand of control.
 
@@ -39,6 +39,10 @@ The sources below write these codes without a leading zero (for example, G0 or M
 | G91 | Incremental distance mode: axis values are distances from the current position. |
 | G92 | Set a coordinate offset so the current position reads as the values given. The machine does not move. |
 
+<p align="center">
+  <img src="../assets/divider-kerf.svg" alt="" width="100%">
+</p>
+
 ## M codes
 
 | Code | Meaning |
@@ -59,6 +63,10 @@ The sources below write these codes without a leading zero (for example, G0 or M
 
 M98 and M99 are covered in the LinuxCNC M-code and O-code documentation as Fanuc-style subprogram call and return. They are not in the NIST RS274/NGC M-code table (Table 7). Other controls may use different subroutine methods.
 
+<p align="center">
+  <img src="../assets/divider-kerf.svg" alt="" width="100%">
+</p>
+
 ## Sources
 
 - Kramer, Thomas R., Frederick M. Proctor, and Elena Messina. *The NIST RS274NGC Interpreter - Version 3*. NISTIR 6556. National Institute of Standards and Technology, August 2000. [Publication page](https://www.nist.gov/publications/nist-rs274ngc-interpreter-version-3).
@@ -66,7 +74,13 @@ M98 and M99 are covered in the LinuxCNC M-code and O-code documentation as Fanuc
 - LinuxCNC. *M-Codes*. [https://linuxcnc.org/docs/html/gcode/m-code.html](https://linuxcnc.org/docs/html/gcode/m-code.html).
 - LinuxCNC. *O-Codes*, section "Fanuc-Style Numbered Programs" (for M98 and M99). [https://linuxcnc.org/docs/html/gcode/o-code.html#ocode:fanuc-style-programs](https://linuxcnc.org/docs/html/gcode/o-code.html#ocode:fanuc-style-programs).
 
-[Back to the portfolio](../)
+<p align="center">
+  <img src="../assets/divider-kerf.svg" alt="" width="100%">
+</p>
+
+<p align="center">⬅️ <a href="../">Back to my portfolio</a></p>
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 <p align="center">
   <img src="../assets/footer-wave.svg" alt="Fairview, Georgia" width="100%">
