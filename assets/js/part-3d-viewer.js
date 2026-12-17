@@ -1,7 +1,13 @@
 /* Spin-a-Part 3D viewer controls (Project Showcase).
    Works with the <model-viewer> element from Google's model-viewer
    (BSD-3-Clause, loaded from ajax.googleapis.com). If the 3D viewer cannot
-   load, the real part photo (the poster) stays on screen. */
+   load, the real part photo (the poster) stays on screen.
+
+   Lazy start (Dec 15): the 3D library is big (about 250 KB of script), so it
+   is only downloaded when the viewer comes near the screen while the visitor
+   is scrolling, or when they tap, click or Tab into the viewer. Until then
+   the real part photo (the poster) is shown. A button pressed before the
+   library is ready is remembered and run as soon as it is. */
 (function () {
   'use strict';
 
@@ -43,6 +49,27 @@
 
   // Controls only make sense once the <model-viewer> element is defined.
   if (!window.customElements) { showFallback('custom elements not supported'); return; }
+
+  var LIB = 'https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js';
+  var libRequested = false;
+  var pendingButton = null;
+  var timer = null;
+
+  function loadLibrary() {
+    if (libRequested) return;
+    libRequested = true;
+    if (!customElements.get('model-viewer')) {
+      var s = document.createElement('script');
+      s.type = 'module';
+      s.src = LIB;
+      s.onerror = function () { showFallback('3D viewer library did not load'); };
+      document.head.appendChild(s);
+    }
+    // If the library never loads (offline, blocked CDN), keep the photo.
+    timer = window.setTimeout(function () {
+      if (!customElements.get('model-viewer')) showFallback('3D viewer library did not load');
+    }, 12000);
+  }
 
   var ready = false;
   var failed = false;
@@ -117,14 +144,55 @@
     });
   }
 
-  // If the library never loads (offline, blocked CDN), keep the photo.
-  var timer = window.setTimeout(function () {
-    if (!customElements.get('model-viewer')) showFallback('3D viewer library did not load');
-  }, 12000);
-
   customElements.whenDefined('model-viewer').then(function () {
     window.clearTimeout(timer);
     if (failed) return;
     wire();
+    if (pendingButton) { var b = pendingButton; pendingButton = null; b.click(); }
   });
+
+  // A tap, click or Tab into the viewer starts it right away.
+  function wake(ev) {
+    if (ready) return;
+    if (ev && ev.type === 'click' && ev.target && ev.target.closest) {
+      var btn = ev.target.closest('.spin3d-buttons button');
+      if (btn) pendingButton = btn;
+    }
+    loadLibrary();
+  }
+  section.addEventListener('pointerdown', wake, { passive: true });
+  section.addEventListener('click', wake);
+  section.addEventListener('focusin', wake);
+
+  // Otherwise start it when the viewer comes within about one screen of
+  // view and the visitor has started using the page (scroll, touch, key).
+  // That keeps the first load of the page light and fast.
+  var near = false;
+  var active = false;
+  function maybeLoad() { if (near && active) loadLibrary(); }
+  function onActive() {
+    active = true;
+    window.removeEventListener('scroll', onActive);
+    window.removeEventListener('pointerdown', onActive);
+    window.removeEventListener('keydown', onActive);
+    window.removeEventListener('wheel', onActive);
+    window.removeEventListener('touchstart', onActive);
+    maybeLoad();
+  }
+  window.addEventListener('scroll', onActive, { passive: true });
+  window.addEventListener('pointerdown', onActive, { passive: true });
+  window.addEventListener('keydown', onActive);
+  window.addEventListener('wheel', onActive, { passive: true });
+  window.addEventListener('touchstart', onActive, { passive: true });
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) { near = true; io.disconnect(); maybeLoad(); break; }
+      }
+    }, { rootMargin: '600px 0px 600px 0px' });
+    io.observe(section);
+  } else {
+    loadLibrary();
+  }
 })();
