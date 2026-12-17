@@ -478,3 +478,198 @@ html.search-lock { overflow: hidden; }
     object-fit: contain;
   }
 }
+
+/* ---------- 15. One shared photo shape and card style for every photo grid (Dec 15) ----------
+   Every photo in a grid or card (home job strip, Project Showcase, Gallery, How It Works, Machines,
+   Shop Equipment, Materials) fills its frame edge to edge at the same square shape. "cover" trims a little
+   off the edges instead of leaving empty bars, and tapping a photo still opens the whole photo full size.
+   To change the shape everywhere, change the one number below (for example 4 / 3).
+   Shown whole on purpose (never trimmed): the wide panoramas, the nest zoom box, the home "Equipment I Run"
+   pair and the single photo at the top of each project. */
+:root { --photo-shape: 1 / 1; }
+
+/* A. Photo grids (Gallery, home Project Showcase and Machines and Shop, Materials) on screens wider than a phone.
+   Rows wrap and a short last row sits in the middle, so no tile is left alone at the left edge. */
+@media (min-width: 701px) {
+  .markdown-body .photo-grid:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 14px;
+  }
+  .markdown-body .photo-grid:not(:has(> .photo-tile:nth-child(4))) { justify-content: flex-start; }
+  .markdown-body .photo-grid > .photo-tile { flex: 0 0 calc((100% - 28px) / 3); min-width: 0; }
+  .markdown-body .photo-grid > .photo-tile.is-wide { flex-basis: 100%; }
+}
+@media (min-width: 860px) {
+  /* The home Project Showcase has 19 square photos: 4 per row ends on a row of 3 instead of 1 */
+  .markdown-body .photo-grid:has(> .photo-tile:nth-child(21)):not(:has(> .photo-tile:nth-child(22))) > .photo-tile:not(.is-wide) {
+    flex-basis: calc((100% - 42px) / 4);
+  }
+  .markdown-body .photo-grid:has(> .photo-tile:nth-child(21)):not(:has(> .photo-tile:nth-child(22))) { --cap-min: calc(6 * 1.45em + 22px); }
+}
+
+/* Even tile heights: a short caption leaves room so every tile in a grid is the same height. Nothing is cut off:
+   a longer caption just grows its tile. The number is how many lines of caption room each grid keeps. */
+.photo-tile .photo-caption { min-height: var(--cap-min, 0); }
+@media (min-width: 701px) {
+  .markdown-body .photo-grid { --cap-min: calc(5 * 1.45em + 22px); }
+}
+@media (min-width: 1100px) {
+  .markdown-body .photo-grid { --cap-min: calc(3 * 1.45em + 22px); }
+  .markdown-body .photo-grid:has(> .photo-tile:nth-child(21)):not(:has(> .photo-tile:nth-child(22))) { --cap-min: calc(5 * 1.45em + 22px); }
+}
+.markdown-body .step-photos { grid-auto-rows: 1fr; }
+
+/* B. The photo frame. Gallery, Project Showcase, Materials and How It Works photos. */
+.markdown-body :is(.photo-grid, .step-photos) > .photo-tile:not(.is-wide) > a img,
+.markdown-body :is(.photo-grid, .step-photos) > .photo-tile:not(.is-wide) > a video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--photo-shape);
+  object-fit: cover;
+  object-position: var(--photo-pos, 50% 50%);
+}
+
+/* C. Home "How a Laser Job Runs" strip: 4 per row on a computer, 2 per row on a phone, every row the same height.
+   Same card as the other photo grids. */
+.job-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 14px;
+}
+.job-strip .job-strip-item,
+.job-strip .job-strip-item:first-child {
+  grid-column: auto;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  min-width: 0;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 0 var(--card-sheen);
+}
+.job-strip .job-strip-item > a {
+  display: block;
+  background: var(--steel-ridge);
+  border-bottom: 1px solid var(--steel-hairline);
+}
+.markdown-body .job-strip .job-strip-item img,
+.markdown-body .job-strip .job-strip-item:first-child img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--photo-shape);
+  object-fit: cover;
+  object-position: var(--photo-pos, 50% 50%);
+  border: 0;
+  border-radius: 0;
+}
+.job-strip .job-strip-item .photo-caption {
+  display: block;
+  margin: 0;
+  padding: 10px 12px 12px;
+  color: var(--text);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+@media (max-width: 600px) {
+  .job-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+}
+
+/* D. How It Works on a phone: a step with exactly 3 photos becomes a swipe row like the Gallery,
+   so there is no 2 + 1 with one photo alone. */
+@media (max-width: 700px) {
+  .markdown-body .step-photos:has(> .photo-tile:nth-child(3)):not(:has(> .photo-tile:nth-child(4))) {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    padding: 6px;
+    margin-left: -6px;
+    margin-right: -6px;
+  }
+  .markdown-body .step-photos:has(> .photo-tile:nth-child(3)):not(:has(> .photo-tile:nth-child(4))) > .photo-tile {
+    flex: 0 0 62%;
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+  .markdown-body .step-photos:has(> .photo-tile:nth-child(3)):not(:has(> .photo-tile:nth-child(4)))::after {
+    content: "";
+    flex: 0 0 38%;
+  }
+}
+
+/* E. Machines and Shop Equipment cards. A photo that was alone on the last row now sits in one column like the rest.
+   The stock photo on the "Full automation" card is left exactly as it was. */
+.markdown-body .machine-card .machine-photos img,
+.markdown-body .machine-card .machine-photos video,
+.markdown-body .machine-card .machine-photos.machine-photos-3 img,
+.markdown-body .machine-card .machine-photos.machine-photos-natural img,
+.markdown-body .machine-card .machine-photos:not(.machine-photos-3):not(.machine-photos-natural) > a:last-child:nth-child(odd):not(:first-child) img,
+.markdown-body .machine-card .machine-photos:not(.machine-photos-3):not(.machine-photos-natural) > .machine-photo:last-child:nth-child(odd):not(:first-child) img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--photo-shape);
+  object-fit: cover;
+  object-position: var(--photo-pos, 50% 50%);
+}
+.machine-card .machine-photos:not(.machine-photos-3):not(.machine-photos-natural) > a:last-child:nth-child(odd):not(:first-child),
+.machine-card .machine-photos:not(.machine-photos-3):not(.machine-photos-natural) > .machine-photo:last-child:nth-child(odd):not(:first-child) {
+  grid-column: 1 / -1;
+  width: calc(50% - 4px);
+  justify-self: center;
+}
+
+/* Panoramas stay whole (no trimming), full width of their card */
+.markdown-body .machine-card .machine-photos .machine-photo img[src*="machine-3015-4k"],
+.markdown-body .machine-card .machine-photos .machine-photo img[src*="panorama-dec2"],
+.markdown-body .machine-card .machine-photos .machine-photo img[src*="cutting-area-dec2"] {
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+/* F. One caption style: bold title and italic line when there is a title, otherwise italic. */
+.photo-tile .photo-caption,
+.job-strip-item .photo-caption { font-style: italic; }
+.photo-tile .photo-caption strong,
+.job-strip-item .photo-caption strong { font-style: normal; font-weight: 700; }
+
+/* G. Single project photo (Projects page): the same card as the other photos, shown whole, centered. */
+.markdown-body figure.photo-tile.photo-tile-single { max-width: 520px; margin: 0 auto 1.5rem; }
+.markdown-body figure.photo-tile.photo-tile-single img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; }
+
+/* H. Phone swipe row: the wide banner photos (panoramas, long bars) fill the same square frame as the others.
+   Tapping one opens the whole photo. On a computer they stay whole at full width. */
+@media (max-width: 700px) {
+  .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile) > .photo-tile.is-wide img,
+  .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile) > .photo-tile.is-wide video {
+    object-fit: cover;
+    object-position: var(--photo-pos, 50% 50%);
+  }
+}
+
+/* I. Where the middle of the square would trim off the part of a photo that matters, move the square.
+   First number is left-right, second is up-down (0% = top or left edge, 100% = bottom or right edge). */
+img[src*="amada-4020-laser-head"] { --photo-pos: 50% 12%; }
+img[src*="camfil-dust-collector"] { --photo-pos: 50% 75%; }
+img[src*="galvanized-etch-closeup"] { --photo-pos: 50% 70%; }
+img[src*="nozzle-change-tools"] { --photo-pos: 50% 75%; }
+img[src*="x-direction-conveyor"] { --photo-pos: 50% 80%; }
+img[src*="part-04"] { --photo-pos: 50% 40%; }
+img[src*="amada-esd-unit"] { --photo-pos: 50% 25%; }
+img[src*="liberty-systems-nitrogen-generator-unit"] { --photo-pos: 50% 30%; }
+img[src*="into-the-storm-ornament"] { --photo-pos: 50% 62%; }
+img[src*="amada-as-lul-3015-table-clearing"] { --photo-pos: 50% 30%; }
+img[src*="slotted-panel-engraving"] { --photo-pos: 40% 50%; }
+img[src*="images/slotted-panel.jpg"], img[src*="images/slotted-panel-800"] { --photo-pos: 50% 40%; }
+img[src*="cutting-area-dec2"] { --photo-pos: 38% 50%; }
+img[src*="panorama-dec2"] { --photo-pos: 40% 50%; }
+img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
