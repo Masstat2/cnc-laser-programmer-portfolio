@@ -58,8 +58,8 @@ image:
 <li><strong>Material:</strong> 12 gauge HRPO steel</li>
 </ul>
 <div class="spin3d-links">
-<a class="spin3d-link" href="images/slider-door-latch-12ga.jpg">📷 See the real part photo</a>
-<a class="spin3d-link" href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/assets/models/hrpo-12ga-door-latch.stl">🧊 Open the 3D file on GitHub</a>
+<a class="spin3d-link" href="images/slider-door-latch-12ga.jpg">📷 View the real part photo</a>
+<a class="spin3d-link" href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/assets/models/hrpo-12ga-door-latch.stl">🧊 View the 3D file on GitHub</a>
 </div>
 </div>
 </div>
@@ -73,7 +73,7 @@ image:
 </p>
 
 <a id="part-stories"></a>
-## Part stories
+## 🔩 Part stories
 
 ### 12 gauge HRPO slider door latch
 
