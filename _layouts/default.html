@@ -17,6 +17,8 @@
     <meta name="google-site-verification" content="Ok7nmDEaULwVrzSOp-99HtiacPfjSNNENd3lAzirMWU" />
     <script>
       /* Apply the saved theme before CSS paints, so the page does not flash. Dark is the default. */
+      /* Phones: start the site menu folded (look.js runs later and wires the Menu button), so the page does not jump up when it folds. */
+      document.documentElement.classList.add('menu-js');
       (function () {
         try {
           var t = localStorage.getItem('site-theme');
@@ -38,7 +40,9 @@
     {% endcomment %}{% capture seo_tags %}{% seo title=false %}{% endcapture %}{{ seo_tags | replace: '"@type":"imageObject"', '"@type":"ImageObject"' | replace: '"alt":"', '"caption":"' }}
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     <!-- GLightbox 3.3.1, MIT License, Copyright 2018 Biati Digital. The CDN file carries the license notice. -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/css/glightbox.min.css" integrity="sha384-GPAzSuZc0kFvdIev6wm9zg8gnafE8tLso7rsAYQfc9hAdWCpOcpcNI5W9lWkYcsd" crossorigin="anonymous">
+    <!-- Loaded without blocking the first paint (Dec 15): the photo zoom is only needed after a tap, so its stylesheet loads in the background. -->
+    <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/css/glightbox.min.css" integrity="sha384-GPAzSuZc0kFvdIev6wm9zg8gnafE8tLso7rsAYQfc9hAdWCpOcpcNI5W9lWkYcsd" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/css/glightbox.min.css" integrity="sha384-GPAzSuZc0kFvdIev6wm9zg8gnafE8tLso7rsAYQfc9hAdWCpOcpcNI5W9lWkYcsd" crossorigin="anonymous"></noscript>
     <style>
       /* Compact, on-theme GLightbox captions (overrides the CDN stylesheet). */
       .glightbox-container .gslide-description {
@@ -163,15 +167,16 @@
       </div>
       {% endif %}
     </main>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
-    <script>anchors.add();</script>
+    <!-- Scripts below use "defer" (Dec 15): they download while the page draws and run in this same order once it is ready. -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous" defer></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { if (window.anchors) anchors.add(); });</script>
     <!-- GLightbox 3.3.1, MIT License, Copyright 2018 Biati Digital. The CDN file carries the license notice. -->
-    <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/js/glightbox.min.js" integrity="sha384-MZZbZ6RXJudK43v1qY1zOWKOU2yfeBPatuFoKyHAaAgHTUZhwblRTc9CphTt4IGQ" crossorigin="anonymous"></script>
-    <script src="{{ "/assets/js/site.js?v=" | append: site.github.build_revision | relative_url }}"></script>
-    <script src="{{ "/assets/js/fx.js?v=" | append: site.github.build_revision | relative_url }}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/js/glightbox.min.js" integrity="sha384-MZZbZ6RXJudK43v1qY1zOWKOU2yfeBPatuFoKyHAaAgHTUZhwblRTc9CphTt4IGQ" crossorigin="anonymous" defer></script>
+    <script src="{{ "/assets/js/site.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
+    <script src="{{ "/assets/js/fx.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
     <!-- Panzoom 4.6.2, MIT License, Copyright Timmy Willison. Self-hosted; see assets/vendor/panzoom/LICENSE. -->
-    <script src="{{ "/assets/vendor/panzoom/panzoom.min.js?v=" | append: site.github.build_revision | relative_url }}"></script>
-    <script src="{{ "/assets/js/pizzazz.js?v=" | append: site.github.build_revision | relative_url }}"></script>
+    <script src="{{ "/assets/vendor/panzoom/panzoom.min.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
+    <script src="{{ "/assets/js/pizzazz.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
     <!-- Dec 15: page widget scripts moved here from the .md files, because GitHub's README view showed each <script> tag as raw text. Same files, same order, defer. -->
     {%- if page.url == '/' or page.url == '/index.html' %}
     <script src="{{ "/assets/js/tolerance-ruler.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
