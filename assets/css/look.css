@@ -718,3 +718,36 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
     padding-right: 0.6rem;
   }
 }
+
+/* ---------- 17. Small look fixes (Dec 17 audit) ----------
+   Look only. No words, photos or links change. */
+
+/* P1. Phones: a photo group with only one photo shows that photo at the same size as the photos
+   in the sideways swipe rows (78% of the row), instead of a smaller half-width tile. */
+@media (max-width: 700px) {
+  .markdown-body .photo-grid:not(:has(> .photo-tile ~ .photo-tile)):not([hidden]) {
+    display: flex;
+    padding: 6px;
+    margin-left: -6px;
+    margin-right: -6px;
+  }
+  .markdown-body .photo-grid:not(:has(> .photo-tile ~ .photo-tile)) > .photo-tile {
+    flex: 0 0 78%;
+    min-width: 0;
+  }
+}
+
+/* P3. Gallery "Machines and Shop": 4 photos per row on wider screens (like the home Project Showcase),
+   so its 31 square photos end on a row of 3 and no photo sits alone on a row. */
+@media (min-width: 860px) {
+  .markdown-body .photo-grid.photo-grid-4 > .photo-tile:not(.is-wide) { flex-basis: calc((100% - 42px) / 4); }
+  .markdown-body .photo-grid.photo-grid-4 { --cap-min: calc(6 * 1.45em + 22px); }
+}
+@media (min-width: 1100px) {
+  .markdown-body .photo-grid.photo-grid-4 { --cap-min: calc(5 * 1.45em + 22px); }
+}
+
+/* P4. Zoom buttons (+, -, Reset) on How a Laser Job Runs: the same 8px corners and orange hover border
+   as the other buttons. */
+.panzoom-btn { border-radius: 8px; }
+.panzoom-btn:hover { border-color: var(--ember); }
