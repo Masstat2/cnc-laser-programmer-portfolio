@@ -64,6 +64,10 @@ permalink: /sheet-calculator/
 </div>
 </div>
 
+<p align="center">
+  <img src="../assets/divider-kerf.svg" alt="" width="100%">
+</p>
+
 ## How the estimate works
 
 - Parts go in a plain grid of rows and columns, all facing the same way.
@@ -71,3 +75,14 @@ permalink: /sheet-calculator/
 - Sheet used is the area of all the parts divided by the area of the whole sheet.
 - A real nest can mix part sizes and shapes, so it can fit more or fewer than this grid.
 
+<p align="center">
+  <img src="../assets/divider-kerf.svg" alt="" width="100%">
+</p>
+
+<p align="center">⬅️ <a href="../">Back to my portfolio</a></p>
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+<p align="center">
+  <img src="../assets/footer-wave.svg" alt="Fairview, Georgia" width="100%">
+</p>
