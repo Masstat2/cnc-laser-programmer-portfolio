@@ -115,6 +115,10 @@ These are free articles and charts from other sources, shared here as links.
 - [Maximize material utilization in laser cutting](https://www.canadianmetalworking.com/canadianfabricatingandwelding/article/automationsoftware/maximize-material-utilization-in-laser-cutting) - Source: Canadian Metalworking. A plain guide to fitting more parts on each sheet, making less scrap, and reusing leftover pieces (remnants).
 - [Laser Cut Edge Quality](https://lapas.io/blog/laser-cut-edge-quality-defects/) - Source: Lapas. A chart that helps figure out why a cut edge looks bad (dross, burrs, rough lines) and how to fix it.
 - [FireShare CNC Project Files](https://fireshare.langmuirsystems.com/) - Source: Langmuir Systems. A free library of ready-to-cut CNC project files, including steel parts like brackets and bottle openers for side projects or practice nests.
+- [AMS CL / CLT Cycle Loader & Tower System](https://www.amada.com/america/ams-3015-cl) - Source: Amada America. Official AMADA page showing how their automatic sheet-loading tower works for 3015 laser machines.
+- [Why Assist Gases Matter](https://www.atlascopco.com/en-us/compressors/industry-solutions/laser-cutting/why-assist-gases-matter) - Source: Atlas Copco. A simple, free guide explaining what cutting gases like nitrogen and oxygen do and why the right gas gives cleaner edges on stainless steel, aluminum, and steel.
+- [OSHA Technical Manual: Laser Hazards](https://www.osha.gov/otm/section-3-health-hazards/chapter-6) - Source: OSHA. Official U.S. government safety handbook covering laser eye protection, fumes, and safe shop rules around industrial lasers.
+- [FreeLaserFile Free DXF Library](https://freelaserfile.com/free-dxf-files) - Source: FreeLaserFile. A free collection of ready-to-cut DXF design files for laser cutting with clean closed lines and no account required.
 
 <p class="sheet-ref">On this site: <a href="./GCODE_CHEAT_SHEET.md">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
 
