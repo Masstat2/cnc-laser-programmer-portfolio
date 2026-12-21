@@ -119,6 +119,9 @@ These are free articles and charts from other sources, shared here as links.
 - [Why Assist Gases Matter](https://www.atlascopco.com/en-us/compressors/industry-solutions/laser-cutting/why-assist-gases-matter) - Source: Atlas Copco. A simple, free guide explaining what cutting gases like nitrogen and oxygen do and why the right gas gives cleaner edges on stainless steel, aluminum, and steel.
 - [OSHA Technical Manual: Laser Hazards](https://www.osha.gov/otm/section-3-health-hazards/chapter-6) - Source: OSHA. Official U.S. government safety handbook covering laser eye protection, fumes, and safe shop rules around industrial lasers.
 - [FreeLaserFile Free DXF Library](https://freelaserfile.com/free-dxf-files) - Source: FreeLaserFile. A free collection of ready-to-cut DXF design files for laser cutting with clean closed lines and no account required.
+- [The Importance of Focal Positions in Laser Cutting](https://www.thefabricator.com/thefabricator/article/lasercutting/the-importance-of-focal-positions-in-laser-cutting) - Source: The Fabricator. Explains how moving the laser's focus point up or down changes the cut edge on different metals and thicknesses for cleaner cuts with less dross.
+- [Proper Lens Maintenance (PDF)](https://www.mate.com/wp-content/uploads/2016/12/LIT01230_SB_Proper_Lens_Maintenance_RevC_LR.pdf) - Source: Mate Precision Technologies. A free step-by-step guide on how to check, clean, and protect laser lenses so they last longer and keep cutting clean.
+- [Free DXF Files, Generators & Viewer](https://www.dxf-downloads.de/en/) - Source: DXF-Downloads.de. A free library of ready-to-cut DXF drawings, plus a free DXF viewer and simple shape generators for practice or shop projects.
 
 <p class="sheet-ref">On this site: <a href="./GCODE_CHEAT_SHEET.md">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
 
