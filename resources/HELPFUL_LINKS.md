@@ -122,6 +122,9 @@ These are free articles and charts from other sources, shared here as links.
 - [The Importance of Focal Positions in Laser Cutting](https://www.thefabricator.com/thefabricator/article/lasercutting/the-importance-of-focal-positions-in-laser-cutting) - Source: The Fabricator. Explains how moving the laser's focus point up or down changes the cut edge on different metals and thicknesses for cleaner cuts with less dross.
 - [Proper Lens Maintenance (PDF)](https://www.mate.com/wp-content/uploads/2016/12/LIT01230_SB_Proper_Lens_Maintenance_RevC_LR.pdf) - Source: Mate Precision Technologies. A free step-by-step guide on how to check, clean, and protect laser lenses so they last longer and keep cutting clean.
 - [Free DXF Files, Generators & Viewer](https://www.dxf-downloads.de/en/) - Source: DXF-Downloads.de. A free library of ready-to-cut DXF drawings, plus a free DXF viewer and simple shape generators for practice or shop projects.
+- [Basic Tolerances and Cut Feature Relationships](https://sendcutsend.com/blog/basic-tolerances-and-cut-feature-relationships/) - Source: SendCutSend. A simple, visual guide explaining how close holes, slots, and edges can sit on laser-cut sheet metal so parts stay accurate.
+- [ANSI Z136.1-2022: Safe Use of Lasers](https://blog.ansi.org/ansi/ansi-z136-1-2022-safe-use-of-lasers/) - Source: ANSI Blog. A plain-English overview of the main U.S. laser safety standard covering eye protection, beam hazards, and safe shop rules.
+- [Free DXF Templates](https://jdlinnovations.au/templates) - Source: JDL Innovations. A free website where you pick a bracket, plate, or sign shape, type in your size, and download a ready-to-cut DXF file with no CAD software needed.
 
 <p class="sheet-ref">On this site: <a href="./GCODE_CHEAT_SHEET.md">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
 
