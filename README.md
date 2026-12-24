@@ -1,18 +1,22 @@
 <a id="top"></a>
-<aside class="hire-strip" aria-label="Contact links">
-  <div class="hire-strip-text">
-    <p class="hire-strip-title">CNC Laser Programmer &amp; Operator</p>
-    <p class="hire-strip-sub"><span class="hire-strip-line">at Metalworking Solutions &nbsp;·&nbsp; Chattanooga, Tennessee</span></p>
+<section class="hero-x" aria-label="Jason Vines, CNC Laser Programmer &amp; Operator">
+  <p class="hero-x-name">Jason Vines</p>
+  <p class="hero-x-role">CNC Laser Programmer &amp; Operator at Metalworking Solutions</p>
+  <!-- Fact chips: one place to change the wording. -->
+  <ul class="hero-x-chips" aria-label="Quick facts">
+    <li class="hero-x-chip">Shop tolerance: .003"</li>
+    <li class="hero-x-chip">Usually 22–10 gauge</li>
+    <li class="hero-x-chip">Amada 3015 · FO 4020NT · F1</li>
+  </ul>
+  <div class="hero-x-buttons">
+    <a class="hero-x-btn hero-x-btn-primary" href="./projects/">View my work</a>
+    <a class="hero-x-btn" href="./resume/">View my resume</a>
   </div>
-  <div class="hire-strip-links">
-    <a class="hire-btn hire-btn-primary" href="./resume/">View my resume</a>
-    <a class="hire-btn" href="mailto:masstat.jv@gmail.com">Email me</a>
-    <a class="hire-btn" href="https://www.linkedin.com/in/jason-vines-cnc/">LinkedIn</a>
-  </div>
-</aside>
+</section>
 
 <p align="center" class="hero-clip-wrap">
   <video class="hero-clip" muted autoplay loop playsinline preload="metadata" width="100%" poster="projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
+    <source src="projects/images/amada-3015-6k-cutting-phone.mp4" type="video/mp4" media="(max-width: 700px)">
     <source src="projects/images/amada-3015-6k-cutting.mp4" type="video/mp4">
   </video>
   <br>
