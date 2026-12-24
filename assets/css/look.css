@@ -751,3 +751,143 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
    as the other buttons. */
 .panzoom-btn { border-radius: 8px; }
 .panzoom-btn:hover { border-color: var(--ember); }
+/* ---------- Home hero (Dec 15) ----------
+   Big name, one line, three fact chips and two buttons, so a visitor
+   knows who this is and where to go before anything else loads. */
+.markdown-body .hero-x {
+  position: relative;
+  margin: 0 0 1.4rem;
+  padding: clamp(18px, 4vw, 34px) clamp(16px, 4vw, 34px) clamp(18px, 3.5vw, 28px);
+  background:
+    linear-gradient(var(--steel-hairline) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, var(--steel-hairline) 1px, transparent 1px) 0 0 / 28px 28px,
+    var(--steel-plate);
+  background-blend-mode: normal;
+  border: 1px solid var(--steel-edge);
+  border-left: 4px solid var(--ember);
+  border-radius: 10px;
+  box-shadow: inset 0 1px 0 var(--card-sheen), 0 10px 30px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+}
+.markdown-body .hero-x::after {
+  /* Faint plate shading over the grid so the text stays easy to read. */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 90% at 0% 0%, transparent 35%, var(--steel-plate) 85%);
+  opacity: 0.9;
+  pointer-events: none;
+}
+.markdown-body .hero-x > * { position: relative; z-index: 1; }
+.markdown-body .hero-x p { margin: 0; }
+.markdown-body .hero-x .hero-x-name {
+  color: var(--text);
+  font-family: var(--font-heading, var(--font-sans));
+  font-size: clamp(2.5rem, 10vw, 4.6rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+}
+.markdown-body .hero-x .hero-x-name::after {
+  /* A thin laser line under the name. */
+  content: "";
+  display: block;
+  width: min(100%, 11.5em);
+  height: 3px;
+  margin-top: 0.14em;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--ember-hot), var(--ember) 60%, transparent);
+  transform-origin: left center;
+  animation: hero-x-cut 1.1s cubic-bezier(.2,.7,.2,1) 0.15s both;
+}
+@keyframes hero-x-cut { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.markdown-body .hero-x .hero-x-role {
+  margin-top: 0.6rem;
+  color: var(--muted-bright);
+  font-size: clamp(1.02rem, 2.6vw, 1.3rem);
+  font-weight: 600;
+  line-height: 1.35;
+}
+.markdown-body .hero-x .hero-x-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.markdown-body .hero-x .hero-x-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  padding: 6px 12px;
+  color: var(--text);
+  background: var(--steel-night);
+  border: 1px solid var(--steel-edge);
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.markdown-body .hero-x .hero-x-chip::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ember);
+  box-shadow: 0 0 0 3px var(--ember-wash);
+}
+.markdown-body .hero-x .hero-x-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 1.2rem;
+}
+.markdown-body .hero-x a.hero-x-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 10px 22px;
+  color: var(--text);
+  background: var(--steel-night);
+  border: 1px solid var(--steel-edge);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+.markdown-body .hero-x a.hero-x-btn:hover,
+.markdown-body .hero-x a.hero-x-btn:focus {
+  color: var(--ember-hot);
+  border-color: var(--ember);
+  text-decoration: none;
+}
+.markdown-body .hero-x a.hero-x-btn-primary,
+.markdown-body .hero-x a.hero-x-btn-primary:hover,
+.markdown-body .hero-x a.hero-x-btn-primary:focus {
+  color: var(--btn-resume-fg);
+  background: var(--btn-resume-bg);
+  border-color: var(--ember);
+  box-shadow: 0 2px 0 var(--ink), 0 8px 18px var(--ember-wash);
+}
+.markdown-body .hero-x a.hero-x-btn-primary:hover { background: var(--btn-resume-bg-hover); }
+.markdown-body .hero-x a.hero-x-btn:hover { transform: translateY(-1px); }
+.markdown-body .hero-x a.hero-x-btn:focus-visible {
+  outline: 2px solid var(--ember-hot);
+  outline-offset: 2px;
+}
+@media (max-width: 600px) {
+  .markdown-body .hero-x .hero-x-chip { font-size: 0.8rem; padding: 5px 10px; }
+  .markdown-body .hero-x a.hero-x-btn { flex: 1 1 0; padding: 10px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .markdown-body .hero-x .hero-x-name::after { animation: none; }
+  .markdown-body .hero-x a.hero-x-btn { transition: none; }
+  .markdown-body .hero-x a.hero-x-btn:hover { transform: none; }
+}
