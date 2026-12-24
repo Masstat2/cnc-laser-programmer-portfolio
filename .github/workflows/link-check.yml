@@ -28,7 +28,7 @@ jobs:
         run: |
           set -euo pipefail
           pages="${RUNNER_TEMP}/site-pages.txt"
-          if ! curl -fsSL "${SITE}/sitemap.xml" -o "${RUNNER_TEMP}/sitemap.xml"; then
+          if ! curl --proto '=https' --tlsv1.2 -fsSL "${SITE}/sitemap.xml" -o "${RUNNER_TEMP}/sitemap.xml"; then
             echo "Could not fetch the live sitemap; using the copy in the repo."
             cp sitemap.xml "${RUNNER_TEMP}/sitemap.xml"
           fi
@@ -42,7 +42,7 @@ jobs:
 
       - name: Check links
         id: lychee
-        uses: lycheeverse/lychee-action@v2.9.0
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           # Do not fail this step; the later steps open an issue, then fail the run.
           fail: false
