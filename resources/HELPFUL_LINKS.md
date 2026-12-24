@@ -125,6 +125,9 @@ These are free articles and charts from other sources, shared here as links.
 - [Basic Tolerances and Cut Feature Relationships](https://sendcutsend.com/blog/basic-tolerances-and-cut-feature-relationships/) - Source: SendCutSend. A simple, visual guide explaining how close holes, slots, and edges can sit on laser-cut sheet metal so parts stay accurate.
 - [ANSI Z136.1-2022: Safe Use of Lasers](https://blog.ansi.org/ansi/ansi-z136-1-2022-safe-use-of-lasers/) - Source: ANSI Blog. A plain-English overview of the main U.S. laser safety standard covering eye protection, beam hazards, and safe shop rules.
 - [Free DXF Templates](https://jdlinnovations.au/templates) - Source: JDL Innovations. A free website where you pick a bracket, plate, or sign shape, type in your size, and download a ready-to-cut DXF file with no CAD software needed.
+- [A Guide to Edge Quality and Surface Finish](https://sendcutsend.com/blog/edge-quality-and-surface-finish/) - Source: SendCutSend. A simple, visual guide showing what clean laser-cut metal edges look like and how surface finish turns out.
+- [A primer on laser safety in metal fabrication](https://www.thefabricator.com/thefabricator/article/lasercutting/a-primer-on-laser-safety-in-metal-fabrication) - Source: The Fabricator. An easy-to-follow shop safety guide covering laser enclosures, eye protection, and everyday safe habits around laser machines.
+- [The Weird Thing About Gauge](https://www.xometry.com/resources/shop-tips/the-weird-thing-about-gauge/) - Source: Xometry. A short, simple explanation of why smaller gauge numbers mean thicker sheet metal and why the same gauge number has different thicknesses for steel, stainless, and aluminum.
 
 <p class="sheet-ref">On this site: <a href="./GCODE_CHEAT_SHEET.md">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
 
