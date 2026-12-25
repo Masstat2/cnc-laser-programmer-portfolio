@@ -30,6 +30,21 @@ image:
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
 </p>
 
+<section class="part-spotlight" aria-labelledby="part-spotlight-title">
+<div class="part-spotlight-stage">
+<a href="images/slider-door-latch-12ga.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/slider-door-latch-12ga-480.webp 480w, images/slider-door-latch-12ga-800.webp 800w" sizes="(max-width: 700px) 80vw, 420px"><img src="images/slider-door-latch-12ga.jpg" alt="Slider door latch cut from 12 gauge HRPO steel" width="1448" height="1600" decoding="async"></picture></a>
+</div>
+<div class="part-spotlight-info">
+<h2 id="part-spotlight-title">🔦 12 gauge HRPO slider door latch</h2>
+<dl class="part-spotlight-facts">
+<div><dt>Material</dt><dd>12 gauge HRPO steel</dd></div>
+<div><dt>Machine</dt><dd>Amada FO 4020NT</dd></div>
+<div><dt>Shop tolerance</dt><dd>.003 inch</dd></div>
+</dl>
+<p class="part-spotlight-link"><a href="#part-stories">🔩 Part stories ↓</a></p>
+</div>
+</section>
+
 <link rel="stylesheet" href="../assets/css/part-3d-viewer.css">
 
 <section id="spin-a-part-3d" class="spin3d" aria-labelledby="spin-a-part-3d-title">
@@ -40,7 +55,7 @@ image:
 <div class="spin3d-stage">
 <span class="spin3d-badge" aria-hidden="true">3D display model</span>
 <model-viewer id="spin3d-model" src="../assets/models/hrpo-12ga-door-latch.glb" alt="3D display model of Jason's 12 gauge HRPO slider door latch" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" shadow-intensity="1" shadow-softness="0.8" exposure="1.05" environment-image="neutral" camera-orbit="20deg 68deg auto" interaction-prompt="none" loading="eager" disable-zoom>
-<div slot="poster" class="spin3d-poster"><img src="images/slider-door-latch-12ga-800.webp" alt="Photo of the real 12 gauge HRPO slider door latch" width="800" height="884" decoding="async"></div>
+<div slot="poster" class="spin3d-poster" aria-hidden="true"></div>
 </model-viewer>
 <span class="spin3d-hint" aria-hidden="true"><span class="spin3d-hint-mouse">Drag to spin</span><span class="spin3d-hint-touch">Drag to spin · Swipe up or down to scroll</span></span>
 </div>
@@ -63,7 +78,7 @@ image:
 </div>
 </div>
 </div>
-<p class="spin3d-fallback" hidden>The 3D view can't load in this browser, so the photo of the real part is shown instead.</p>
+<p class="spin3d-fallback" hidden>The 3D view can't load in this browser. Use the "View the real part photo" link to see the part.</p>
 <p class="spin3d-status" role="status" aria-live="polite"></p>
 </section>
 

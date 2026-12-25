@@ -207,3 +207,84 @@ document.addEventListener('click', function (e) {
     if (fromHash) mark(fromHash.getAttribute('data-metal'), false);
   });
 })();
+
+/* Projects "Part stories" (Dec 24, updated Dec 25): put each featured part's photo beside its story.
+   If that photo is already shown lower on the page, the existing photo figure is MOVED up beside the story,
+   so no photo shows twice on Projects. The 12 gauge door latch is already in the hero spotlight, so its story
+   gets no photo. The 14 gauge galvanized plate photo is not shown elsewhere on Projects, so it is added once. */
+(function () {
+  'use strict';
+  var photos = {
+    '12 gauge HRPO slider door latch': ['images/slider-door-latch-12ga.jpg', 'images/slider-door-latch-12ga-800.webp', 'Slider door latch cut from 12 gauge HRPO steel', 1448, 1600],
+    '14 gauge galvanized plate': ['images/galvanized-plate-14ga.jpg', 'images/galvanized-plate-14ga-800.webp', '14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background', 1237, 1600],
+    'Slotted panel in 11 gauge HRPO': ['images/slotted-panel.jpg', 'images/slotted-panel-800.webp', 'Finished laser-cut 11 gauge HRPO slotted panel', 997, 1600],
+    'Christmas ornament in 3/16" stainless': ['images/into-the-storm-ornament.jpg', 'images/into-the-storm-ornament-800.webp', 'Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM', 1075, 1440]
+  };
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+  ready(function () {
+    var start = document.getElementById('part-stories');
+    if (!start) return;
+    var block = (start.parentNode && start.parentNode.tagName === 'P') ? start.parentNode : start;
+    var h2 = block.nextElementSibling;
+    while (h2 && h2.tagName !== 'H2') h2 = h2.nextElementSibling;
+    if (!h2 || h2.tagName !== 'H2') return;
+    var node = h2.nextElementSibling;
+    while (node && node.tagName !== 'H2') {
+      var next = node.nextElementSibling;
+      if (node.tagName === 'H3') {
+        var key = node.textContent.replace(/\s+/g, ' ').replace(/[“”]/g, '"').trim();
+        var ph = photos[key];
+        if (ph) {
+          var wrap = document.createElement('div');
+          wrap.className = 'part-story';
+          var media = document.createElement('div');
+          media.className = 'part-story-media';
+          var stem = ph[0].replace(/^.*\//, '').replace(/\.[a-z]+$/i, '');
+          var existing = null;
+          Array.prototype.forEach.call(document.querySelectorAll('main img'), function (im) {
+            if (existing || im.closest('.part-story-media') || im.closest('.part-spotlight')) return;
+            var src = (im.getAttribute('src') || '').replace(/^.*\//, '');
+            if (src.indexOf(stem) === 0) existing = im;
+          });
+          var inSpotlight = !!document.querySelector('.part-spotlight img[src*="' + stem + '"]');
+          if (existing) {
+            var fig = existing.closest('figure') || existing.closest('a') || existing;
+            media.appendChild(fig);
+            media.classList.add('part-story-media-moved');
+          } else if (!inSpotlight) {
+            var a = document.createElement('a');
+            a.href = ph[0];
+            a.title = 'Open the full-size photo';
+            var img = document.createElement('img');
+            img.src = ph[1];
+            img.alt = ph[2];
+            img.width = ph[3];
+            img.height = ph[4];
+            img.loading = 'lazy';
+            img.decoding = 'async';
+            a.appendChild(img);
+            media.appendChild(a);
+          }
+          var text = document.createElement('div');
+          text.className = 'part-story-text';
+          node.parentNode.insertBefore(wrap, node);
+          if (media.childNodes.length) wrap.appendChild(media);
+          else wrap.classList.add('part-story-nophoto');
+          wrap.appendChild(text);
+          text.appendChild(node);
+          var sib = next;
+          while (sib && sib.tagName !== 'H3' && sib.tagName !== 'H2') {
+            var after = sib.nextElementSibling;
+            text.appendChild(sib);
+            sib = after;
+          }
+          next = sib;
+        }
+      }
+      node = next;
+    }
+  });
+})();
