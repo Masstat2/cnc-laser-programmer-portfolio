@@ -64,6 +64,24 @@ These are common, general practices for laser programming and nesting:
 - **Spacing and heat.** Leave enough gap between parts for the kerf and for heat. Crowding thin stainless or aluminum can cause warping or edge burn.
 - **Review the nest before it runs.** Check quantity, material, thickness, grain, lead-ins, tabs, and that no part hangs off the sheet.
 
+<div class="nest-checklist" id="nest-checklist">
+<p class="nest-title"><strong>✅ Before I Press Cycle Start</strong></p>
+<ol class="nest-items">
+<li><strong>Quantity</strong> — Check that part counts match the job.</li>
+<li><strong>Material</strong> — Check that the sheet matches the metal called out (stainless, aluminum, HRPO, galvanized, or cold rolled).</li>
+<li><strong>Thickness</strong> — Check decimal thickness, not just the gauge number.</li>
+<li><strong>Grain direction</strong> — Line the nest up with the print or forming plan when grain matters.</li>
+<li><strong>Lead-ins &amp; pierces</strong> — Put pierces and lead-ins in scrap or away from finished edges and sharp corners.</li>
+<li><strong>Micro-joints / tabs</strong> — Leave small tabs where needed so parts and knockouts stay in place and don't tip up.</li>
+<li><strong>Sheet fit</strong> — Check that no part hangs off the sheet.</li>
+</ol>
+<ul class="nest-cards">
+<li><strong>Small knockouts in slots?</strong> Put a .001" micro tab in each slot so knockouts can't tip up and hit the cutting head, then knock them out with an air hammer (11 ga HRPO slotted panel).</li>
+<li><strong>Tiny letters in thick stainless?</strong> Run a few engraving passes first to keep the heat down, then make the final cut through (3/16" stainless ornament).</li>
+<li><strong>Customer wants knockouts left in?</strong> Leave them attached with small tabs (micro-joints) at the customer's request (14 ga galvanized plate).</li>
+</ul>
+</div>
+
 <p class="sheet-ref">Also see: <a href="../resources/GCODE_CHEAT_SHEET.html">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
 
 <p align="center">

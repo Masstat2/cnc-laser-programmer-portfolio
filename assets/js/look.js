@@ -692,3 +692,102 @@ document.addEventListener('click', function (e) {
     select('material');
   });
 })();
+
+/* "Before I Press Cycle Start" nest checklist (Dec 24) on Tips.
+   The checklist and the 3 real-job decision cards are written in the page as plain lists.
+   With JavaScript each checklist line gets a checkbox, a progress bar counts the checked lines,
+   and a Reset button clears them. The decision cards become buttons that open their answer.
+   Without JavaScript the lists stay readable. */
+(function () {
+  'use strict';
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+  ready(function () {
+    var root = document.getElementById('nest-checklist');
+    if (!root) return;
+    var items = root.querySelectorAll('.nest-items > li');
+    if (!items.length) return;
+    var boxes = [];
+    var bar = document.createElement('div');
+    bar.className = 'nest-progress';
+    var track = document.createElement('div');
+    track.className = 'nest-track';
+    track.setAttribute('role', 'progressbar');
+    track.setAttribute('aria-valuemin', '0');
+    track.setAttribute('aria-valuemax', String(items.length));
+    track.setAttribute('aria-label', 'Checklist progress');
+    var fill = document.createElement('div');
+    fill.className = 'nest-fill';
+    track.appendChild(fill);
+    var label = document.createElement('span');
+    label.className = 'nest-count';
+    label.setAttribute('aria-live', 'polite');
+    var reset = document.createElement('button');
+    reset.type = 'button';
+    reset.className = 'nest-reset';
+    reset.textContent = 'Reset';
+    bar.appendChild(track);
+    bar.appendChild(label);
+    bar.appendChild(reset);
+    function update() {
+      var n = boxes.filter(function (b) { return b.checked; }).length;
+      fill.style.width = (n / boxes.length * 100) + '%';
+      track.setAttribute('aria-valuenow', String(n));
+      label.textContent = n + ' of ' + boxes.length + ' checked';
+      root.classList.toggle('is-done', n === boxes.length);
+    }
+    Array.prototype.forEach.call(items, function (li, i) {
+      var id = 'nest-check-' + (i + 1);
+      var cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.id = id;
+      cb.className = 'nest-box';
+      var lab = document.createElement('label');
+      lab.setAttribute('for', id);
+      while (li.firstChild) lab.appendChild(li.firstChild);
+      li.appendChild(cb);
+      li.appendChild(lab);
+      cb.addEventListener('change', function () {
+        li.classList.toggle('is-checked', cb.checked);
+        update();
+      });
+      boxes.push(cb);
+    });
+    reset.addEventListener('click', function () {
+      boxes.forEach(function (b, i) { b.checked = false; items[i].classList.remove('is-checked'); });
+      update();
+      boxes[0].focus();
+    });
+    var list = root.querySelector('.nest-items');
+    list.parentNode.insertBefore(bar, list);
+    update();
+
+    Array.prototype.forEach.call(root.querySelectorAll('.nest-cards > li'), function (li, i) {
+      var strong = li.querySelector('strong');
+      if (!strong) return;
+      var q = strong.textContent;
+      var answer = document.createElement('span');
+      answer.className = 'nest-answer';
+      answer.id = 'nest-answer-' + (i + 1);
+      while (strong.nextSibling) answer.appendChild(strong.nextSibling);
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'nest-card-btn';
+      btn.textContent = q;
+      btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-controls', answer.id);
+      strong.parentNode.replaceChild(btn, strong);
+      li.appendChild(answer);
+      answer.hidden = true;
+      li.classList.add('nest-card');
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+        answer.hidden = open;
+      });
+    });
+    root.classList.add('is-enhanced');
+  });
+})();
