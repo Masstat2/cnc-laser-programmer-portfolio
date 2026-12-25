@@ -1042,3 +1042,48 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
   text-decoration: none;
 }
 .markdown-body .nf-links a:hover, .markdown-body .nf-links a:focus { color: var(--ember-hot); border-color: var(--ember); }
+
+/* ---------- Wave 1 cleanups (Dec 24) ---------- */
+/* Home cutting clip: keep its 9:16 shape before the video loads, so nothing jumps. */
+.markdown-body video.hero-clip {
+  aspect-ratio: 9 / 16;
+  height: auto;
+}
+
+/* Machines top banner: one of my own photos, shown as a wide strip like the old banner. */
+.markdown-body figure.shop-banner img {
+  object-position: 50% 50%;
+}
+
+@media (max-width: 600px) {
+  /* Phone stats: the 5th box sits alone, so let it span both columns. */
+  .stats-row .stat-tile:last-child:nth-child(odd) {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+
+  /* Phone back-to-top button: keep it off the bottom links and the footer text. */
+  body {
+    padding-bottom: 64px;
+  }
+  .markdown-body p[align="right"] {
+    padding-right: 60px;
+  }
+  .site-footer {
+    padding-left: 72px;
+    padding-right: 72px;
+  }
+}
+
+/* Gallery filters: keep their space while hidden, so the photo grid does not jump when they appear.
+   Invisible until the script turns them on; with no script they stay invisible and do nothing. */
+.gallery-filters[hidden] {
+  display: flex !important;
+  visibility: hidden;
+}
+
+/* Wide photos: keep each photo's own shape before it loads, so the grid does not jump. */
+.markdown-body .photo-tile.is-wide img[src*="hrpo-bar-three-quarter-inch-top-dec2"] { aspect-ratio: 1600 / 573; }
+.markdown-body .photo-tile.is-wide img[src*="hrpo-bar-three-quarter-inch-edge-dec2"] { aspect-ratio: 1600 / 389; }
+.markdown-body .photo-tile.is-wide img[src*="amada-lcg-3015aj-6kw-panorama-dec2"] { aspect-ratio: 2400 / 850; }
+.markdown-body .photo-tile.is-wide img[src*="amada-lcg-3015aj-6kw-cutting-area-dec2"] { aspect-ratio: 2400 / 576; }
