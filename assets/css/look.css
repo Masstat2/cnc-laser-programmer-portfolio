@@ -891,3 +891,82 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
   .markdown-body .hero-x a.hero-x-btn { transition: none; }
   .markdown-body .hero-x a.hero-x-btn:hover { transform: none; }
 }
+
+/* ---------- Home "Jump to" bar (Dec 15) ----------
+   A row of section links under the hero. Not sticky: the page menu
+   above it already sticks to the top of the screen. */
+.markdown-body .jump-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0.6rem 0 1rem;
+  padding: 8px 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-radius: 10px;
+}
+.markdown-body .jump-bar::-webkit-scrollbar { display: none; }
+.markdown-body .jump-bar .jump-bar-label {
+  flex: 0 0 auto;
+  padding: 0 6px 0 4px;
+  color: var(--muted-bright);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.markdown-body .jump-bar a {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 12px;
+  color: var(--text);
+  background: var(--steel-night);
+  border: 1px solid var(--steel-edge);
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.markdown-body .jump-bar a:hover,
+.markdown-body .jump-bar a:focus {
+  color: var(--ember-hot);
+  border-color: var(--ember);
+  text-decoration: none;
+}
+.markdown-body .jump-bar a:focus-visible { outline: 2px solid var(--ember-hot); outline-offset: 1px; }
+/* Section titles stop below the sticky page menu when you jump to them. */
+.markdown-body :is(#featured-parts, #project-showcase, #tolerance-ruler, #equipment-i-run, #work-experience, #core-skills, #contact, #whats-new, #what-i-do) { scroll-margin-top: 70px; }
+
+/* Featured parts: three photos side by side on wide screens. */
+.markdown-body .photo-grid.featured-parts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.markdown-body p.featured-more {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+  margin: 0.4rem 0 1.2rem;
+  font-weight: 600;
+}
+
+/* What's New, folded so the home page stays short. */
+.markdown-body details.home-news {
+  margin: 0 0 1.2rem;
+  padding: 10px 16px;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-radius: 10px;
+}
+.markdown-body details.home-news > summary {
+  cursor: pointer;
+  color: var(--text);
+  font-size: 1.15rem;
+  font-weight: 700;
+  min-height: 32px;
+}
+.markdown-body details.home-news[open] > summary { margin-bottom: 0.6rem; }
