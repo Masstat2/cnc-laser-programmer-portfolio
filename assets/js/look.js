@@ -346,3 +346,107 @@ document.addEventListener('click', function (e) {
     document.documentElement.classList.add('ed-ready');
   });
 })();
+
+/* Edge & Etch Loupe (Dec 24): a magnifying glass for close-up photos of cut edges and laser etching.
+   Works on the photos already on the page; no photo is added twice. A small "Loupe" button on each
+   close-up turns it on. Then move the mouse, or drag a finger, to move the round magnifier.
+   Click-to-zoom (the photo zoom) still works while the loupe is off. */
+(function () {
+  'use strict';
+  var TARGETS = ['galvanized-etch-closeup-14ga-dec2', 'hrpo-bar-three-quarter-inch-edge-dec2', 'stainless-304-washer-eighth-inch-dec2'];
+  var ZOOM = 2.5;
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+  function isTarget(img) {
+    var s = (img.getAttribute('src') || '') + ' ' + (img.parentNode && img.parentNode.tagName === 'PICTURE' ? Array.prototype.map.call(img.parentNode.querySelectorAll('source'), function (x) { return x.getAttribute('srcset') || ''; }).join(' ') : '');
+    var a = img.closest('a');
+    if (a) s += ' ' + (a.getAttribute('href') || '');
+    return TARGETS.some(function (t) { return s.indexOf(t) !== -1; });
+  }
+  function fullSrc(img) {
+    var a = img.closest('a');
+    var href = a && a.getAttribute('href');
+    if (href && /\.(jpe?g|png|webp)$/i.test(href)) return a.href;
+    return img.currentSrc || img.src;
+  }
+  function setup(img) {
+    var a = img.closest('a');
+    var host = a || img;
+    var holder = host.parentNode;
+    if (!holder || holder.classList.contains('loupe-host')) return;
+    var wrap = document.createElement('span');
+    wrap.className = 'loupe-host';
+    holder.insertBefore(wrap, host);
+    wrap.appendChild(host);
+    var lens = document.createElement('span');
+    lens.className = 'loupe-lens';
+    lens.setAttribute('aria-hidden', 'true');
+    lens.hidden = true;
+    wrap.appendChild(lens);
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'loupe-toggle';
+    btn.setAttribute('aria-pressed', 'false');
+    btn.innerHTML = '<span aria-hidden="true">\uD83D\uDD0D</span> Loupe';
+    btn.setAttribute('aria-label', 'Loupe: magnify this close-up');
+    wrap.appendChild(btn);
+    var on = false;
+    function setOn(v) {
+      on = v;
+      btn.setAttribute('aria-pressed', v ? 'true' : 'false');
+      wrap.classList.toggle('is-loupe-on', v);
+      lens.hidden = !v;
+      if (v) {
+        var src = fullSrc(img);
+        lens.style.backgroundImage = 'url("' + src + '")';
+        var r = img.getBoundingClientRect();
+        move(r.left + r.width / 2, r.top + r.height / 2);
+      }
+    }
+    function move(cx, cy) {
+      var r = img.getBoundingClientRect();
+      var wr = wrap.getBoundingClientRect();
+      var x = Math.max(r.left, Math.min(r.right, cx));
+      var y = Math.max(r.top, Math.min(r.bottom, cy));
+      var size = lens.offsetWidth || 140;
+      lens.style.left = (x - wr.left - size / 2) + 'px';
+      lens.style.top = (y - wr.top - size / 2) + 'px';
+      lens.style.backgroundSize = (r.width * ZOOM) + 'px ' + (r.height * ZOOM) + 'px';
+      var bx = (x - r.left) * ZOOM - size / 2;
+      var by = (y - r.top) * ZOOM - size / 2;
+      lens.style.backgroundPosition = (-bx) + 'px ' + (-by) + 'px';
+    }
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      setOn(!on);
+    });
+    wrap.addEventListener('pointermove', function (e) {
+      if (!on) return;
+      move(e.clientX, e.clientY);
+    });
+    wrap.addEventListener('pointerdown', function (e) {
+      if (!on || e.target === btn) return;
+      move(e.clientX, e.clientY);
+      if (wrap.setPointerCapture) { try { wrap.setPointerCapture(e.pointerId); } catch (err) {} }
+    });
+    /* While the loupe is on, a tap or click moves the loupe instead of opening the photo zoom. */
+    if (a) a.addEventListener('click', function (e) {
+      if (!on) return;
+      e.preventDefault();
+      e.stopPropagation();
+      move(e.clientX, e.clientY);
+    }, true);
+    wrap.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && on) { setOn(false); btn.focus(); }
+    });
+  }
+  ready(function () {
+    Array.prototype.forEach.call(document.querySelectorAll('.markdown-body img'), function (img) {
+      if (img.closest('.metal-swatch')) return;
+      if (isTarget(img)) setup(img);
+    });
+  });
+})();
