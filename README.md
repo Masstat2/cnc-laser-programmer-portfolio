@@ -1,6 +1,6 @@
 <a id="top"></a>
 <section class="hero-x" aria-label="Jason Vines, CNC Laser Programmer &amp; Operator">
-  <p class="hero-x-name">Jason Vines</p>
+  <h1 class="hero-x-name">Jason Vines</h1>
   <p class="hero-x-role">CNC Laser Programmer &amp; Operator at Metalworking Solutions</p>
   <!-- Fact chips: one place to change the wording. -->
   <ul class="hero-x-chips" aria-label="Quick facts">
