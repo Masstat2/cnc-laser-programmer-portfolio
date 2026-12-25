@@ -450,3 +450,164 @@ document.addEventListener('click', function (e) {
     });
   });
 })();
+
+/* Numbered shop notes on part photos (Dec 24). Adds numbered buttons (1), (2), (3) on top of the
+   part photos already on the page. Clicking or tapping a number shows that shop note under the photo.
+   Without JavaScript the page still shows the same facts in the text beside each photo. */
+(function () {
+  'use strict';
+  var SETS = [
+    { match: 'slotted-panel-engraving', notes: [
+      ['Marking first', 'I laser engraved the marking first, then cut the part out.', 50, 82],
+      ['Machine & tolerance', 'Cut from 11 gauge HRPO steel on the Amada FOL 3015 AJ 4kW, within a .003 inch shop tolerance.', 12, 12]
+    ] },
+    { match: 'slotted-panel', skip: 'slotted-panel-on-sheet', notes: [
+      ['Marking first', 'I laser engraved the marking first, then cut the part out.', 93, 44],
+      ['.001" micro tabs', 'I put a .001" micro tab in each slot so the knockouts stay in place while the sheet is cut, so they can\'t tip up and hit the cutting head.', 52, 36],
+      ['Clean knockouts', 'After cutting, I knocked them out with an air hammer. Every slot came out clean, even and the same size from row to row.', 30, 62],
+      ['Machine & tolerance', 'Cut from 11 gauge HRPO steel on the Amada FOL 3015 AJ 4kW, within a .003 inch shop tolerance.', 30, 92]
+    ] },
+    { match: 'into-the-storm-ornament', notes: [
+      ['Keeping heat down', 'With tiny cutouts in thick 3/16" stainless, heat builds up fast and the letters can come out uneven or melted.', 50, 56],
+      ['Engraving passes first', 'I ran a few engraving passes on the "INTO THE STORM" letters first to keep the heat down, then made the final cut through.', 45, 76],
+      ['Clean finish', 'Cut on the Amada FOL 3015 AJ 4kW, then run through the Costa for a textured finish. Sharp, even letters and a clean bison outline.', 80, 40]
+    ] },
+    { match: 'galvanized-knockouts-14ga-dec2', notes: [
+      ['Tabbed knockouts', 'Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer\'s request.', 38, 25],
+      ['Machine & tolerance', 'Cut on the Amada FOL 3015 AJ 4kW, within a .003 inch shop tolerance.', 70, 62]
+    ] }
+  ];
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+  function srcOf(img) {
+    var s = img.getAttribute('src') || '';
+    var a = img.closest('a');
+    if (a) s += ' ' + (a.getAttribute('href') || '');
+    return s;
+  }
+  function findSet(img) {
+    var s = srcOf(img);
+    for (var i = 0; i < SETS.length; i++) {
+      var set = SETS[i];
+      if (s.indexOf(set.match) === -1) continue;
+      if (set.skip && s.indexOf(set.skip) !== -1) continue;
+      return set;
+    }
+    return null;
+  }
+  /* Put a numbered button at its spot on the picture itself. When the photo sits in a square box
+     (object-fit: contain), the picture may not fill the box, so measure the picture area. */
+  function pictureBox(img, wrap) {
+    var ir = img.getBoundingClientRect();
+    var wr = wrap.getBoundingClientRect();
+    var x = ir.left - wr.left, y = ir.top - wr.top, w = ir.width, h = ir.height;
+    var nw = img.naturalWidth, nh = img.naturalHeight;
+    if (getComputedStyle(img).objectFit === 'contain' && nw && nh && w && h) {
+      var scale = Math.min(w / nw, h / nh);
+      var pw = nw * scale, ph = nh * scale;
+      x += (w - pw) / 2; y += (h - ph) / 2; w = pw; h = ph;
+    }
+    return { x: x, y: y, w: w, h: h };
+  }
+  function place(b, img, wrap) {
+    var box = pictureBox(img, wrap);
+    if (!box.w || !box.h) {
+      b.style.left = b.getAttribute('data-x') + '%';
+      b.style.top = b.getAttribute('data-y') + '%';
+      return;
+    }
+    b.style.left = (box.x + box.w * (+b.getAttribute('data-x')) / 100) + 'px';
+    b.style.top = (box.y + box.h * (+b.getAttribute('data-y')) / 100) + 'px';
+  }
+  function replaceAll() {
+    Array.prototype.forEach.call(document.querySelectorAll('.photo-notes'), function (wrap) {
+      var img = wrap.querySelector('img');
+      Array.prototype.forEach.call(wrap.querySelectorAll('.photo-note-btn'), function (b) { place(b, img, wrap); });
+    });
+  }
+  var uid = 0;
+  function setup(img, set) {
+    if (img.closest('.metal-swatch') || img.closest('table') || img.closest('.photo-notes') || img.closest('.ba-slider')) return;
+    var a = img.closest('a');
+    var host = a || img;
+    var holder = host.parentNode;
+    if (!holder) return;
+    var wrap = document.createElement('span');
+    wrap.className = 'photo-notes';
+    holder.insertBefore(wrap, host);
+    wrap.appendChild(host);
+    var id = 'photo-note-' + (++uid);
+    var panel = document.createElement('span');
+    panel.className = 'photo-note-panel';
+    panel.id = id;
+    panel.setAttribute('role', 'status');
+    panel.hidden = true;
+    var buttons = [];
+    set.notes.forEach(function (n, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'photo-note-btn';
+      b.textContent = String(i + 1);
+      b.setAttribute('data-x', n[2]);
+      b.setAttribute('data-y', n[3]);
+      place(b, img, wrap);
+      b.setAttribute('aria-expanded', 'false');
+      b.setAttribute('aria-controls', id);
+      b.setAttribute('aria-label', 'Note ' + (i + 1) + ': ' + n[0]);
+      b.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var open = b.getAttribute('aria-expanded') === 'true';
+        buttons.forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+        if (open) { panel.hidden = true; return; }
+        b.setAttribute('aria-expanded', 'true');
+        panel.innerHTML = '';
+        var num = document.createElement('span');
+        num.className = 'photo-note-num';
+        num.textContent = String(i + 1);
+        var body = document.createElement('span');
+        var strong = document.createElement('strong');
+        strong.textContent = n[0] + ': ';
+        body.appendChild(strong);
+        body.appendChild(document.createTextNode(n[1]));
+        panel.appendChild(num);
+        panel.appendChild(body);
+        panel.hidden = false;
+      });
+      wrap.appendChild(b);
+      buttons.push(b);
+    });
+    wrap.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      var openBtn = buttons.filter(function (x) { return x.getAttribute('aria-expanded') === 'true'; })[0];
+      if (!openBtn) return;
+      openBtn.setAttribute('aria-expanded', 'false');
+      panel.hidden = true;
+      openBtn.focus();
+    });
+    var story = wrap.closest('.part-story');
+    var storyText = story && story.querySelector('.part-story-text');
+    if (storyText) {
+      storyText.insertBefore(panel, storyText.firstChild);
+    } else {
+      var fig = wrap.closest('figure');
+      var after = fig || wrap;
+      after.parentNode.insertBefore(panel, after.nextSibling);
+    }
+  }
+  ready(function () {
+    var path = location.pathname;
+    if (!/\/projects\/|\/gallery\/|\/materials\//.test(path)) return;
+    if (/capability-sheet/.test(path)) return;
+    window.addEventListener('resize', replaceAll);
+    window.addEventListener('load', replaceAll);
+    Array.prototype.forEach.call(document.querySelectorAll('.markdown-body img'), function (img) {
+      var set = findSet(img);
+      if (set) setup(img, set);
+      if (set && !img.complete) img.addEventListener('load', replaceAll);
+    });
+    replaceAll();
+  });
+})();
