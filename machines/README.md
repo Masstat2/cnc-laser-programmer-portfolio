@@ -30,13 +30,11 @@ image:
 
 <p align="center"><em>Click any photo to zoom in.</em></p>
 
-<figure class="stock-photo stock-banner">
+<figure class="stock-photo stock-banner shop-banner">
   <picture>
-    <source type="image/webp" srcset="../assets/stock/stock-coiled-sheet-metal-factory-800.webp 800w, ../assets/stock/stock-coiled-sheet-metal-factory.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px">
-    <img src="../assets/stock/stock-coiled-sheet-metal-factory.jpg" alt="Stock photo: coiled sheet metal in a factory" width="1600" height="500">
+    <source type="image/webp" srcset="../projects/images/hrpo-bar-three-quarter-inch-top-dec2-480.webp 480w, ../projects/images/hrpo-bar-three-quarter-inch-top-dec2-800.webp 800w" sizes="(max-width: 1000px) 100vw, 952px">
+    <img src="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" alt="A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser." width="1600" height="573">
   </picture>
-  <span class="stock-tag" aria-hidden="true">Stock photo</span>
-  <figcaption class="stock-credit">Stock photo: coiled sheet metal in a factory. <a href="https://www.pexels.com/photo/industrial-metal-rolls-in-a-factory-setting-37598393/">Photo by Nithina Palanisamy on Pexels</a></figcaption>
 </figure>
 
 <p align="center">
