@@ -1263,3 +1263,180 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
   body:has(.btn-print) .markdown-body table img { width: 58px !important; height: auto !important; }
   body:has(.btn-print) .markdown-body p:has(> a[href$="../"]) { display: none !important; }
 }
+
+/* ---------- Wave 2: "Pick a Metal" swatch board on Materials (Dec 24) ----------
+   Square crops of my own photos (CSS object-fit, the photo files are unchanged). 5052 aluminum is a
+   drawn brushed-metal tile, because there is no aluminum photo on the site yet. */
+.markdown-body .metal-swatches { margin: 0 0 1.2rem; }
+.markdown-body .metal-swatch-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.markdown-body .metal-swatch { margin: 0; padding: 0; min-width: 0; }
+.markdown-body .metal-swatch > a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: var(--text);
+  text-decoration: none;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.markdown-body .metal-swatch > a:hover,
+.markdown-body .metal-swatch > a:focus-visible { border-color: var(--ember); }
+.markdown-body .metal-swatch img,
+.markdown-body .metal-swatch-plate {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: var(--steel-ridge);
+}
+.markdown-body .metal-swatch img[src*="stainless-304-washer"] { object-position: 50% 78%; }
+.markdown-body .metal-swatch img[src*="galvanized-plate-14ga"] { object-position: 50% 55%; }
+.markdown-body .metal-swatch img[src*="cold-rolled-slotted"] { object-position: 50% 45%; }
+.markdown-body .metal-swatch-plate {
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.10) 0 1px, rgba(0, 0, 0, 0.05) 1px 3px, transparent 3px 5px),
+    linear-gradient(135deg, #f4f6f8 0%, #c9ced4 28%, #eef1f4 50%, #b9c0c7 74%, #e3e7ea 100%);
+  border-bottom: 1px solid var(--steel-hairline);
+}
+.markdown-body .metal-swatch-name {
+  display: block;
+  padding: 8px 6px 9px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  line-height: 1.25;
+  text-align: center;
+}
+.markdown-body .metal-swatch.is-picked > a {
+  border-color: var(--ember);
+  box-shadow: 0 0 0 2px var(--ember);
+}
+.markdown-body .metal-swatch.is-picked .metal-swatch-name { color: var(--ember-hot); }
+[id^="metal-"] { scroll-margin-top: 7rem; }
+.markdown-body h3.is-metal-target {
+  color: var(--ember-hot);
+  text-decoration: underline;
+  text-decoration-color: var(--ember);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+.markdown-body table tr.is-metal-target td {
+  background-color: var(--steel-ridge);
+  box-shadow: inset 3px 0 0 var(--ember);
+}
+@media (prefers-reduced-motion: reduce) {
+  .markdown-body .metal-swatch > a { transition: none; }
+}
+@media (max-width: 700px) {
+  .markdown-body .metal-swatch-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .markdown-body .metal-swatch:last-child { grid-column: 1 / -1; }
+  .markdown-body .metal-swatch:last-child img,
+  .markdown-body .metal-swatch:last-child .metal-swatch-plate { aspect-ratio: 2.4 / 1; }
+  [id^="metal-"] { scroll-margin-top: 1rem; }
+}
+
+/* ---------- Wave 2: Materials desktop layout shift fix (Dec 24) ----------
+   The Search button (44px tall) is added to the top bar by look.js after the page first draws.
+   Before it arrived, the bar was 45px tall; after, 59px, so everything below moved down 14px.
+   Keep the bar at its finished height from the start. */
+@media (min-width: 701px) {
+  .markdown-body .site-header-bar { min-height: 59px; box-sizing: border-box; }
+}
+
+
+/* ---------- Wave 2 PR 2 update (Dec 25): Machine Lineup, names only ----------
+   Jason chose names only, no photos, so no machine photo shows twice on Machines.
+   Each pill is a link that jumps to that machine's card below. Pills wrap onto new lines on desktop and phones. */
+.markdown-body .machine-lineup-names .machine-lineup-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.markdown-body .machine-lineup-names .machine-lineup-item { flex: 0 1 auto; }
+.markdown-body .machine-lineup-names .machine-lineup-item > a {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px 8px 13px;
+  border-top-width: 1px;
+  border-left: 4px solid var(--ember);
+  border-radius: 999px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(0, 0, 0, 0.06)),
+    var(--steel-plate);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+.markdown-body .machine-lineup-names .machine-lineup-item > a::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 9px;
+  height: 9px;
+  border: 2px solid var(--ember);
+  border-radius: 50%;
+}
+.markdown-body .machine-lineup-names .machine-lineup-item > a:hover,
+.markdown-body .machine-lineup-names .machine-lineup-item > a:focus-visible {
+  border-color: var(--ember);
+  background: var(--steel-ridge);
+}
+.markdown-body .machine-lineup-names .machine-lineup-name {
+  padding: 0;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .markdown-body .machine-lineup-names .machine-lineup-row {
+    display: flex;
+    flex-wrap: wrap;
+    overflow: visible;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+  }
+  .markdown-body .machine-lineup-names .machine-lineup-item { flex: 0 1 auto; }
+  .markdown-body .machine-lineup-names .machine-lineup-item > a { padding: 8px 14px 8px 11px; }
+  .markdown-body .machine-lineup-names .machine-lineup-name { font-size: 0.9rem; }
+}
+
+/* ---------- Wave 2 PR 2 update (Dec 25): Pick a Metal finish samples, no photos ----------
+   Each swatch is a drawn metal-finish sample made with CSS gradients, so no Materials photo shows twice.
+   304 stainless satin, HRPO dark oiled slate, galvanized zinc spangle, cold-rolled bright steel, 5052 brushed aluminum. */
+.markdown-body .metal-swatch-plate { border-bottom: 1px solid var(--steel-hairline); }
+.markdown-body .metal-swatch-stainless .metal-swatch-plate {
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.16) 0 1px, rgba(60, 66, 74, 0.10) 1px 2px, transparent 2px 4px),
+    linear-gradient(160deg, #e6e9ec 0%, #b9c0c7 30%, #dfe3e7 52%, #a7afb7 76%, #d3d8dd 100%);
+}
+.markdown-body .metal-swatch-hrpo .metal-swatch-plate {
+  background:
+    radial-gradient(ellipse at 30% 25%, rgba(255, 255, 255, 0.10), transparent 55%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 4px),
+    linear-gradient(150deg, #4b4f55 0%, #2f3338 40%, #43484e 62%, #26292d 100%);
+}
+.markdown-body .metal-swatch-galvanized .metal-swatch-plate {
+  background:
+    radial-gradient(ellipse at 22% 30%, rgba(255, 255, 255, 0.55) 0 7%, rgba(120, 130, 140, 0.25) 9%, transparent 14%),
+    radial-gradient(ellipse at 62% 18%, rgba(255, 255, 255, 0.45) 0 6%, rgba(110, 120, 130, 0.25) 8%, transparent 13%),
+    radial-gradient(ellipse at 78% 62%, rgba(255, 255, 255, 0.50) 0 8%, rgba(120, 130, 140, 0.22) 10%, transparent 15%),
+    radial-gradient(ellipse at 36% 74%, rgba(255, 255, 255, 0.45) 0 7%, rgba(110, 120, 130, 0.25) 9%, transparent 14%),
+    radial-gradient(ellipse at 52% 46%, rgba(240, 244, 247, 0.40) 0 6%, transparent 12%),
+    radial-gradient(ellipse at 12% 84%, rgba(255, 255, 255, 0.40) 0 5%, transparent 11%),
+    linear-gradient(145deg, #cfd5da 0%, #aeb6bd 45%, #c6ccd1 70%, #9fa8b0 100%);
+}
+.markdown-body .metal-swatch-cold-rolled .metal-swatch-plate {
+  background:
+    linear-gradient(115deg, transparent 0 38%, rgba(255, 255, 255, 0.55) 46%, rgba(255, 255, 255, 0.15) 52%, transparent 60%),
+    linear-gradient(180deg, #eef1f3 0%, #cfd5da 48%, #e4e8eb 62%, #bfc6cc 100%);
+}
