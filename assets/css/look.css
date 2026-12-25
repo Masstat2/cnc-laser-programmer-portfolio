@@ -1938,3 +1938,59 @@ html[data-theme="light"] .markdown-body .resume-block { --frame-ink: var(--ember
 @media (prefers-reduced-motion: reduce) {
   .markdown-body .nest-fill { transition: none; }
 }
+
+/* ---------- Wave 3: tap-a-word shop glossary popups (Dec 24) ---------- */
+.markdown-body button.glossary-word {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-bottom: 1.5px dotted currentColor;
+  border-radius: 0;
+  font: inherit;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: none;
+  text-align: inherit;
+  line-height: inherit;
+  cursor: help;
+}
+.markdown-body button.glossary-word:hover, .markdown-body button.glossary-word[aria-expanded="true"] { color: var(--ember); }
+.markdown-body button.glossary-word:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+.glossary-pop {
+  position: absolute;
+  z-index: 60;
+  width: min(320px, calc(100vw - 16px));
+  padding: 12px 36px 12px 14px;
+  color: var(--text);
+  background: var(--steel-plate);
+  border: 1px solid var(--ember);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  font-size: 0.92rem;
+  line-height: 1.45;
+  text-align: left;
+}
+.glossary-pop[hidden] { display: none; }
+.glossary-pop-title { display: block; margin-bottom: 4px; color: var(--ember); }
+.glossary-pop-def { display: block; margin-bottom: 8px; }
+.glossary-pop a { font-weight: 600; }
+.glossary-pop-close {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  color: var(--text);
+  background: none;
+  border: 0;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+}
+@media print {
+  .glossary-pop, .loupe-toggle, .loupe-lens, .photo-note-btn, .photo-note-panel { display: none !important; }
+}

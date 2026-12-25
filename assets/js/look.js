@@ -791,3 +791,174 @@ document.addEventListener('click', function (e) {
     root.classList.add('is-enhanced');
   });
 })();
+
+/* Tap-a-word shop glossary popups (Dec 24).
+   Finds the first use of a key shop word in each section of a content page and turns it into a
+   dotted-underline button. Tapping, clicking, or pressing Enter opens a small card with the
+   plain-English meaning from Shop Words Explained, plus a link to that page.
+   Skips headings, links, buttons, code, tables of contents chips, and Shop Words Explained itself. */
+(function () {
+  'use strict';
+  var TERMS = [
+    { re: /\bHRPO\b/, title: 'HRPO', anchor: 'hrpo', def: 'HRPO means hot rolled, pickled and oiled steel. The steel is rolled while it is hot, then the dark scale is removed in an acid bath (pickling), and a light oil is applied to help slow rust.' },
+    { re: /\bkerf\b/i, title: 'Kerf', anchor: 'kerf', def: 'Kerf is the narrow width of metal the laser removes as it cuts. Kerf matters for hole size, how parts fit together, and how close parts can be placed on a nest.' },
+    { re: /\bmicro-joints?\b|\bmicro tabs?\b/i, title: 'Micro-joint', anchor: 'micro-joint', def: 'A micro-joint, also called a tab or a micro-tab, is a tiny uncut bit of metal that holds a part or a knockout in the sheet during cutting and unloading. The tabs keep parts from tipping, shifting, or falling, and they are broken out later.' },
+    { re: /\bnesting\b|\bnest\b/i, title: 'Nest', anchor: 'nest', def: 'A nest is the layout of parts on a metal sheet. The parts are arranged so they fit well and less material is wasted. Checking a nest before it runs usually includes the part count, the material, the thickness, and whether any part hangs off the sheet.' },
+    { re: /\bpierces?\b/i, title: 'Pierce', anchor: 'pierce', def: 'A pierce is the first hole the laser burns through the sheet so the cut can start. A pierce can leave a small mark, so it is often placed in scrap or on a lead-in, not on a finished edge.' },
+    { re: /\bskeleton\b/i, title: 'Skeleton', anchor: 'skeleton', def: 'A skeleton is the leftover frame of sheet metal after the parts have been cut out, with openings where the parts used to be.' },
+    { re: /\bshuttle tables?\b/i, title: 'Shuttle table', anchor: 'shuttle-table', def: 'A shuttle table is a moving table that carries a sheet into the laser to be cut and carries the finished sheet back out. That way, one sheet can be cut while another is loaded or unloaded.' },
+    { re: /\bAS[- ]LUL\b/, title: 'AS-LUL tower', anchor: 'tower', def: 'A load and unload tower is a tall rack beside a laser that stores raw metal sheets and can move them on and off the machine. It can also take finished sheets away, so a new sheet can be going in while a finished sheet is coming off. One common system of this kind is Amada\'s AS-LUL (also written AS LUL).' },
+    { re: /\bgauge\b/i, title: 'Gauge', anchor: 'gauge', def: 'Gauge is a number used to say how thick a sheet of metal is. A higher gauge number means a thinner sheet, and the same gauge number is not the same thickness in every metal. Steel, stainless steel, and aluminum use different gauge scales, so it is safest to call out both the material and the decimal thickness.' },
+    { re: /\btolerance\b/i, title: 'Shop tolerance', anchor: 'shop-tolerance', def: 'Shop tolerance is how much a finished size is allowed to differ from the size called out on the print or program. A tighter tolerance means the part has to come out closer to the exact size.' }
+  ];
+  var SKIP = 'h1,h2,h3,h4,h5,h6,a,button,code,pre,kbd,script,style,summary,label,select,option,textarea,svg,.chip,.site-header,.glossary-word,.photo-note-btn,.loupe-toggle,.tower-diagram,.nest-progress,.no-glossary,[aria-hidden="true"]';
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+  function glossaryHref(anchor) {
+    var path = location.pathname.replace(/\/index\.html$/, '/');
+    var marker = '/cnc-laser-programmer-portfolio/';
+    var rest = path.indexOf(marker) !== -1 ? path.slice(path.indexOf(marker) + marker.length) : path.replace(/^\//, '');
+    var depth = rest.split('/').filter(Boolean).length;
+    var up = '';
+    for (var i = 0; i < depth; i++) up += '../';
+    return up + 'resources/SHOP_WORDS.html#' + anchor;
+  }
+  var pop = null;
+  var opener = null;
+  function closePop(refocus) {
+    if (!pop || pop.hidden) return;
+    pop.hidden = true;
+    if (opener) {
+      opener.setAttribute('aria-expanded', 'false');
+      if (refocus) opener.focus();
+    }
+    opener = null;
+  }
+  function ensurePop() {
+    if (pop) return pop;
+    pop = document.createElement('div');
+    pop.className = 'glossary-pop';
+    pop.id = 'glossary-pop';
+    pop.setAttribute('role', 'dialog');
+    pop.setAttribute('aria-label', 'Shop word meaning');
+    pop.hidden = true;
+    document.body.appendChild(pop);
+    document.addEventListener('click', function (e) {
+      if (!pop.hidden && !pop.contains(e.target) && !(opener && opener.contains(e.target))) closePop(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closePop(true);
+    });
+    window.addEventListener('resize', function () { closePop(false); });
+    return pop;
+  }
+  function openPop(btn, term) {
+    ensurePop();
+    if (opener === btn && !pop.hidden) { closePop(true); return; }
+    if (opener) opener.setAttribute('aria-expanded', 'false');
+    pop.innerHTML = '';
+    var h = document.createElement('strong');
+    h.className = 'glossary-pop-title';
+    h.textContent = term.title;
+    var d = document.createElement('span');
+    d.className = 'glossary-pop-def';
+    d.textContent = term.def;
+    var a = document.createElement('a');
+    a.href = glossaryHref(term.anchor);
+    a.textContent = 'Shop Words Explained \u2192';
+    var x = document.createElement('button');
+    x.type = 'button';
+    x.className = 'glossary-pop-close';
+    x.setAttribute('aria-label', 'Close');
+    x.textContent = '\u00D7';
+    x.addEventListener('click', function () { closePop(true); });
+    pop.appendChild(x);
+    pop.appendChild(h);
+    pop.appendChild(d);
+    pop.appendChild(a);
+    pop.hidden = false;
+    opener = btn;
+    btn.setAttribute('aria-expanded', 'true');
+    var r = btn.getBoundingClientRect();
+    var pw = pop.offsetWidth;
+    var left = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + window.scrollX));
+    var top = r.bottom + window.scrollY + 6;
+    if (r.bottom + pop.offsetHeight + 12 > window.innerHeight && r.top - pop.offsetHeight - 6 > 0) {
+      top = r.top + window.scrollY - pop.offsetHeight - 6;
+    }
+    pop.style.left = left + 'px';
+    pop.style.top = top + 'px';
+  }
+  function sectionKey(node, body) {
+    var n = 0;
+    var walker = document.createTreeWalker(body, NodeFilter.SHOW_ELEMENT);
+    var el;
+    while ((el = walker.nextNode())) {
+      if (el.tagName === 'H2') {
+        if (el.compareDocumentPosition(node) & Node.DOCUMENT_POSITION_FOLLOWING) n++;
+      }
+    }
+    return n;
+  }
+  ready(function () {
+    var path = location.pathname;
+    if (/SHOP_WORDS/i.test(path) || /shop-words/i.test(path) || /capability-sheet/.test(path)) return;
+    var body = document.querySelector('.markdown-body');
+    if (!body) return;
+    var heads = Array.prototype.slice.call(body.querySelectorAll('h2'));
+    function sectionOf(node) {
+      var n = 0;
+      for (var i = 0; i < heads.length; i++) {
+        if (heads[i].compareDocumentPosition(node) & Node.DOCUMENT_POSITION_FOLLOWING) n++;
+      }
+      return n;
+    }
+    var seen = {};
+    var walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (t) {
+        if (!t.nodeValue || !t.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        if (t.parentNode.closest(SKIP)) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var nodes = [];
+    var t;
+    while ((t = walker.nextNode())) nodes.push(t);
+    nodes.forEach(function (node) {
+      var guard = 0;
+      while (node && guard++ < 20) {
+        var text = node.nodeValue;
+        var sec = sectionOf(node);
+        var best = null;
+        TERMS.forEach(function (term, ti) {
+          if (seen[sec + ':' + ti]) return;
+          var m = term.re.exec(text);
+          if (m && (!best || m.index < best.index)) best = { index: m.index, len: m[0].length, term: term, ti: ti };
+        });
+        if (!best) return;
+        seen[sec + ':' + best.ti] = true;
+        var after = node.splitText(best.index);
+        var rest = after.splitText(best.len);
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'glossary-word';
+        btn.textContent = after.nodeValue;
+        btn.setAttribute('aria-expanded', 'false');
+        btn.setAttribute('aria-haspopup', 'dialog');
+        btn.setAttribute('aria-controls', 'glossary-pop');
+        btn.setAttribute('aria-label', after.nodeValue + ': show what this shop word means');
+        after.parentNode.replaceChild(btn, after);
+        (function (term, wordBtn) {
+          wordBtn.addEventListener('click', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            openPop(wordBtn, term);
+          });
+        })(best.term, btn);
+        node = rest;
+      }
+    });
+  });
+})();
