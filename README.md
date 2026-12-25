@@ -43,7 +43,7 @@
   </span><a href="./materials/"><span class="menu-icon" aria-hidden="true">🧱</span> Materials I Cut</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
   </span><a href="./resources/SHOP_WORDS.html"><span class="menu-icon" aria-hidden="true">📖</span> Shop Words Explained</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
   </span><a href="./resources/HELPFUL_LINKS.html"><span class="menu-icon" aria-hidden="true">🔗</span> Helpful Links</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./resources/GCODE_CHEAT_SHEET.md"><span class="menu-icon" aria-hidden="true">📋</span> Code Reference (general)</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
+  </span><a href="./resources/GCODE_CHEAT_SHEET.html"><span class="menu-icon" aria-hidden="true">📋</span> Code Reference (general)</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
   </span><a href="#contact"><span class="menu-icon" aria-hidden="true">📬</span> Contact</a>
 </p>
 
