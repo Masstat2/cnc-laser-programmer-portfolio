@@ -37,70 +37,16 @@ image:
 <a id="lasers"></a>
 ## 🔆 Lasers
 
-<div class="machine-lineup">
+<div class="machine-lineup machine-lineup-names">
 <ul class="machine-lineup-row" aria-label="Machine lineup">
-<li class="machine-lineup-item">
-<a href="#machine-fol-3015-aj-4kw">
-<picture>
-<source type="image/webp" srcset="../assets/machine-3015-4k-480.webp 480w, ../assets/machine-3015-4k-800.webp 800w" sizes="(max-width: 700px) 70vw, 230px">
-<img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)" width="1600" height="688" loading="lazy" decoding="async">
-</picture>
-<span class="machine-lineup-name">Amada FOL 3015 AJ 4kW</span>
-</a>
-</li>
-<li class="machine-lineup-item">
-<a href="#machine-lcg-3015-aj-6kw">
-<picture>
-<source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-full-machine-480.webp 480w, ../projects/images/amada-lcg-3015aj-6kw-full-machine-800.webp 800w" sizes="(max-width: 700px) 70vw, 230px">
-<img src="../projects/images/amada-lcg-3015aj-6kw-full-machine.jpg" alt="Full view of the gray Amada LCG 3015 AJ 6kW laser cutter in the shop, with its operator console in front" width="1600" height="1186" loading="lazy" decoding="async">
-</picture>
-<span class="machine-lineup-name">Amada LCG 3015 AJ 6kW</span>
-</a>
-</li>
-<li class="machine-lineup-item">
-<a href="#machine-fo-4020nt">
-<picture>
-<source type="image/webp" srcset="../projects/images/amada-fo-4020nt-full-machine-480.webp 480w, ../projects/images/amada-fo-4020nt-full-machine-800.webp 800w" sizes="(max-width: 700px) 70vw, 230px">
-<img src="../projects/images/amada-fo-4020nt-full-machine.jpg" alt="Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left" width="1600" height="1200" loading="lazy" decoding="async">
-</picture>
-<span class="machine-lineup-name">Amada FO 4020NT</span>
-</a>
-</li>
-<li class="machine-lineup-item">
-<a href="#machine-ams-4020-cl">
-<img src="../projects/images/ams-4020-cl.jpg" alt="Amada AMS 4020 CL automation with a fresh sheet on the load table." width="1600" height="1595" loading="lazy" decoding="async">
-<span class="machine-lineup-name">Amada AMS 4020 CL</span>
-</a>
-</li>
-<li class="machine-lineup-item">
-<a href="#machine-ensis-3015-aj">
-<picture>
-<source type="image/webp" srcset="../projects/images/ensis-3015-aj-480.webp 480w, ../projects/images/ensis-3015-aj-800.webp 800w" sizes="(max-width: 700px) 70vw, 230px">
-<img src="../projects/images/ensis-3015-aj.jpg" alt="Gray Amada ENSIS 3015 AJ laser cutting machine in the shop, with an FL 15000 badge on its side panel" width="1250" height="1600" loading="lazy" decoding="async">
-</picture>
-<span class="machine-lineup-name">Amada ENSIS 3015 AJ</span>
-</a>
-</li>
-<li class="machine-lineup-item">
-<a href="#machine-lc-3015-f1-nt">
-<picture>
-<source type="image/webp" srcset="../projects/images/lc-3015-f1-nt-480.webp 480w, ../projects/images/lc-3015-f1-nt-800.webp 800w" sizes="(max-width: 700px) 70vw, 230px">
-<img src="../projects/images/lc-3015-f1-nt.jpg" alt="Amada LC 3015 F1 NT laser cutter with its load/unload tower." width="1200" height="1600" loading="lazy" decoding="async">
-</picture>
-<span class="machine-lineup-name">Amada LC 3015 F1 NT</span>
-</a>
-</li>
-<li class="machine-lineup-item">
-<a href="#machine-as-lul-3015">
-<picture>
-<source type="image/webp" srcset="../assets/tower-as-lul-480.webp 480w, ../assets/tower-as-lul-800.webp 800w" sizes="(max-width: 700px) 70vw, 230px">
-<img src="../assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 tower automation (photo I took at work)" width="1600" height="1200" loading="lazy" decoding="async">
-</picture>
-<span class="machine-lineup-name">Amada AS LUL 3015</span>
-</a>
-</li>
+<li class="machine-lineup-item"><a href="#machine-fol-3015-aj-4kw"><span class="machine-lineup-name">Amada FOL 3015 AJ 4kW</span></a></li>
+<li class="machine-lineup-item"><a href="#machine-lcg-3015-aj-6kw"><span class="machine-lineup-name">Amada LCG 3015 AJ 6kW</span></a></li>
+<li class="machine-lineup-item"><a href="#machine-fo-4020nt"><span class="machine-lineup-name">Amada FO 4020NT</span></a></li>
+<li class="machine-lineup-item"><a href="#machine-ams-4020-cl"><span class="machine-lineup-name">Amada AMS 4020 CL</span></a></li>
+<li class="machine-lineup-item"><a href="#machine-ensis-3015-aj"><span class="machine-lineup-name">Amada ENSIS 3015 AJ</span></a></li>
+<li class="machine-lineup-item"><a href="#machine-lc-3015-f1-nt"><span class="machine-lineup-name">Amada LC 3015 F1 NT</span></a></li>
+<li class="machine-lineup-item"><a href="#machine-as-lul-3015"><span class="machine-lineup-name">Amada AS LUL 3015</span></a></li>
 </ul>
-<p class="machine-lineup-hint" aria-hidden="true">Swipe sideways to see each machine →</p>
 </div>
 
 <div class="machine-grid">
