@@ -14,6 +14,18 @@ permalink: /materials/
 
 This page lists the metals and thicknesses already shown on this site. The [home page](../) says I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. The same range is also stated on [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and my [Resume](../resume/). The grades I cut include 304 stainless steel and 5052 aluminum.
 
+<h2 id="pick-a-metal">🧲 Pick a Metal</h2>
+
+<div class="metal-swatches">
+<ul class="metal-swatch-row">
+<li class="metal-swatch metal-swatch-stainless"><a href="#metal-stainless" data-metal="stainless"><span class="metal-swatch-plate" aria-hidden="true"></span><span class="metal-swatch-name">304 Stainless</span></a></li>
+<li class="metal-swatch metal-swatch-hrpo"><a href="#metal-hrpo" data-metal="hrpo"><span class="metal-swatch-plate" aria-hidden="true"></span><span class="metal-swatch-name">HRPO Steel</span></a></li>
+<li class="metal-swatch metal-swatch-galvanized"><a href="#metal-galvanized" data-metal="galvanized"><span class="metal-swatch-plate" aria-hidden="true"></span><span class="metal-swatch-name">Galvanized</span></a></li>
+<li class="metal-swatch metal-swatch-cold-rolled"><a href="#metal-cold-rolled" data-metal="cold-rolled"><span class="metal-swatch-plate" aria-hidden="true"></span><span class="metal-swatch-name">Cold-Rolled Steel</span></a></li>
+<li class="metal-swatch metal-swatch-aluminum"><a href="#metal-aluminum" data-metal="aluminum"><span class="metal-swatch-plate" aria-hidden="true"></span><span class="metal-swatch-name">5052 Aluminum</span></a></li>
+</ul>
+</div>
+
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
 </p>
@@ -50,6 +62,8 @@ This page lists the metals and thicknesses already shown on this site. The [home
 
 The table below lists only the specific gauges and thicknesses that appear in photo captions, file names, or project write-ups. A gauge-to-thickness chart is on the [Laser Cutting Quick Reference](../tips/) page.
 
+<a id="metal-aluminum"></a>
+
 | Material | Gauges/thickness shown on this site | Example photos/pages |
 | --- | --- | --- |
 | HRPO (hot rolled, pickled and oiled steel) | 11 gauge, 12 gauge, and 14 gauge. Photos added Dec 2, 2026 also show 3/4 inch HRPO. | [Slotted Panel in 11 Gauge HRPO](../projects/slotted-panel/); [12 gauge skeleton](../projects/images/skeleton-12ga-hrpo-800.webp); [12 gauge slider door latch](../projects/images/slider-door-latch-12ga-800.webp); [14 ga formed channels, curved panels](../projects/); [3/4 inch HRPO part](../projects/images/hrpo-bar-three-quarter-inch-top-dec2-800.webp) |
@@ -68,6 +82,7 @@ The usual range of 22 gauge up to 10 gauge, and plate from 1/8 inch to 1 1/4 inc
 
 Thumbnails below use the smaller photos already on the site. Click a photo to open the full-size picture.
 
+<a id="metal-hrpo"></a>
 ### HRPO
 
 <div class="photo-grid">
@@ -136,6 +151,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 
 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser. Photos added Dec 2, 2026. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
 
+<a id="metal-stainless"></a>
 ### Stainless steel
 
 <div class="photo-grid">
@@ -172,6 +188,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 
 1/8 inch 304 stainless steel washers, photos added Dec 2, 2026. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
 
+<a id="metal-galvanized"></a>
 ### Galvanized steel
 
 <div class="photo-grid">
@@ -214,6 +231,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 
 14 gauge galvanized parts, including photos added on Dec 2, 2026. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
 
+<a id="metal-cold-rolled"></a>
 ### Cold rolled steel
 
 <div class="photo-grid">

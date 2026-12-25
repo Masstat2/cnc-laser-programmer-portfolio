@@ -146,3 +146,64 @@ document.addEventListener('click', function (e) {
   if (!b) return;
   window.print();
 });
+
+/* Materials "Pick a Metal" swatch board (Dec 24): mark the tapped swatch and highlight the metal it jumps to.
+   The links are plain #anchors, so they still jump to the right spot if this script does not run. */
+(function () {
+  'use strict';
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+  ready(function () {
+    var board = document.querySelector('.metal-swatches');
+    if (!board) return;
+    var links = Array.prototype.slice.call(board.querySelectorAll('a[data-metal]'));
+    function clearMarks() {
+      links.forEach(function (a) { a.parentNode.classList.remove('is-picked'); });
+      document.querySelectorAll('.is-metal-target').forEach(function (el) { el.classList.remove('is-metal-target'); });
+    }
+    function mark(metal, scroll) {
+      var link = links.filter(function (a) { return a.getAttribute('data-metal') === metal; })[0];
+      if (!link) return;
+      clearMarks();
+      link.parentNode.classList.add('is-picked');
+      var target = document.getElementById(link.getAttribute('href').slice(1));
+      if (!target) return;
+      var block = (target.parentNode && target.parentNode.tagName === 'P') ? target.parentNode : target;
+      var spot = block.nextElementSibling;
+      if (metal === 'aluminum') {
+        var table = block.nextElementSibling;
+        while (table && table.tagName !== 'TABLE') table = table.nextElementSibling;
+        if (table) {
+          Array.prototype.forEach.call(table.querySelectorAll('tbody tr'), function (tr) {
+            var first = tr.children[0];
+            if (first && /aluminum/i.test(first.textContent)) tr.classList.add('is-metal-target');
+          });
+        }
+      } else if (spot && /^H[1-6]$/.test(spot.tagName)) {
+        spot.classList.add('is-metal-target');
+      }
+      if (scroll && metal === 'aluminum') {
+        var row = document.querySelector('table tr.is-metal-target');
+        if (row) target = row;
+      }
+      if (scroll) {
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      }
+    }
+    links.forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        var metal = a.getAttribute('data-metal');
+        mark(metal, true);
+        if (window.history && history.replaceState) history.replaceState(null, '', a.getAttribute('href'));
+      });
+    });
+    var hash = (location.hash || '').slice(1);
+    var fromHash = links.filter(function (a) { return a.getAttribute('href') === '#' + hash; })[0];
+    if (fromHash) mark(fromHash.getAttribute('data-metal'), false);
+  });
+})();
