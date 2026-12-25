@@ -139,3 +139,10 @@ document.addEventListener('click', function (e) {
   var b = document.querySelector('.search-open');
   if (b) { e.preventDefault(); b.click(); }
 });
+
+/* Capability Sheet: the "Print / Save as PDF" button opens the browser's print dialog (Dec 24). */
+document.addEventListener('click', function (e) {
+  var b = e.target && e.target.closest ? e.target.closest('[data-print-page]') : null;
+  if (!b) return;
+  window.print();
+});
