@@ -25,15 +25,6 @@ image:
 
 <p align="center"><em>Click any photo to zoom in. Use the arrows to flip through them.</em></p>
 
-<figure class="stock-photo stock-banner">
-  <picture>
-    <source type="image/webp" srcset="../assets/stock/stock-diamond-plate-texture-800.webp 800w, ../assets/stock/stock-diamond-plate-texture.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px">
-    <img src="../assets/stock/stock-diamond-plate-texture.jpg" alt="Stock photo: diamond-plate metal texture" width="1600" height="500">
-  </picture>
-  <span class="stock-tag" aria-hidden="true">Stock photo</span>
-  <figcaption class="stock-credit">Stock photo: diamond-plate metal texture. <a href="https://www.pexels.com/photo/metal-diamond-plate-texture-background-31413499/">Photo by David Underland on Pexels</a></figcaption>
-</figure>
-
 <p align="center">
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
 </p>
