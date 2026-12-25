@@ -14,6 +14,11 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <meta name="theme-color" content="#14171b" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
+    <!-- One heading font, self-hosted (Barlow Condensed Bold, SIL Open Font License; see assets/fonts/OFL.txt). -->
+    <link rel="preload" href="{{ "/assets/fonts/barlow-condensed-700-latin.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>
     <meta name="google-site-verification" content="Ok7nmDEaULwVrzSOp-99HtiacPfjSNNENd3lAzirMWU" />
     <script>
       /* Apply the saved theme before CSS paints, so the page does not flash. Dark is the default. */
@@ -90,9 +95,9 @@
   <body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <main class="container-lg px-3 my-5 markdown-body">
-      <div class="site-header-bar">
+      <header class="site-header-bar">
         {% if site.title and site.title != page.title %}
-        <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
+        <p class="site-title"><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></p>
         {% endif %}
         <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme" title="Switch to light theme">
           <span class="theme-toggle-sun" aria-hidden="true">
@@ -108,7 +113,7 @@
           </span>
           <span class="theme-toggle-text">Light</span>
         </button>
-      </div>
+      </header>
       <div id="main-content" tabindex="-1"></div>
 
       {%- comment -%}
@@ -167,6 +172,11 @@
       </div>
       {% endif %}
     </main>
+    <footer class="site-footer">
+        <p><a href="{{ "/" | relative_url }}">Jason Vines</a> · CNC Laser Programmer &amp; Operator</p>
+        <p><a href="{{ "/resume/" | relative_url }}">Resume</a> · <a href="{{ "/projects/" | relative_url }}">Projects</a> · <a href="{{ "/#contact" | relative_url }}">Contact</a> · <a href="https://github.com/Masstat2">GitHub</a></p>
+      </footer>
+
     <!-- Scripts below use "defer" (Dec 15): they download while the page draws and run in this same order once it is ready. -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous" defer></script>
     <script>document.addEventListener('DOMContentLoaded', function () { if (window.anchors) anchors.add(); });</script>
