@@ -1788,3 +1788,75 @@ html[data-theme="light"] .markdown-body .resume-block { --frame-ink: var(--ember
 }
 /* In a side-by-side part story, the open note sits under the whole story card. */
 .markdown-body .part-story > .photo-note-panel { grid-column: 1 / -1; margin-top: 0; }
+
+/* ---------- Wave 3: clickable AS LUL 3015 tower diagram (Dec 24) ---------- */
+.markdown-body .tower-diagram {
+  margin: 1rem 0 1.4rem;
+  padding: 14px 16px;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-radius: 10px;
+}
+.markdown-body .tower-diagram .tower-intro { margin-top: 0; }
+.markdown-body .tower-diagram.is-enhanced {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 18px;
+  align-items: start;
+}
+.markdown-body .tower-diagram.is-enhanced .tower-intro { grid-column: 1 / -1; margin-bottom: 0; }
+.markdown-body .tower-rack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 10px;
+  background: var(--steel-ridge);
+  border: 3px solid var(--steel-edge);
+  border-radius: 6px;
+}
+.markdown-body .tower-shelf-group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px 8px 6px;
+  border: 2px dashed var(--steel-edge);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.markdown-body .tower-shelf {
+  display: block;
+  height: 12px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #c9ced6, #8d949e);
+  border: 1px solid #6d747e;
+}
+.markdown-body .tower-tag { font-size: 0.78rem; font-weight: 700; color: var(--muted, var(--text)); }
+.markdown-body .has-pick .tower-shelf-group { opacity: 0.55; }
+.markdown-body .has-pick .tower-shelf-group.is-on { opacity: 1; border-style: solid; border-color: var(--ember); }
+.markdown-body .tower-shelf-group.is-on .tower-shelf { background: linear-gradient(180deg, #f0b35a, #d9822b); border-color: #b5651d; }
+.markdown-body .tower-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.markdown-body .tower-btn {
+  min-height: 44px;
+  padding: 8px 14px;
+  color: var(--text);
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-edge);
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.markdown-body .tower-btn:hover, .markdown-body .tower-btn:focus-visible { border-color: var(--ember); }
+.markdown-body .tower-btn[aria-pressed="true"] { background: var(--ember); color: #14171b; border-color: var(--ember); }
+.markdown-body .tower-note {
+  margin: 0;
+  padding: 10px 12px;
+  border-left: 4px solid var(--ember);
+  background: var(--steel-ridge);
+  border-radius: 6px;
+  line-height: 1.5;
+}
+@media (max-width: 700px) {
+  .markdown-body .tower-diagram.is-enhanced { grid-template-columns: minmax(0, 1fr); }
+}

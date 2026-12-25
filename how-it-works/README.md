@@ -294,6 +294,15 @@ image:
   </div>
   <p>On some of the lasers I run, a load and unload tower does the heavy lifting of moving sheets. The tower I run is an Amada AS LUL 3015. A load and unload tower is a tall rack that holds metal sheets and can move them on and off the laser.</p>
   <p>The tower has 7 material shelves, 3 cutting shelves, and 1 finished-goods shelf. The 3 cutting shelves allow continuous loading and unloading when running large jobs. That means a new sheet can be going in while a finished sheet is coming off, so a large job can keep running.</p>
+
+<div class="tower-diagram" id="tower-diagram">
+<p class="tower-intro">Amada AS LUL 3015 load and unload tower — a tall rack that holds metal sheets and moves them on and off the laser.</p>
+<ul class="tower-groups">
+<li><strong>7 material shelves:</strong> Hold raw metal sheets waiting to be loaded onto the laser.</li>
+<li><strong>3 cutting shelves:</strong> Allow continuous loading and unloading when running large jobs. A new sheet can go in while a finished sheet comes off, so a large job keeps running.</li>
+<li><strong>1 finished-goods shelf:</strong> Holds finished cut sheets after they come off the laser.</li>
+</ul>
+</div>
   <div class="step-photos">
     <figure class="photo-tile">
       <a href="../assets/tower-as-lul.jpg" title="Open the full-size photo">

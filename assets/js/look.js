@@ -611,3 +611,84 @@ document.addEventListener('click', function (e) {
     replaceAll();
   });
 })();
+
+/* Clickable AS LUL 3015 tower diagram (Dec 24), on How It Works in "How the tower keeps the job moving".
+   The page already lists the three shelf groups in plain text. With JavaScript, that list becomes
+   three buttons beside a simple picture of the 11 shelves. Clicking a group highlights its shelves
+   and shows its shop note. Without JavaScript the list stays readable. */
+(function () {
+  'use strict';
+  var GROUPS = [
+    { key: 'material', count: 7, label: '7 material shelves', note: 'Hold raw metal sheets waiting to be loaded onto the laser.' },
+    { key: 'cutting', count: 3, label: '3 cutting shelves', note: 'Allow continuous loading and unloading when running large jobs. A new sheet can go in while a finished sheet comes off, so a large job keeps running.' },
+    { key: 'finished', count: 1, label: '1 finished-goods shelf', note: 'Holds finished cut sheets after they come off the laser.' }
+  ];
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+  ready(function () {
+    var root = document.getElementById('tower-diagram');
+    if (!root) return;
+    var list = root.querySelector('.tower-groups');
+    if (!list) return;
+    var rack = document.createElement('div');
+    rack.className = 'tower-rack';
+    rack.setAttribute('aria-hidden', 'true');
+    var controls = document.createElement('div');
+    controls.className = 'tower-controls';
+    controls.setAttribute('role', 'group');
+    controls.setAttribute('aria-label', 'Tower shelf groups');
+    var panel = document.createElement('p');
+    panel.className = 'tower-note';
+    panel.setAttribute('role', 'status');
+    var buttons = [];
+    GROUPS.forEach(function (g) {
+      var group = document.createElement('div');
+      group.className = 'tower-shelf-group tower-' + g.key;
+      group.setAttribute('data-group', g.key);
+      for (var i = 0; i < g.count; i++) {
+        var shelf = document.createElement('span');
+        shelf.className = 'tower-shelf';
+        group.appendChild(shelf);
+      }
+      var tag = document.createElement('span');
+      tag.className = 'tower-tag';
+      tag.textContent = g.label;
+      group.appendChild(tag);
+      rack.appendChild(group);
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'tower-btn tower-btn-' + g.key;
+      b.setAttribute('aria-pressed', 'false');
+      b.setAttribute('data-group', g.key);
+      b.textContent = g.label;
+      b.addEventListener('click', function () { select(g.key); });
+      group.addEventListener('click', function () { select(g.key); });
+      controls.appendChild(b);
+      buttons.push(b);
+    });
+    function select(key) {
+      var g = GROUPS.filter(function (x) { return x.key === key; })[0];
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-group') === key ? 'true' : 'false'); });
+      Array.prototype.forEach.call(rack.querySelectorAll('.tower-shelf-group'), function (el) {
+        el.classList.toggle('is-on', el.getAttribute('data-group') === key);
+      });
+      root.classList.add('has-pick');
+      panel.innerHTML = '';
+      var strong = document.createElement('strong');
+      strong.textContent = g.label + ': ';
+      panel.appendChild(strong);
+      panel.appendChild(document.createTextNode(g.note));
+    }
+    root.classList.add('is-enhanced');
+    list.hidden = true;
+    root.appendChild(rack);
+    var side = document.createElement('div');
+    side.className = 'tower-side';
+    side.appendChild(controls);
+    side.appendChild(panel);
+    root.appendChild(side);
+    select('material');
+  });
+})();
