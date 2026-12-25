@@ -131,3 +131,11 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initHomeMenu);
   else initHomeMenu();
 })();
+
+/* 404 page: the "Search this site" link opens the site search (it is a plain link to Home if scripts do not run). */
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('.nf-search-btn') : null;
+  if (!a) return;
+  var b = document.querySelector('.search-open');
+  if (b) { e.preventDefault(); b.click(); }
+});
