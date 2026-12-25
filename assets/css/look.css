@@ -1353,6 +1353,142 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
   .markdown-body .site-header-bar { min-height: 59px; box-sizing: border-box; }
 }
 
+/* ---------- Wave 2: Projects hero part spotlight (Dec 24) ----------
+   My 12 gauge HRPO slider door latch on a dark stage with a soft pool of light, and its key facts beside it.
+   The stage stays dark in both themes so the part stands out. The photo file is unchanged. */
+.markdown-body .part-spotlight {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 0;
+  margin: 0 0 1.8rem;
+  background: #0e1114;
+  color: #e8edf2;
+  border: 1px solid #2a3038;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.markdown-body .part-spotlight-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 24px;
+  background: radial-gradient(ellipse at 50% 55%, rgba(255, 214, 150, 0.20) 0%, rgba(255, 170, 80, 0.07) 38%, rgba(14, 17, 20, 0) 70%), #0e1114;
+}
+.markdown-body .part-spotlight-stage a { display: block; line-height: 0; }
+.markdown-body .part-spotlight-stage img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 420px;
+  border-radius: 6px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+}
+.markdown-body .part-spotlight-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 28px 28px 26px;
+  border-left: 1px solid #2a3038;
+}
+.markdown-body .part-spotlight h2 {
+  margin: 0 0 14px;
+  padding: 0;
+  border: 0;
+  color: #f3efe6;
+  font-size: 1.9rem;
+  line-height: 1.15;
+}
+.markdown-body .part-spotlight h2::after { display: none; }
+.markdown-body .part-spotlight-facts { margin: 0 0 16px; border-top: 1px solid #3a424c; }
+.markdown-body .part-spotlight-facts > div {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #2a3038;
+}
+.markdown-body .part-spotlight-facts dt {
+  color: #a9b4be;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  line-height: 1.6;
+}
+.markdown-body .part-spotlight-facts dd {
+  margin: 0;
+  color: #f3efe6;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.markdown-body .part-spotlight-link { margin: 0; }
+.markdown-body .part-spotlight-link a { color: #ffb35c; font-weight: 600; }
+html[data-theme="light"] .markdown-body .part-spotlight { border-color: #2a3038; }
+@media (max-width: 700px) {
+  .markdown-body .part-spotlight { grid-template-columns: minmax(0, 1fr); }
+  .markdown-body .part-spotlight-stage { padding: 22px 18px; }
+  .markdown-body .part-spotlight-stage img { max-height: 320px; }
+  .markdown-body .part-spotlight-info { padding: 18px 18px 20px; border-left: 0; border-top: 1px solid #2a3038; }
+  .markdown-body .part-spotlight h2 { font-size: 1.6rem; }
+  .markdown-body .part-spotlight-facts > div { grid-template-columns: 7.5rem minmax(0, 1fr); }
+}
+
+/* ---------- Wave 2: side-by-side sticky part stories on Projects (Dec 24) ----------
+   look.js wraps each "Part stories" heading and its list, and puts that part's photo beside it.
+   Desktop (900px and up): photo on the left, story on the right; the photo stays in view while the story scrolls.
+   Phones and tablets: photo first, story under it. Without JS the stories stay as they were. */
+.markdown-body .part-story { margin: 0 0 1.6rem; }
+.markdown-body .part-story > h3 { margin-top: 0; }
+@media (min-width: 900px) {
+  .markdown-body .part-story {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 28px;
+    align-items: start;
+    padding: 18px;
+    background: var(--steel-plate);
+    border: 1px solid var(--steel-edge);
+    border-radius: 10px;
+  }
+  .markdown-body .part-story-media {
+    position: sticky;
+    top: 7.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+    background: var(--steel-ridge);
+    border: 1px solid var(--steel-hairline);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .markdown-body .part-story-media a { display: block; width: 100%; height: 100%; }
+  .markdown-body .part-story-media img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .markdown-body .part-story-text > ul { margin-bottom: 0; }
+}
+@media (max-width: 899px) {
+  .markdown-body .part-story {
+    padding: 14px;
+    background: var(--steel-plate);
+    border: 1px solid var(--steel-edge);
+    border-radius: 10px;
+  }
+  .markdown-body .part-story-media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 420px;
+    margin: 0 auto 12px;
+    aspect-ratio: 1 / 1;
+    background: var(--steel-ridge);
+    border: 1px solid var(--steel-hairline);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .markdown-body .part-story-media a { display: block; width: 100%; height: 100%; }
+  .markdown-body .part-story-media img { display: block; width: 100%; height: 100%; object-fit: contain; }
+}
 
 /* ---------- Wave 2 PR 2 update (Dec 25): Machine Lineup, names only ----------
    Jason chose names only, no photos, so no machine photo shows twice on Machines.
@@ -1440,3 +1576,21 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
     linear-gradient(115deg, transparent 0 38%, rgba(255, 255, 255, 0.55) 46%, rgba(255, 255, 255, 0.15) 52%, transparent 60%),
     linear-gradient(180deg, #eef1f3 0%, #cfd5da 48%, #e4e8eb 62%, #bfc6cc 100%);
 }
+
+/* ---------- Wave 2 PR 3 update (Dec 25): no photo twice on Projects ----------
+   A photo figure moved up from lower on the page sits beside its part story. */
+.markdown-body .part-story-media-moved figure.photo-tile {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+.markdown-body .part-story-media-moved figure.photo-tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+@media (min-width: 900px) {
+  .markdown-body .part-story-media.part-story-media-moved { aspect-ratio: auto; }
+  .markdown-body .part-story-media.part-story-media-moved figure.photo-tile img { height: auto; object-fit: contain; }
+}
+.markdown-body .part-story.part-story-nophoto { display: block; }
