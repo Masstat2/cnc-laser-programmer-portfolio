@@ -1594,3 +1594,98 @@ html[data-theme="light"] .markdown-body .part-spotlight { border-color: #2a3038;
   .markdown-body .part-story-media.part-story-media-moved figure.photo-tile img { height: auto; object-fit: contain; }
 }
 .markdown-body .part-story.part-story-nophoto { display: block; }
+
+/* ---------- Wave 2: shop-drawing frames, dashed dividers, editorial layout (Dec 24) ---------- */
+
+/* Shop-drawing frames: thin corner marks like the corners of a drawing sheet, on featured callout cards
+   and key showcase sections. Drawn with CSS gradients, so no image files. Works in light and dark themes. */
+.markdown-body .part-spotlight,
+.markdown-body .part-story,
+.markdown-body .machine-lineup,
+.markdown-body .metal-swatches,
+.markdown-body .resume-block,
+.markdown-body .tolerance-ruler,
+.markdown-body .spin3d {
+  --frame-ink: var(--ember);
+  --frame-len: 16px;
+  --frame-w: 2px;
+  background-image:
+    linear-gradient(var(--frame-ink), var(--frame-ink)), linear-gradient(var(--frame-ink), var(--frame-ink)),
+    linear-gradient(var(--frame-ink), var(--frame-ink)), linear-gradient(var(--frame-ink), var(--frame-ink)),
+    linear-gradient(var(--frame-ink), var(--frame-ink)), linear-gradient(var(--frame-ink), var(--frame-ink)),
+    linear-gradient(var(--frame-ink), var(--frame-ink)), linear-gradient(var(--frame-ink), var(--frame-ink));
+  background-repeat: no-repeat;
+  background-size:
+    var(--frame-len) var(--frame-w), var(--frame-w) var(--frame-len),
+    var(--frame-len) var(--frame-w), var(--frame-w) var(--frame-len),
+    var(--frame-len) var(--frame-w), var(--frame-w) var(--frame-len),
+    var(--frame-len) var(--frame-w), var(--frame-w) var(--frame-len);
+  background-position:
+    left 6px top 6px, left 6px top 6px,
+    right 6px top 6px, right 6px top 6px,
+    left 6px bottom 6px, left 6px bottom 6px,
+    right 6px bottom 6px, right 6px bottom 6px;
+}
+/* Cards that already paint their own background keep it under the corner marks. */
+.markdown-body .part-story,
+.markdown-body .resume-block,
+.markdown-body .tolerance-ruler,
+.markdown-body .spin3d {
+  background-color: var(--steel-plate);
+}
+.markdown-body .part-spotlight { --frame-ink: rgba(255, 179, 92, 0.85); background-color: #0e1114; }
+.markdown-body .machine-lineup,
+.markdown-body .metal-swatches { padding: 12px; border: 1px dashed var(--steel-edge); border-radius: 10px; }
+html[data-theme="light"] .markdown-body .part-story,
+html[data-theme="light"] .markdown-body .resume-block { --frame-ink: var(--ember); }
+
+/* Dashed archive dividers: a dashed rule across the page at the start of each major section,
+   with the section heading as its label. The kerf divider drawings stay as they are. */
+.markdown-body .ed-section {
+  border-top: 1px dashed var(--steel-edge);
+  padding-top: 14px;
+  margin-top: 6px;
+}
+.markdown-body .ed-section,
+.markdown-body h2 { scroll-margin-top: 7rem; }
+
+/* Editorial layout: heading in the left rail, content on the right, wide screens only. */
+@media (min-width: 1024px) {
+  .markdown-body .ed-section {
+    display: grid;
+    grid-template-columns: minmax(0, 25%) minmax(0, 1fr);
+    column-gap: 32px;
+    align-items: start;
+    margin: 0 0 0.5rem;
+  }
+  .markdown-body .ed-head { position: sticky; top: 7.5rem; min-width: 0; }
+  .markdown-body .ed-head > h2 {
+    margin-top: 0;
+    padding-top: 0;
+    line-height: 1.15;
+  }
+  .markdown-body .ed-body { min-width: 0; }
+  .markdown-body .ed-body > :first-child { margin-top: 0; }
+  /* Sections with photo grids, machine cards or strips keep the full width, so every photo stays its usual size. */
+  .markdown-body .ed-section.ed-wide { display: block; }
+  .markdown-body .ed-section.ed-wide .ed-head { position: static; }
+  /* A kerf divider that ends a section spans the full width under both columns. */
+}
+@media (max-width: 1023px) {
+  .markdown-body .ed-section,
+  .markdown-body .ed-head,
+  .markdown-body .ed-body { display: block; }
+}
+
+/* Print: keep the Capability Sheet and other printed pages free of frames and rails. */
+@media print {
+  .markdown-body .part-spotlight,
+  .markdown-body .part-story,
+  .markdown-body .machine-lineup,
+  .markdown-body .metal-swatches,
+  .markdown-body .resume-block,
+  .markdown-body .tolerance-ruler,
+  .markdown-body .spin3d { background-image: none !important; }
+  .markdown-body .ed-section { display: block !important; }
+  .markdown-body .ed-head { position: static !important; }
+}
