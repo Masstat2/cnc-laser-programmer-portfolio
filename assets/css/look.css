@@ -1050,11 +1050,6 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
   height: auto;
 }
 
-/* Machines top banner: one of my own photos, shown as a wide strip like the old banner. */
-.markdown-body figure.shop-banner img {
-  object-position: 50% 50%;
-}
-
 @media (max-width: 600px) {
   /* Phone stats: the 5th box sits alone, so let it span both columns. */
   .stats-row .stat-tile:last-child:nth-child(odd) {
@@ -1087,3 +1082,184 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
 .markdown-body .photo-tile.is-wide img[src*="hrpo-bar-three-quarter-inch-edge-dec2"] { aspect-ratio: 1600 / 389; }
 .markdown-body .photo-tile.is-wide img[src*="amada-lcg-3015aj-6kw-panorama-dec2"] { aspect-ratio: 2400 / 850; }
 .markdown-body .photo-tile.is-wide img[src*="amada-lcg-3015aj-6kw-cutting-area-dec2"] { aspect-ratio: 2400 / 576; }
+
+/* ---------- Wave 2: Machine lineup, side by side (Dec 24) ----------
+   One photo per Amada machine, using photos already on this page. Each tile links to that machine's card below.
+   Desktop: all tiles side by side in one row. Phones: one sideways swipe row that snaps tile to tile. */
+.markdown-body .machine-lineup { margin: 0 0 1.4rem; }
+.markdown-body .machine-lineup-row {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.markdown-body .machine-lineup-item { margin: 0; padding: 0; min-width: 0; }
+.markdown-body .machine-lineup-item > a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: var(--text);
+  text-decoration: none;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-top: 3px solid var(--ember);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.markdown-body .machine-lineup-item > a:hover,
+.markdown-body .machine-lineup-item > a:focus-visible { border-color: var(--ember); }
+.markdown-body .machine-lineup-item picture { display: block; }
+.markdown-body .machine-lineup-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--steel-ridge);
+}
+.markdown-body .machine-lineup-name {
+  display: block;
+  padding: 7px 6px 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--ember-hot);
+}
+.markdown-body .machine-lineup-hint { display: none; }
+.machine-card[id] { scroll-margin-top: 7rem; }
+@media (max-width: 700px) {
+  .markdown-body .machine-lineup-row {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 4px;
+    padding: 4px;
+    margin: 0 -4px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .markdown-body .machine-lineup-item {
+    flex: 0 0 68%;
+    scroll-snap-align: start;
+  }
+  .markdown-body .machine-lineup-name { font-size: 0.95rem; }
+  .markdown-body .machine-lineup-hint {
+    display: block;
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 0.82rem;
+    text-align: center;
+  }
+  .machine-card[id] { scroll-margin-top: 1rem; }
+}
+
+/* ---------- Wave 2: Spec-sheet tables (Dec 24) ----------
+   Thin horizontal hairlines only, small spaced capital header labels, quiet label column,
+   tabular numbers. Resume and Home skill cards (.skill-cards) are a layout table and stay as they are. */
+.markdown-body table:not(.skill-cards) {
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  border-top: 2px solid var(--steel-edge);
+  border-bottom: 2px solid var(--steel-edge);
+}
+.markdown-body table:not(.skill-cards) tr,
+.markdown-body table:not(.skill-cards) tr:nth-child(2n) {
+  background-color: transparent;
+  border-top: 0;
+}
+.markdown-body table:not(.skill-cards) th,
+.markdown-body table:not(.skill-cards) td {
+  padding: 9px 12px;
+  border: 0;
+  border-bottom: 1px solid var(--steel-hairline);
+  vertical-align: top;
+  line-height: 1.45;
+}
+.markdown-body table:not(.skill-cards) th {
+  background-color: transparent;
+  color: var(--muted-bright);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--steel-edge);
+}
+.markdown-body table:not(.skill-cards) td:first-child {
+  color: var(--text);
+  font-weight: 600;
+}
+.markdown-body table:not(.skill-cards) tbody tr:last-child td { border-bottom: 0; }
+@media (hover: hover) {
+  .markdown-body table:not(.skill-cards) tbody tr:hover td { background-color: var(--steel-ridge); }
+}
+@media (max-width: 700px) {
+  /* Phone stacked cards (Materials, Helpful Links): keep the card layout, use hairlines inside each card. */
+  .markdown-body table.phone-cards:not(.skill-cards) { border-top: 0; border-bottom: 0; }
+  .markdown-body table.phone-cards tbody tr {
+    border: 1px solid var(--steel-hairline);
+    border-top: 2px solid var(--steel-edge);
+  }
+  .markdown-body table.phone-cards tbody td { border-top: 1px solid var(--steel-hairline); }
+  .markdown-body table.phone-cards tbody td:first-child { border-top: 0; }
+  .markdown-body table.phone-cards tbody td[data-label]::before {
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+  }
+  .markdown-body table:not(.skill-cards):not(.phone-cards) th,
+  .markdown-body table:not(.skill-cards):not(.phone-cards) td { padding: 8px 8px; }
+}
+
+/* Capability Sheet print button */
+.markdown-body .btn-print {
+  display: inline-block;
+  min-height: 44px;
+  padding: 8px 18px;
+  color: var(--text);
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.markdown-body .btn-print:hover,
+.markdown-body .btn-print:focus-visible { border-color: var(--ember); color: var(--ember-hot); }
+
+/* ---------- Wave 2: Capability Sheet print view (Dec 24) ----------
+   Prints /capability-sheet/ on one US Letter page. Site menu, header bar, footer, back-to-top,
+   the print button and the decorative dividers are left off the printed page. */
+@media print {
+  @page { size: letter; margin: 0.4in; }
+  html, body { background: #fff !important; color: #000 !important; }
+  body { padding: 0 !important; }
+  .site-header-bar, nav[aria-label="Site menu"], .site-footer, .back-to-top, .skip-link,
+  .scroll-line, #scroll-line, .scroll-progress,
+  .markdown-body .btn-print, .markdown-body .btn-print + *,
+  .markdown-body img[src*="divider-kerf"], .markdown-body img[src*="footer-wave"],
+  .markdown-body img[src*="wordmark"],
+  .markdown-body p[align="right"], .anchorjs-link { display: none !important; }
+  .markdown-body { margin: 0 !important; padding: 0 !important; max-width: none !important; }
+  body:has(.btn-print) .markdown-body, body:has(.btn-print) .markdown-body * { color: #000 !important; }
+  body:has(.btn-print) .markdown-body a { text-decoration: underline; }
+  body:has(.btn-print) .markdown-body { font-size: 9.2pt; line-height: 1.3; color: #000 !important; }
+  body:has(.btn-print) .markdown-body h1 { font-size: 20pt; margin: 0 0 2pt; padding: 0; border: 0; color: #000 !important; }
+  body:has(.btn-print) .markdown-body h2 { font-size: 12.5pt; margin: 7pt 0 2pt; padding: 0 0 1pt; color: #000 !important; border-bottom: 1px solid #999; }
+  body:has(.btn-print) .markdown-body p, body:has(.btn-print) .markdown-body ul { margin: 0 0 3pt; }
+  body:has(.btn-print) .markdown-body li { margin: 0 0 1pt; }
+  body:has(.btn-print) .markdown-body li + li { margin-top: 1pt; }
+  body:has(.btn-print) .markdown-body a { color: #000 !important; text-decoration: none; }
+  body:has(.btn-print) .markdown-body table { margin: 2pt 0 4pt; border-color: #666 !important; }
+  body:has(.btn-print) .markdown-body table th, body:has(.btn-print) .markdown-body table td {
+    padding: 2pt 6pt; color: #000 !important; background: transparent !important; border-bottom-color: #bbb !important;
+  }
+  body:has(.btn-print) .markdown-body table img { width: 58px !important; height: auto !important; }
+  body:has(.btn-print) .markdown-body p:has(> a[href$="../"]) { display: none !important; }
+}
