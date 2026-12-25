@@ -1860,3 +1860,81 @@ html[data-theme="light"] .markdown-body .resume-block { --frame-ink: var(--ember
 @media (max-width: 700px) {
   .markdown-body .tower-diagram.is-enhanced { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ---------- Wave 3: "Before I Press Cycle Start" nest checklist (Dec 24) ---------- */
+.markdown-body .nest-checklist {
+  margin: 1.2rem 0 1.4rem;
+  padding: 14px 16px;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-radius: 10px;
+}
+.markdown-body .nest-checklist .nest-title { margin: 0 0 8px; font-size: 1.1rem; }
+.markdown-body .nest-progress { display: flex; align-items: center; gap: 10px; margin: 4px 0 12px; }
+.markdown-body .nest-track {
+  flex: 1 1 auto;
+  height: 12px;
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-edge);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.markdown-body .nest-fill { height: 100%; width: 0; background: var(--ember); transition: width 0.2s ease; }
+.markdown-body .nest-checklist.is-done .nest-fill { background: #3fae5a; }
+.markdown-body .nest-count { flex: 0 0 auto; font-size: 0.85rem; font-weight: 600; white-space: nowrap; }
+.markdown-body .nest-reset {
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: 4px 12px;
+  color: var(--text);
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-edge);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.markdown-body .nest-reset:hover, .markdown-body .nest-reset:focus-visible { border-color: var(--ember); }
+.markdown-body .nest-checklist.is-enhanced .nest-items { list-style: none; padding-left: 0; }
+.markdown-body .nest-checklist.is-enhanced .nest-items > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 6px 4px;
+  border-bottom: 1px dashed var(--steel-edge);
+}
+.markdown-body .nest-box { flex: 0 0 auto; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--ember); cursor: pointer; }
+.markdown-body .nest-checklist.is-enhanced .nest-items label { cursor: pointer; }
+.markdown-body .nest-items > li.is-checked label { text-decoration: line-through; text-decoration-color: var(--ember); }
+.markdown-body .nest-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding-left: 0; list-style: none; margin-top: 14px; }
+.markdown-body .nest-cards > li {
+  padding: 10px 12px;
+  background: var(--steel-ridge);
+  border: 1px solid var(--steel-edge);
+  border-top: 3px solid var(--ember);
+  border-radius: 8px;
+}
+.markdown-body .nest-card-btn {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 4px 0;
+  text-align: left;
+  color: var(--text);
+  background: none;
+  border: 0;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.markdown-body .nest-card-btn::after { content: " \25BE"; color: var(--ember); }
+.markdown-body .nest-card-btn[aria-expanded="true"]::after { content: " \25B4"; }
+.markdown-body .nest-card-btn:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+.markdown-body .nest-answer { display: block; margin-top: 6px; line-height: 1.45; }
+.markdown-body .nest-answer[hidden] { display: none; }
+@media (max-width: 760px) {
+  .markdown-body .nest-cards { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .markdown-body .nest-fill { transition: none; }
+}
