@@ -48,8 +48,8 @@ html[data-theme="light"] .home-hero::after {
   background: linear-gradient(180deg, rgba(243, 239, 230, 0.55), rgba(243, 239, 230, 0.35) 60%, rgba(243, 239, 230, 0.6));
 }
 /* keep the title text crisp on top of the photo */
-.home-hero ~ .container-lg .site-header-bar h1 a { text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
-html[data-theme="light"] .home-hero ~ .container-lg .site-header-bar h1 a { text-shadow: none; }
+.home-hero ~ .container-lg .site-header-bar .site-title a { text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+html[data-theme="light"] .home-hero ~ .container-lg .site-header-bar .site-title a { text-shadow: none; }
 
 /* ---------- 2. Sticky menu ---------- */
 html { scroll-padding-top: 4.25rem; }
@@ -970,3 +970,75 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
   min-height: 32px;
 }
 .markdown-body details.home-news[open] > summary { margin-bottom: 0.6rem; }
+
+/* ---------- Finishing touches (Dec 15) ---------- */
+/* One heading font, self-hosted. Barlow Condensed Bold, SIL Open Font License (assets/fonts/OFL.txt). */
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/barlow-condensed-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root { --font-heading: "Barlow Condensed", var(--font-sans); }
+.markdown-body h1,
+.markdown-body h2 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+/* The home hero name is the page's one h1. */
+.markdown-body .hero-x h1.hero-x-name {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+/* Smooth fade between pages (browsers that support it; others just load the page). */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+
+/* Site footer (a real footer landmark on every page). */
+.site-footer {
+  max-width: 1012px;
+  margin: -1.5rem auto 2rem;
+  padding: 14px 16px 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+  border-top: 1px solid var(--steel-hairline);
+}
+.site-footer p { margin: 0 0 6px; }
+.site-footer a { color: var(--muted-bright); }
+.site-footer a:hover, .site-footer a:focus { color: var(--ember-hot); }
+
+/* 404 page */
+.markdown-body .nf-search { display: flex; justify-content: center; margin: 1rem 0 1.4rem; }
+.markdown-body .nf-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  list-style: none;
+}
+.markdown-body .nf-links li { margin: 0; }
+.markdown-body .nf-links a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 10px 14px;
+  color: var(--text);
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-left: 4px solid var(--ember);
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.markdown-body .nf-links a:hover, .markdown-body .nf-links a:focus { color: var(--ember-hot); border-color: var(--ember); }
