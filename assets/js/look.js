@@ -288,3 +288,61 @@ document.addEventListener('click', function (e) {
     }
   });
 })();
+
+/* Wide-screen editorial layout (Dec 24): group each section heading with the content under it,
+   so CSS can put the heading in a left rail and the content on the right at 1024px and wider.
+   Only direct children of the page body are grouped. Widgets that already hold their own heading
+   (3D viewer, gauge side view, tolerance ruler, spotlight) stay as they are. The Capability Sheet is skipped. */
+(function () {
+  'use strict';
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+  function isAnchorOnly(el) {
+    return el && el.tagName === 'P' && el.children.length === 1 && el.children[0].tagName === 'A' && el.children[0].id && !el.children[0].getAttribute('href') && !el.textContent.trim();
+  }
+  function isDivider(el) {
+    return el && el.tagName === 'P' && el.children.length === 1 && el.children[0].tagName === 'IMG' && /divider-kerf/.test(el.children[0].getAttribute('src') || '');
+  }
+  ready(function () {
+    var main = document.querySelector('main.markdown-body');
+    if (!main || document.querySelector('.btn-print')) return;
+    var kids = Array.prototype.slice.call(main.children);
+    var i = 0;
+    while (i < kids.length) {
+      var el = kids[i];
+      var head = null, lead = null;
+      if (el.tagName === 'H2') head = el;
+      else if (isAnchorOnly(el) && kids[i + 1] && kids[i + 1].tagName === 'H2') { lead = el; head = kids[i + 1]; }
+      if (!head) { i++; continue; }
+      var group = [el];
+      if (lead) group.push(head);
+      var j = i + group.length;
+      while (j < kids.length) {
+        var k = kids[j];
+        if (k.tagName === 'H2' || k.tagName === 'H1') break;
+        if (isAnchorOnly(k) && kids[j + 1] && kids[j + 1].tagName === 'H2') break;
+        if (isDivider(k)) break;
+        if (k.tagName === 'P' && k.getAttribute('align') === 'right') break;
+        group.push(k);
+        j++;
+      }
+      var sec = document.createElement('div');
+      sec.className = 'ed-section';
+      var hd = document.createElement('div');
+      hd.className = 'ed-head';
+      var bd = document.createElement('div');
+      bd.className = 'ed-body';
+      main.insertBefore(sec, group[0]);
+      group.forEach(function (g) { (g === head || g === lead ? hd : bd).appendChild(g); });
+      sec.appendChild(hd);
+      sec.appendChild(bd);
+      if (bd.querySelector('.photo-grid, .machine-grid, .machine-lineup, .job-strip, .equip-row, .featured-parts')) sec.classList.add('ed-wide');
+      i = j;
+      kids = Array.prototype.slice.call(main.children);
+      i = kids.indexOf(sec) + 1;
+    }
+    document.documentElement.classList.add('ed-ready');
+  });
+})();
