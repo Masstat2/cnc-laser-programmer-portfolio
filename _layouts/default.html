@@ -91,6 +91,23 @@
     <!-- Phone-only layout fixes (Dec 10): nest printout, top-bar title, tables as cards. Own files, so they are easy to remove. -->
     <link rel="stylesheet" href="{{ "/assets/css/phone-fixes.css?v=" | append: site.github.build_revision | relative_url }}">
     <script src="{{ "/assets/js/phone-fixes.js?v=" | append: site.github.build_revision | relative_url }}" defer></script>
+      {% if page.url == "/" or page.url == "/index.html" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "What do you do?", "acceptedAnswer": {"@type": "Answer", "text": "CNC laser programming, and I run the lasers."}},
+        {"@type": "Question", "name": "What metals do you cut?", "acceptedAnswer": {"@type": "Answer", "text": "304 stainless, 5052 aluminum, HRPO, galvanized, and cold-rolled steel."}},
+        {"@type": "Question", "name": "What thicknesses do you cut?", "acceptedAnswer": {"@type": "Answer", "text": "Usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch."}},
+        {"@type": "Question", "name": "What tolerance do you work to?", "acceptedAnswer": {"@type": "Answer", "text": "Within a shop tolerance of .003 inch."}},
+        {"@type": "Question", "name": "What machines do you run?", "acceptedAnswer": {"@type": "Answer", "text": "Amada 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation."}},
+        {"@type": "Question", "name": "Where are you located?", "acceptedAnswer": {"@type": "Answer", "text": "Fairview, Georgia."}},
+        {"@type": "Question", "name": "How do I reach you?", "acceptedAnswer": {"@type": "Answer", "text": "Email, LinkedIn, or GitHub."}}
+      ]
+    }
+    </script>
+    {% endif %}
   </head>
   <body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -125,25 +142,45 @@
       {%- capture site_menu -%}
       <nav aria-label="Site menu">
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu-list"><span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>Menu</button>
-        <p class="page-nav" id="site-menu-list">
-          <a href="{{ "/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🏠</span> Home</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/projects/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🛠️</span> Projects</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/gallery/" | relative_url }}"><span class="menu-icon" aria-hidden="true">📸</span> Gallery</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/machines/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🏭</span> Machines</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/resume/" | relative_url }}"><span class="menu-icon" aria-hidden="true">📄</span> Resume</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/how-it-works/" | relative_url }}"><span class="menu-icon" aria-hidden="true">⚙️</span> How It Works</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/sheet-calculator/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🧮</span> Sheet Calculator</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/tips/" | relative_url }}"><span class="menu-icon" aria-hidden="true">📐</span> Quick Reference</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/materials/" | relative_url }}"><span class="menu-icon" aria-hidden="true">🧱</span> Materials I Cut</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/resources/SHOP_WORDS.html" | relative_url }}"><span class="menu-icon" aria-hidden="true">📖</span> Shop Words Explained</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/resources/HELPFUL_LINKS.html" | relative_url }}"><span class="menu-icon" aria-hidden="true">🔗</span> Helpful Links</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/resources/GCODE_CHEAT_SHEET.html" | relative_url }}"><span class="menu-icon" aria-hidden="true">📋</span> Code Reference (general)</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;</span>
-          <a href="{{ "/" | relative_url }}#contact"><span class="menu-icon" aria-hidden="true">📬</span> Contact</a>
-        </p>
+        <ul class="page-nav site-menu-six" id="site-menu-list">
+          <li class="nav-group">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="nav-work">Work</button>
+            <ul class="nav-drop" id="nav-work">
+              <li><a href="{{ "/projects/" | relative_url }}">Projects</a></li>
+              <li><a href="{{ "/gallery/" | relative_url }}">Gallery</a></li>
+            </ul>
+          </li>
+          <li><a href="{{ "/how-it-works/" | relative_url }}">How It Works</a></li>
+          <li class="nav-group">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="nav-machines">Machines &amp; Materials</button>
+            <ul class="nav-drop" id="nav-machines">
+              <li><a href="{{ "/machines/" | relative_url }}">Machines</a></li>
+              <li><a href="{{ "/materials/" | relative_url }}">Materials</a></li>
+            </ul>
+          </li>
+          <li class="nav-group">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="nav-resume">Resume</button>
+            <ul class="nav-drop" id="nav-resume">
+              <li><a href="{{ "/resume/" | relative_url }}">Resume</a></li>
+              <li><a href="{{ "/capability-sheet/" | relative_url }}">Capability Sheet</a></li>
+            </ul>
+          </li>
+          <li class="nav-group">
+            <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="nav-resources">Resources</button>
+            <ul class="nav-drop" id="nav-resources">
+              <li><a href="{{ "/sheet-calculator/" | relative_url }}">Sheet Calculator</a></li>
+              <li><a href="{{ "/tips/" | relative_url }}">Quick Reference</a></li>
+              <li><a href="{{ "/resources/SHOP_WORDS.html" | relative_url }}">Shop Words</a></li>
+              <li><a href="{{ "/resources/HELPFUL_LINKS.html" | relative_url }}">Helpful Links</a></li>
+              <li><a href="{{ "/resources/GCODE_CHEAT_SHEET.html" | relative_url }}">Code Reference</a></li>
+            </ul>
+          </li>
+          <li><a href="{{ "/" | relative_url }}#contact">Contact</a></li>
+        </ul>
       </nav>
       {%- endcapture -%}
-      {%- comment -%} Home has its own section menu, so the shared menu is left off home only (Jason). {%- endcomment -%}
-      {%- if page.url == '/' or page.url == '/index.html' %}
+      {%- comment -%} Same 6-link menu on every page, including Home (blueprint Dec 25). {%- endcomment -%}
+      {%- if false %}
       {{ content }}
       {%- else -%}
       {%- assign menu_key = 'wordmark.svg' -%}
