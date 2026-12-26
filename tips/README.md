@@ -82,7 +82,7 @@ These are common, general practices for laser programming and nesting:
 </ul>
 </div>
 
-<p class="sheet-ref">Also see: <a href="../resources/GCODE_CHEAT_SHEET.html">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
+<p class="sheet-ref">Also see: <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/GCODE_CHEAT_SHEET.html">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
