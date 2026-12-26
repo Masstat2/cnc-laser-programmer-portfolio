@@ -88,7 +88,7 @@ Thumbnails below use the smaller photos already on the site. Click a photo to op
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/skeleton-12ga-hrpo.jpg"><img src="../projects/images/skeleton-12ga-hrpo-800.webp" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="800" height="527" decoding="async"></a>
+  <a href="../projects/images/skeleton-12ga-hrpo.jpg"><img src="../projects/images/skeleton-12ga-hrpo-800.webp" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="800" height="527" loading="lazy" decoding="async"></a>
 </figure>
 
 </div>
