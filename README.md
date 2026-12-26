@@ -191,8 +191,14 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
   <figcaption class="photo-caption"><strong>The skeleton</strong><br><em>12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></figcaption>
 </figure>
 
-<figure class="job-strip-item job-strip-text">
-<figcaption class="photo-caption"><strong>The tower</strong><br><em>Amada AS LUL 3015 tower automation (photo I took at work)</em></figcaption>
+<figure class="job-strip-item">
+  <a href="projects/images/amada-as-lul-3015-table-clearing.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/amada-as-lul-3015-table-clearing-480.webp 480w, projects/images/amada-as-lul-3015-table-clearing-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
+      <img src="projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="1200" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><strong>The tower</strong><br><em>Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared.</em></figcaption>
 </figure>
 
 <figure class="job-strip-item">
@@ -215,8 +221,14 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
   <figcaption class="photo-caption"><strong>Ready to ship</strong><br><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></figcaption>
 </figure>
 
-<figure class="job-strip-item job-strip-text">
-<figcaption class="photo-caption"><strong>Finished part</strong><br><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></figcaption>
+<figure class="job-strip-item">
+  <a href="projects/images/galvanized-part-14ga-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/galvanized-part-14ga-dec2-480.webp 480w, projects/images/galvanized-part-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
+      <img src="projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="1452" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><strong>Finished part</strong><br><em>Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table.</em></figcaption>
 </figure>
 
 </div>
@@ -288,14 +300,14 @@ Previously, I did CAD/CAM programming and machine setup at Victory Sign Industri
 <div class="equip-row">
 
 <figure class="photo-tile" style="flex-grow: 2.326">
-  <a href="assets/machine-3015-4k.jpg" title="Open the full-size photo">
+  <a href="projects/images/amada-fo-4020nt-full-machine.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="assets/machine-3015-4k-800.webp 800w, assets/machine-3015-4k.webp 1600w" sizes="(max-width: 600px) 100vw, 600px">
-      <img src="assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)" width="1600" height="688" loading="lazy" decoding="async">
+      <source type="image/webp" srcset="projects/images/amada-fo-4020nt-full-machine-480.webp 480w, projects/images/amada-fo-4020nt-full-machine-800.webp 800w" sizes="(max-width: 600px) 100vw, 600px">
+      <img src="projects/images/amada-fo-4020nt-full-machine.jpg" alt="Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left" width="1600" height="1200" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption">
-    <em>Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)</em>
+    <em>Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left</em>
   </figcaption>
 </figure>
 
