@@ -88,7 +88,7 @@ image:
     <span class="step-tip-label">📐 From my Quick Reference</span>
     <p><strong>Review the nest before it runs.</strong> Check quantity, material, thickness, grain, lead-ins, tabs, and that no part hangs off the sheet. <a href="../tips/">See all the tips</a></p>
   </div>
-  <p>If you want a longer explanation of how a nest is laid out, <a href="https://www.thefabricator.com/thefabricator/article/lasercutting/nesting-fundamentals-for-laser-cutting-stability">The Fabricator has an article on nesting fundamentals</a>, by Tim Heston. It is already on my <a href="../resources/HELPFUL_LINKS.html">Helpful Links</a> page.</p>
+  <p>If you want a longer explanation of how a nest is laid out, <a href="https://www.thefabricator.com/thefabricator/article/lasercutting/nesting-fundamentals-for-laser-cutting-stability">The Fabricator has an article on nesting fundamentals</a>, by Tim Heston. It is already on my <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/HELPFUL_LINKS.html">Helpful Links</a> page.</p>
   <div class="step-photos">
     <figure class="photo-tile">
       <div class="panzoom-wrap">
