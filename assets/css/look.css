@@ -2109,3 +2109,17 @@ html[data-theme="light"] .markdown-body .resume-block { --frame-ink: var(--ember
     box-sizing: border-box;
   }
 }
+
+/* Follow-up Dec 25: keep Capability Sheet sections visible on screen and in print. */
+body:has(.btn-print) .fx-in,
+body:has(.btn-print) .fx-in.is-in {
+  opacity: 1 !important;
+  transform: none !important;
+}
+@media print {
+  html.fx-reveal .fx-in,
+  html.fx-reveal .fx-in.is-in {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
