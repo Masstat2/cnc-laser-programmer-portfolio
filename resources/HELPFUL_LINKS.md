@@ -132,7 +132,7 @@ These are free articles and charts from other sources, shared here as links.
 - [Prepare DXF Files for Laser Cutting](https://americansteelandaluminum.com/resources/fabrication/prepare-dxf-files-laser-cutting/) - Source: American Steel and Aluminum. A plain-English checklist for setting up clean DXF flat-pattern drawings (right size, closed shapes, no extra lines) before laser cutting.
 - [Laser Cutting Tolerances](https://www.laseo.ca/en/resources/laser-cutting-tolerances/) - Source: Laseo. An easy-to-read guide explaining laser cut width (kerf), how close parts stay to size, and how small a cut hole can safely be.
 
-<p class="sheet-ref">On this site: <a href="./GCODE_CHEAT_SHEET.html">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
+<p class="sheet-ref">On this site: <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/GCODE_CHEAT_SHEET.html">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
