@@ -962,3 +962,108 @@ document.addEventListener('click', function (e) {
     });
   });
 })();
+
+/* Blueprint Dec 25: 6-link menu dropdowns. Click, hover, and keyboard (Enter, Space, Escape). */
+(function () {
+  'use strict';
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+  ready(function () {
+    var groups = Array.prototype.slice.call(document.querySelectorAll('.site-menu-six .nav-group'));
+    if (!groups.length) return;
+    function setOpen(group, open) {
+      group.classList.toggle('is-open', open);
+      var btn = group.querySelector('.nav-drop-btn');
+      if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    function closeAll(except) {
+      groups.forEach(function (g) { if (g !== except) setOpen(g, false); });
+    }
+    groups.forEach(function (group) {
+      var btn = group.querySelector('.nav-drop-btn');
+      if (!btn) return;
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        closeAll(group);
+        setOpen(group, !open);
+      });
+      btn.addEventListener('keydown', function (e) {
+        if (e.key === ' ' || e.key === 'Spacebar') {
+          e.preventDefault();
+          btn.click();
+        }
+      });
+      group.addEventListener('mouseenter', function () {
+        if (window.matchMedia('(min-width: 701px)').matches) {
+          closeAll(group);
+          setOpen(group, true);
+        }
+      });
+      group.addEventListener('mouseleave', function () {
+        if (window.matchMedia('(min-width: 701px)').matches) setOpen(group, false);
+      });
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      var open = groups.filter(function (g) { return g.classList.contains('is-open'); })[0];
+      if (!open) return;
+      setOpen(open, false);
+      var btn = open.querySelector('.nav-drop-btn');
+      if (btn) btn.focus();
+    });
+    document.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('.nav-group')) return;
+      closeAll(null);
+    });
+  });
+})();
+
+/* Blueprint Dec 25: on phones, put each photo note panel under its sideways photo row. */
+(function () {
+  'use strict';
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+  function gridFor(panel) {
+    var mark = panel._noteHome;
+    if (!mark || !mark.parentNode) return null;
+    var node = mark.parentNode;
+    if (node.classList && node.classList.contains('photo-grid')) return node;
+    return node.closest ? node.closest('.photo-grid') : null;
+  }
+  function remember(panel) {
+    if (panel._noteHome) return;
+    var mark = document.createComment('photo-note-home');
+    panel.parentNode.insertBefore(mark, panel);
+    panel._noteHome = mark;
+  }
+  function placePanels() {
+    var phone = window.innerWidth <= 700;
+    Array.prototype.forEach.call(document.querySelectorAll('.photo-note-panel'), function (panel) {
+      if (!panel.parentNode) return;
+      remember(panel);
+      var grid = gridFor(panel);
+      if (phone && grid) {
+        grid.insertAdjacentElement('afterend', panel);
+        panel.classList.add('photo-note-panel-below');
+      } else if (panel._noteHome && panel._noteHome.parentNode) {
+        panel._noteHome.parentNode.insertBefore(panel, panel._noteHome.nextSibling);
+        panel.classList.remove('photo-note-panel-below');
+      }
+    });
+  }
+  ready(function () {
+    placePanels();
+    window.addEventListener('resize', placePanels);
+    document.addEventListener('click', function (e) {
+      if (e.target && e.target.closest && e.target.closest('.photo-note-btn')) {
+        setTimeout(placePanels, 0);
+      }
+    });
+    window.addEventListener('load', placePanels);
+  });
+})();
