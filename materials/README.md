@@ -88,7 +88,7 @@ Thumbnails below use the smaller photos already on the site. Click a photo to op
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/skeleton-12ga-hrpo.jpg"><img src="../projects/images/skeleton-12ga-hrpo-800.webp" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="280"></a>
+  <a href="../projects/images/skeleton-12ga-hrpo.jpg"><img src="../projects/images/skeleton-12ga-hrpo-800.webp" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="800" height="527" decoding="async"></a>
 </figure>
 
 </div>
@@ -98,11 +98,11 @@ Thumbnails below use the smaller photos already on the site. Click a photo to op
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/slotted-panel.jpg"><img src="../projects/images/slotted-panel-800.webp" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="280"></a>
+  <a href="../projects/images/slotted-panel.jpg"><img src="../projects/images/slotted-panel-800.webp" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="800" height="1284" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
-  <a href="../projects/images/slotted-panel-on-sheet.jpg"><img src="../projects/images/slotted-panel-on-sheet-800.webp" alt="The HRPO part still in the sheet on the laser, before the slot knockouts are removed" width="280"></a>
+  <a href="../projects/images/slotted-panel-on-sheet.jpg"><img src="../projects/images/slotted-panel-on-sheet-800.webp" alt="The HRPO part still in the sheet on the laser, before the slot knockouts are removed" width="800" height="844" loading="lazy" decoding="async"></a>
 </figure>
 
 </div>
@@ -112,15 +112,15 @@ Thumbnails below use the smaller photos already on the site. Click a photo to op
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/part-01.jpg"><img src="../projects/images/part-01-800.webp" alt="Formed channels with laser-cut holes, slots, and notches — 14 ga HRPO" width="280"></a>
+  <a href="../projects/images/part-01.jpg"><img src="../projects/images/part-01-800.webp" alt="Formed channels with laser-cut holes, slots, and notches — 14 ga HRPO" width="800" height="333" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
-  <a href="../projects/images/part-02.jpg"><img src="../projects/images/part-02-800.webp" alt="Formed channels with laser-cut slots and cutouts — 14 ga HRPO" width="280"></a>
+  <a href="../projects/images/part-02.jpg"><img src="../projects/images/part-02-800.webp" alt="Formed channels with laser-cut slots and cutouts — 14 ga HRPO" width="800" height="1067" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
-  <a href="../projects/images/part-03.jpg"><img src="../projects/images/part-03-800.webp" alt="Large curved panels — 14 ga HRPO" width="280"></a>
+  <a href="../projects/images/part-03.jpg"><img src="../projects/images/part-03-800.webp" alt="Large curved panels — 14 ga HRPO" width="800" height="600" loading="lazy" decoding="async"></a>
 </figure>
 
 </div>
@@ -130,7 +130,7 @@ Thumbnails below use the smaller photos already on the site. Click a photo to op
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/slider-door-latch-12ga.jpg"><img src="../projects/images/slider-door-latch-12ga-800.webp" alt="Laser-cut slider door latch part made from 12 gauge HRPO steel, cut on the Amada FO 4020NT" width="280"></a>
+  <a href="../projects/images/slider-door-latch-12ga.jpg"><img src="../projects/images/slider-door-latch-12ga-800.webp" alt="Laser-cut slider door latch part made from 12 gauge HRPO steel, cut on the Amada FO 4020NT" width="800" height="884" loading="lazy" decoding="async"></a>
 </figure>
 
 </div>
@@ -157,7 +157,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/part-04.jpg"><img src="../projects/images/part-04-800.webp" alt="Laser-cut bottle opener — 11 ga stainless steel" width="280"></a>
+  <a href="../projects/images/part-04.jpg"><img src="../projects/images/part-04-800.webp" alt="Laser-cut bottle opener — 11 ga stainless steel" width="800" height="1242" loading="lazy" decoding="async"></a>
 </figure>
 
 </div>
@@ -167,7 +167,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/into-the-storm-ornament.jpg"><img src="../projects/images/into-the-storm-ornament-800.webp" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="280"></a>
+  <a href="../projects/images/into-the-storm-ornament.jpg"><img src="../projects/images/into-the-storm-ornament-800.webp" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="800" height="1072" loading="lazy" decoding="async"></a>
 </figure>
 
 </div>
@@ -177,11 +177,11 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg"><img src="../projects/images/stainless-304-washer-eighth-inch-dec2-800.webp" alt="A 1/8 inch 304 stainless steel washer on a roller table." width="280" loading="lazy" decoding="async"></a>
+  <a href="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg"><img src="../projects/images/stainless-304-washer-eighth-inch-dec2-800.webp" alt="A 1/8 inch 304 stainless steel washer on a roller table." width="800" height="750" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
-  <a href="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg"><img src="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2-800.webp" alt="A sheet of 1/8 inch 304 stainless steel washers, still in the sheet." width="280" loading="lazy" decoding="async"></a>
+  <a href="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg"><img src="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2-800.webp" alt="A sheet of 1/8 inch 304 stainless steel washers, still in the sheet." width="800" height="875" loading="lazy" decoding="async"></a>
 </figure>
 
 </div>
@@ -194,7 +194,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/galvanized-strips-16ga.jpg"><img src="../projects/images/galvanized-strips-16ga-800.webp" alt="Strips of 16 gauge galvanized sheet metal cut on the laser" width="280"></a>
+  <a href="../projects/images/galvanized-strips-16ga.jpg"><img src="../projects/images/galvanized-strips-16ga-800.webp" alt="Strips of 16 gauge galvanized sheet metal cut on the laser" width="800" height="1322" loading="lazy" decoding="async"></a>
 </figure>
 
 </div>
@@ -204,27 +204,27 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/galvanized-plate-14ga.jpg"><img src="../projects/images/galvanized-plate-14ga-800.webp" alt="14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background" width="280"></a>
+  <a href="../projects/images/galvanized-plate-14ga.jpg"><img src="../projects/images/galvanized-plate-14ga-800.webp" alt="14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background" width="800" height="1035" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
-  <a href="../projects/images/galvanized-part-14ga-dec2.jpg"><img src="../projects/images/galvanized-part-14ga-dec2-800.webp" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="280"></a>
+  <a href="../projects/images/galvanized-part-14ga-dec2.jpg"><img src="../projects/images/galvanized-part-14ga-dec2-800.webp" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="800" height="882" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
-  <a href="../projects/images/galvanized-part-in-sheet-14ga-dec2.jpg"><img src="../projects/images/galvanized-part-in-sheet-14ga-dec2-800.webp" alt="The same 14 gauge galvanized part still in the sheet, on the laser shuttle table." width="280"></a>
+  <a href="../projects/images/galvanized-part-in-sheet-14ga-dec2.jpg"><img src="../projects/images/galvanized-part-in-sheet-14ga-dec2-800.webp" alt="The same 14 gauge galvanized part still in the sheet, on the laser shuttle table." width="800" height="532" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
-  <a href="../projects/images/galvanized-knockouts-14ga-dec2.jpg"><img src="../projects/images/galvanized-knockouts-14ga-dec2-800.webp" alt="Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer's request." width="280"></a>
+  <a href="../projects/images/galvanized-knockouts-14ga-dec2.jpg"><img src="../projects/images/galvanized-knockouts-14ga-dec2-800.webp" alt="Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer's request." width="800" height="600" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
-  <a href="../projects/images/galvanized-plate-holes-14ga-dec2.jpg"><img src="../projects/images/galvanized-plate-holes-14ga-dec2-800.webp" alt="14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet." width="280"></a>
+  <a href="../projects/images/galvanized-plate-holes-14ga-dec2.jpg"><img src="../projects/images/galvanized-plate-holes-14ga-dec2-800.webp" alt="14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet." width="800" height="614" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
-  <a href="../projects/images/galvanized-etch-closeup-14ga-dec2.jpg"><img src="../projects/images/galvanized-etch-closeup-14ga-dec2-800.webp" alt="Close-up of the small laser-etched marking on the 14 gauge galvanized plate." width="280"></a>
+  <a href="../projects/images/galvanized-etch-closeup-14ga-dec2.jpg"><img src="../projects/images/galvanized-etch-closeup-14ga-dec2-800.webp" alt="Close-up of the small laser-etched marking on the 14 gauge galvanized plate." width="800" height="1008" loading="lazy" decoding="async"></a>
 </figure>
 
 </div>
@@ -237,11 +237,11 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg"><img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp" alt="1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box." width="280" loading="lazy" decoding="async"></a>
+  <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg"><img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp" alt="1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box." width="800" height="990" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
-  <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg"><img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-800.webp" alt="Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners." width="280" loading="lazy" decoding="async"></a>
+  <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg"><img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-800.webp" alt="Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners." width="800" height="1373" loading="lazy" decoding="async"></a>
 </figure>
 
 </div>
