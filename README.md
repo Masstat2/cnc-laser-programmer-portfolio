@@ -1,7 +1,7 @@
 <a id="top"></a>
 <section class="hero-x" aria-label="Jason Vines, CNC Laser Programmer &amp; Operator">
   <h1 class="hero-x-name">Jason Vines</h1>
-  <p class="hero-x-role">CNC Laser Programmer &amp; Operator at Metalworking Solutions</p>
+  <p class="hero-x-role">CNC Laser Programmer &amp; Operator at Metalworking Solutions. I program and run Amada lasers, cutting 304 stainless, 5052 aluminum, HRPO, galvanized and cold-rolled steel, usually 22 gauge sheet up to 10 gauge, within a shop tolerance of .003 inch.</p>
   <!-- Fact chips: one place to change the wording. -->
   <ul class="hero-x-chips" aria-label="Quick facts">
     <li class="hero-x-chip">Shop tolerance: .003"</li>
@@ -10,9 +10,12 @@
   </ul>
   <div class="hero-x-buttons">
     <a class="hero-x-btn hero-x-btn-primary" href="./projects/">View my work</a>
+    <a class="hero-x-btn" href="mailto:masstat.jv@gmail.com">Email me</a>
     <a class="hero-x-btn" href="./resume/">View my resume</a>
   </div>
 </section>
+
+<p class="proof-strip">Shop tolerance .003" · Usually 22–10 gauge · Plate 1/8–1 1/4 in · Amada 3015 &amp; 4020 beds · 3+ years CNC experience</p>
 
 <p align="center" class="hero-clip-wrap">
   <video class="hero-clip" muted autoplay loop playsinline preload="metadata" width="720" height="1280" poster="projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
@@ -27,25 +30,34 @@
   <a class="btn-resume" href="resume/Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
 </p>
 
-<p align="center" class="home-nav" id="home-menu-list">
-  <button type="button" class="menu-toggle home-menu-toggle" aria-expanded="false" aria-controls="home-menu-list"><span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>Menu</button>
-  <a href="#what-i-do"><span class="menu-icon" aria-hidden="true">🔧</span> What I Do</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="#equipment-i-run"><span class="menu-icon" aria-hidden="true">🔥</span> Equipment</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="#core-skills"><span class="menu-icon" aria-hidden="true">🧰</span> Skills</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="#work-experience"><span class="menu-icon" aria-hidden="true">💼</span> Experience</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./projects/"><span class="menu-icon" aria-hidden="true">🛠️</span> Projects</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./gallery/"><span class="menu-icon" aria-hidden="true">📸</span> Gallery</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./machines/"><span class="menu-icon" aria-hidden="true">🏭</span> Machines</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./resume/"><span class="menu-icon" aria-hidden="true">📄</span> Resume</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./how-it-works/"><span class="menu-icon" aria-hidden="true">⚙️</span> How It Works</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./sheet-calculator/"><span class="menu-icon" aria-hidden="true">🧮</span> Sheet Calculator</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./tips/"><span class="menu-icon" aria-hidden="true">📐</span> Quick Reference</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./materials/"><span class="menu-icon" aria-hidden="true">🧱</span> Materials I Cut</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./resources/SHOP_WORDS.html"><span class="menu-icon" aria-hidden="true">📖</span> Shop Words Explained</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./resources/HELPFUL_LINKS.html"><span class="menu-icon" aria-hidden="true">🔗</span> Helpful Links</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="./resources/GCODE_CHEAT_SHEET.html"><span class="menu-icon" aria-hidden="true">📋</span> Code Reference (general)</a><span class="menu-sep" aria-hidden="true"> &nbsp;·&nbsp;
-  </span><a href="#contact"><span class="menu-icon" aria-hidden="true">📬</span> Contact</a>
-</p>
+<div align="center" class="home-nav" id="home-menu-list">
+<button type="button" class="menu-toggle home-menu-toggle" aria-expanded="false" aria-controls="home-menu-list"><span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>Menu</button>
+<details class="nav-drop">
+<summary>Work</summary>
+<a href="./projects/">Projects</a>
+<a href="./gallery/">Gallery</a>
+</details>
+<a href="./how-it-works/">How It Works</a>
+<details class="nav-drop">
+<summary>Machines &amp; Materials</summary>
+<a href="./machines/">Machines</a>
+<a href="./materials/">Materials</a>
+</details>
+<details class="nav-drop">
+<summary>Resume</summary>
+<a href="./resume/">Resume</a>
+<a href="./capability-sheet/">Capability Sheet</a>
+</details>
+<details class="nav-drop">
+<summary>Resources</summary>
+<a href="./sheet-calculator/">Sheet Calculator</a>
+<a href="./tips/">Quick Reference</a>
+<a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/SHOP_WORDS.html">Shop Words</a>
+<a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/HELPFUL_LINKS.html">Helpful Links</a>
+<a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/GCODE_CHEAT_SHEET.html">Code Reference</a>
+</details>
+<a href="#contact">Contact</a>
+</div>
 
 <nav class="jump-bar" aria-label="Jump to a section">
   <span class="jump-bar-label">Jump to</span>
@@ -133,6 +145,81 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
 </div>
 
 <p class="featured-more"><a href="./projects/">View all my projects →</a> <a href="./projects/#spin-a-part-3d">Spin the door latch in 3D →</a> <a href="./how-it-works/">How a laser job runs →</a></p>
+
+<a id="how-a-laser-job-runs"></a>
+## ⚙️ [How a Laser Job Runs](./how-it-works/)
+
+<div class="job-strip">
+
+<figure class="job-strip-item">
+  <a href="projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/drawing-hinge-guard-dec9-800.webp">
+      <img src="projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><strong>The drawing</strong><br><em>A laser job starts from the drawing of the part. The nest is lined up with the print or the forming plan.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="projects/images/nest-printout.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/nest-printout-800.webp">
+      <img src="projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="1600" height="1236" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><strong>The nest</strong><br><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/amada-4020-laser-head-800.webp">
+      <img src="projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><strong>The cut</strong><br><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/skeleton-12ga-hrpo-800.webp">
+      <img src="projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" height="1054" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><strong>The skeleton</strong><br><em>12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item job-strip-text">
+<figcaption class="photo-caption"><strong>The tower</strong><br><em>Amada AS LUL 3015 tower automation (photo I took at work)</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="projects/images/caliper-and-tape-check-dec9.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/caliper-and-tape-check-dec9-800.webp">
+      <img src="projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" height="1136" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><strong>The check</strong><br><em>Checking parts with an SPI digital caliper and a tape measure. Quality control is one of my skills.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item">
+  <a href="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
+      <img src="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><strong>Ready to ship</strong><br><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></figcaption>
+</figure>
+
+<figure class="job-strip-item job-strip-text">
+<figcaption class="photo-caption"><strong>Finished part</strong><br><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></figcaption>
+</figure>
+
+</div>
 
 <p align="center">
   <img src="assets/divider-kerf.svg" alt="" width="100%">
@@ -435,96 +522,44 @@ More about my work and education is on my [Resume](./resume/).
   <img src="assets/divider-kerf.svg" alt="" width="100%">
 </p>
 
-<a id="how-a-laser-job-runs"></a>
-## ⚙️ [How a Laser Job Runs](./how-it-works/)
 
-<div class="job-strip">
+<a id="hiring-faq"></a>
+## ❓ Hiring FAQ
 
-<figure class="job-strip-item">
-  <a href="projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/drawing-hinge-guard-dec9-800.webp">
-      <img src="projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" height="1600" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><strong>The drawing</strong><br><em>A laser job starts from the drawing of the part. The nest is lined up with the print or the forming plan.</em></figcaption>
-</figure>
+<details>
+<summary>What do you do?</summary>
+<p>CNC laser programming, and I run the lasers.</p>
+</details>
 
-<figure class="job-strip-item">
-  <a href="projects/images/nest-printout.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/nest-printout-800.webp">
-      <img src="projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="1600" height="1236" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><strong>The nest</strong><br><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></figcaption>
-</figure>
+<details>
+<summary>What metals do you cut?</summary>
+<p>304 stainless, 5052 aluminum, HRPO, galvanized, and cold-rolled steel.</p>
+</details>
 
-<figure class="job-strip-item">
-  <a href="projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/amada-4020-laser-head-800.webp">
-      <img src="projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" height="1600" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><strong>The cut</strong><br><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></figcaption>
-</figure>
+<details>
+<summary>What thicknesses do you cut?</summary>
+<p>Usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.</p>
+</details>
 
-<figure class="job-strip-item">
-  <a href="projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/skeleton-12ga-hrpo-800.webp">
-      <img src="projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" height="1054" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><strong>The skeleton</strong><br><em>12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></figcaption>
-</figure>
+<details>
+<summary>What tolerance do you work to?</summary>
+<p>Within a shop tolerance of .003 inch.</p>
+</details>
 
-<figure class="job-strip-item">
-  <a href="assets/tower-as-lul.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="assets/tower-as-lul-800.webp">
-      <img src="assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 tower automation (photo I took at work)" width="1600" height="1200" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><strong>The tower</strong><br><em>Amada AS LUL 3015 tower automation (photo I took at work)</em></figcaption>
-</figure>
+<details>
+<summary>What machines do you run?</summary>
+<p>Amada 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation.</p>
+</details>
 
-<figure class="job-strip-item">
-  <a href="projects/images/caliper-and-tape-check-dec9.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/caliper-and-tape-check-dec9-800.webp">
-      <img src="projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" height="1136" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><strong>The check</strong><br><em>Checking parts with an SPI digital caliper and a tape measure. Quality control is one of my skills.</em></figcaption>
-</figure>
+<details>
+<summary>Where are you located?</summary>
+<p>Fairview, Georgia.</p>
+</details>
 
-<figure class="job-strip-item">
-  <a href="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
-      <img src="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" height="1600" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><strong>Ready to ship</strong><br><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></figcaption>
-</figure>
-
-<figure class="job-strip-item">
-  <a href="projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="projects/images/slider-door-latch-12ga-800.webp">
-      <img src="projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="1448" height="1600" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><strong>Finished part</strong><br><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></figcaption>
-</figure>
-
-</div>
-
-<p align="center">
-  <img src="assets/divider-kerf.svg" alt="" width="100%">
-</p>
+<details>
+<summary>How do I reach you?</summary>
+<p>Email, LinkedIn, or GitHub.</p>
+</details>
 
 ## 📚 Resources
 
