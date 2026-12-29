@@ -26,9 +26,17 @@ image:
   <span class="chip" style="--chip-accent:#e3983a" title="Full automation"><span class="chip-v">Full automation</span></span>
 </p>
 
-<p align="center">At <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a>, I do CNC laser programming and I run the lasers, including machines with full automation. I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.</p>
+<p align="center">An overview of the Amada CNC laser cutting systems, automated sheet-handling towers, and shop support equipment I program and operate at <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a>. Across these 3015 and 4020 platforms, I cut 304 stainless steel, 5052 aluminum, HRPO (hot-rolled, pickled and oiled) steel, galvanized steel, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, plus plate from 1/8 inch to 1 1/4 inch.</p>
 
-<p align="center"><em>Click any photo to zoom in.</em></p>
+<p align="center"><em>Select any photograph to inspect full-resolution details.</em></p>
+
+<nav class="jump-bar" aria-label="Jump to a machines section">
+  <span class="jump-bar-label">Jump to</span>
+  <a href="#lasers">Lasers</a>
+  <a href="#automation">Automation</a>
+  <a href="#shop-equipment">Shop Equipment</a>
+  <a href="#official-amada-pages">Official Amada Pages</a>
+</nav>
 
 <p align="center">
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
@@ -58,11 +66,11 @@ image:
     <a href="../assets/machine-3015-4k.jpg" title="Open the full-size photo">
       <picture>
         <source type="image/webp" srcset="../assets/machine-3015-4k-480.webp 480w, ../assets/machine-3015-4k-800.webp 800w, ../assets/machine-3015-4k.webp 1600w" sizes="(max-width: 700px) 100vw, 340px">
-        <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)" width="1600" height="688" loading="lazy" decoding="async">
+        <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser cutting system with automated tower" width="1600" height="688" loading="lazy" decoding="async">
       </picture>
     </a>
     <button type="button" class="machine-label" aria-expanded="false" aria-label="Amada FOL 3015 AJ 4kW">Amada FOL 3015 AJ 4kW</button>
-    <span class="machine-label-full">Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)</span>
+    <span class="machine-label-full">Amada FOL 3015 AJ 4kW laser cutting system with automated tower</span>
   </div>
     <div class="machine-photo">
     <a href="../projects/images/fol-3015-aj-4kw.jpg" title="Open the full-size photo">
@@ -301,11 +309,11 @@ image:
     <a href="../assets/tower-as-lul.jpg" title="Open the full-size photo">
       <picture>
         <source type="image/webp" srcset="../assets/tower-as-lul-480.webp 480w, ../assets/tower-as-lul-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
-        <img src="../assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 tower automation (photo I took at work)" width="1600" height="1200" loading="lazy" decoding="async">
+        <img src="../assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 automated load/unload tower" width="1600" height="1200" loading="lazy" decoding="async">
       </picture>
     </a>
     <button type="button" class="machine-label" aria-expanded="false" aria-label="Amada AS LUL 3015">Amada AS LUL 3015</button>
-    <span class="machine-label-full">Amada AS LUL 3015 tower automation (photo I took at work)</span>
+    <span class="machine-label-full">Amada AS LUL 3015 automated load/unload tower</span>
   </div>
     <div class="machine-photo">
     <a href="../projects/images/amada-as-lul-3015-table-clearing.jpg" title="Open the full-size photo">
@@ -339,7 +347,7 @@ image:
   </div>
   </div>
   <div class="machine-text">
-    <p>The tower has 7 material shelves, 3 cutting shelves, and 1 finished-goods shelf. The 3 cutting shelves allow continuous loading and unloading when running large jobs.</p>
+    <p>The Amada AS LUL 3015 load/unload tower integrates 7 raw-material shelves, 3 active cutting shelves, and 1 finished-goods shelf, supporting automatic sheet loading and unloading during extended production runs.</p>
   </div>
 </div>
 
@@ -359,16 +367,20 @@ image:
   </div>
 </div>
 
-<div class="machine-card machine-card-text machine-card-stock">
-  <span class="machine-name">Full automation</span>
-  <figure class="stock-photo stock-card">
-    <picture>
-      <source type="image/webp" srcset="../assets/stock/stock-painted-metal-with-holes-800.webp">
-      <img src="../assets/stock/stock-painted-metal-with-holes.jpg" alt="Stock photo: painted metal sheet with cut holes" width="1400" height="933" loading="lazy" decoding="async">
-    </picture>
-    <span class="stock-tag" aria-hidden="true">Stock photo</span>
-    <figcaption class="stock-credit">Stock photo: painted metal sheet with cut holes. <a href="https://www.pexels.com/photo/textured-background-of-grunge-metal-wall-with-holes-4455007/">Photo by Brett Sayles on Pexels</a></figcaption>
-  </figure>
+<div class="machine-card">
+  <span class="machine-name">Full Automation</span>
+  <div class="machine-photos">
+    <div class="machine-photo">
+      <a href="../projects/images/nest-control-screen.jpg" title="Open the full-size photo">
+        <picture>
+          <source type="image/webp" srcset="../projects/images/nest-control-screen-480.webp 480w, ../projects/images/nest-control-screen-800.webp 800w" sizes="(max-width: 700px) 100vw, 340px">
+          <img src="../projects/images/nest-control-screen.jpg" alt="CNC laser control screen showing active cutting program and nest layout" width="1600" height="1124" loading="lazy" decoding="async">
+        </picture>
+      </a>
+      <button type="button" class="machine-label" aria-expanded="false" aria-label="Full Automation">Full Automation</button>
+      <span class="machine-label-full">CNC laser control screen displaying active cutting program and nested sheet layout.</span>
+    </div>
+  </div>
   <div class="machine-text">
     <p><a href="https://www.amada.com/america/ams-3015-cl">AMS CL/CLT</a> · <a href="https://www.amada.com/america/blanking-automation">blanking automation</a></p>
   </div>
@@ -454,14 +466,26 @@ image:
 <a id="official-amada-pages"></a>
 ## 🔗 Official Amada pages
 
-The links below go to official Amada pages so you can see the equipment. I have not copied Amada's photos onto this page.
+The reference cards below link directly to official Amada product documentation for the machine families I operate. All photographs on this site are my own shop photos; no manufacturer images have been copied.
 
-| What I run | Official Amada pages |
-| :--- | :--- |
-| **3015 and 4020 beds** | [ENSIS series](https://www.amada.com/america/ensis-series) · [VENTIS series](https://www.amada.com/america/ventis-aj) · [Laser Cutting Systems](https://www.amada.com/america/laser-cutting-systems) |
-| **4kW, 6kW, and 15kW** | [ENSIS series](https://www.amada.com/america/ensis-series) (6kW and 15kW) · [VENTIS series](https://www.amada.com/america/ventis-aj) (6kW) · [F1 series](https://www.amada.co.jp/english/products/bankin/laser/lc_f1_nt_series.html) (4kW) |
-| **F1** | [F1 series](https://www.amada.co.jp/english/products/bankin/laser/lc_f1_nt_series.html) · [Amada Canada](https://www.amada.ca/laser-f1). There is not a current F1 product page on Amada America's website. |
-| **Full automation** | [AMS CL/CLT](https://www.amada.com/america/ams-3015-cl) · [blanking automation](https://www.amada.com/america/blanking-automation) |
+<div class="equip-cards">
+  <div class="equip-card">
+    <div class="equip-card-title">3015 and 4020 Beds</div>
+    <p class="equip-card-links"><a href="https://www.amada.com/america/ensis-series">ENSIS series</a> · <a href="https://www.amada.com/america/ventis-aj">VENTIS series</a> · <a href="https://www.amada.com/america/laser-cutting-systems">Laser Cutting Systems</a></p>
+  </div>
+  <div class="equip-card">
+    <div class="equip-card-title">4kW, 6kW, and 15kW</div>
+    <p class="equip-card-links"><a href="https://www.amada.com/america/ensis-series">ENSIS series</a> (6kW and 15kW) · <a href="https://www.amada.com/america/ventis-aj">VENTIS series</a> (6kW) · <a href="https://www.amada.co.jp/english/products/bankin/laser/lc_f1_nt_series.html">F1 series</a> (4kW)</p>
+  </div>
+  <div class="equip-card">
+    <div class="equip-card-title">Amada F1</div>
+    <p class="equip-card-links"><a href="https://www.amada.co.jp/english/products/bankin/laser/lc_f1_nt_series.html">F1 series</a> · <a href="https://www.amada.ca/laser-f1">Amada Canada</a> (no current F1 page on Amada America)</p>
+  </div>
+  <div class="equip-card">
+    <div class="equip-card-title">Full Automation</div>
+    <p class="equip-card-links"><a href="https://www.amada.com/america/ams-3015-cl">AMS CL/CLT</a> · <a href="https://www.amada.com/america/blanking-automation">Blanking automation</a></p>
+  </div>
+</div>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">

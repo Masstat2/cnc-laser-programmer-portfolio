@@ -12,7 +12,18 @@ permalink: /materials/
 <a id="materials-i-cut"></a>
 # 🧱 Materials I Cut
 
-This page lists the metals and thicknesses already shown on this site. The [home page](../) says I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. The same range is also stated on [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and my [Resume](../resume/). The grades I cut include 304 stainless steel and 5052 aluminum.
+A technical summary of the sheet and plate materials I program and cut on Amada CNC lasers — covering 304 stainless steel, 5052 aluminum, HRPO (hot-rolled, pickled and oiled) steel, galvanized steel, and cold-rolled steel. Typical production runs are usually 22 gauge sheet up to 10 gauge, alongside heavier plate from 1/8 inch to 1 1/4 inch. Use the interactive metal selector and edge-on thickness visualizer below to compare nominal gauges against our .003-inch shop tolerance.
+
+<nav class="jump-bar" aria-label="Jump to a materials section">
+  <span class="jump-bar-label">Jump to</span>
+  <a href="#pick-a-metal">Pick a Metal</a>
+  <a href="#gauge-side-view">Gauge Side View</a>
+  <a href="#metal-hrpo">HRPO</a>
+  <a href="#metal-stainless">304 Stainless</a>
+  <a href="#metal-galvanized">Galvanized</a>
+  <a href="#metal-cold-rolled">Cold-Rolled</a>
+  <a href="#metal-aluminum">5052 Aluminum</a>
+</nav>
 
 <h2 id="pick-a-metal">🧲 Pick a Metal</h2>
 
@@ -34,7 +45,7 @@ This page lists the metals and thicknesses already shown on this site. The [home
 
 <section id="gauge-side-view" class="gsv" aria-labelledby="gsv-heading">
 <h2 id="gsv-heading">📐 Gauge Thickness Side View</h2>
-<p class="gsv-lead">Pick two sheets and see them from the edge, side by side, at the same scale. Gauge numbers are tricky: a bigger number means thinner sheet, and the same gauge is not the same thickness in every metal.</p>
+<p class="gsv-lead">Compare two sheet thicknesses side by side at true relative scale. Because gauge numbers are inverse (higher numbers represent thinner sheet) and vary by alloy standard, this visualizer plots both sheets edge-on alongside an orange .003-inch reference mark representing my shop tolerance. Values reflect nominal reference figures from The Engineering Toolbox; always verify critical stock with a calibrated caliper or mill certification.</p>
 <noscript><p><strong>This tool needs JavaScript turned on to work.</strong> The full gauge chart is on the <a href="../tips/">Laser Cutting Quick Reference</a> page.</p></noscript>
 <p class="gsv-label" id="gsv-presets-label">Quick picks from my shop work</p>
 <ul class="gsv-presets" id="gsv-presets" aria-labelledby="gsv-presets-label"></ul>
@@ -61,8 +72,6 @@ This page lists the metals and thicknesses already shown on this site. The [home
 </section>
 
 The table below lists only the specific gauges and thicknesses that appear in photo captions, file names, or project write-ups. A gauge-to-thickness chart is on the [Laser Cutting Quick Reference](../tips/) page.
-
-<a id="metal-aluminum"></a>
 
 | Material | Gauges/thickness shown on this site | Example photos/pages |
 | --- | --- | --- |
@@ -246,7 +255,12 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 
 </div>
 
-1/4 inch cold rolled steel plates with slots and chamfered corners, photos added Dec 2, 2026. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
+1/4 inch cold-rolled steel plates with slots and chamfered corners. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
+
+<a id="metal-aluminum"></a>
+### 5052 Aluminum
+
+<p class="material-note"><strong>5052 Aluminum:</strong> Programmed and cut in production across my usual 22 gauge to 10 gauge sheet range (and plate) within our .003-inch shop tolerance. Shop photography of a 5052 aluminum part will be added here once captured on the floor.</p>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
