@@ -51,13 +51,11 @@ image:
   <figcaption class="photo-caption"><em>Slotted Panel in 11 Gauge HRPO</em></figcaption>
 </figure>
 
-<p>Laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled).</p>
+<p>Precision slotted panel programmed and laser cut from 11 gauge HRPO (hot-rolled, pickled and oiled) steel on the Amada FOL 3015 AJ 4kW.</p>
 
-<p><strong>How I did it:</strong> I laser engraved the marking first, then cut the part out. I put a .001" micro tab in each slot so the knockouts stay in place while the sheet is cut, so they can't tip up and hit the cutting head. After cutting, I knocked them out with an air hammer.</p>
+<p><strong>Programming &amp; Process Approach:</strong> I sequenced the laser-engraved part marking first while the sheet remained completely rigid, then programmed the slot geometry and outer profile. Because loose slot knockouts can tilt upward under assist-gas pressure and strike the cutting head, I placed a .001-inch micro-tab in every slot to anchor each slug securely during cutting. Once the sheet cleared the bed, I removed the knockouts cleanly using an air hammer.</p>
 
-<p><strong>The result:</strong> Every slot came out clean, even and the same size from row to row.</p>
-
-<p>I work within a shop tolerance of .003 inch.</p>
+<p><strong>Outcome:</strong> Every slot maintained clean edge quality and uniform dimensional consistency from row to row, held within our .003-inch shop tolerance.</p>
 
 <p align="center">
   <img src="../../assets/divider-kerf.svg" alt="" width="100%">
