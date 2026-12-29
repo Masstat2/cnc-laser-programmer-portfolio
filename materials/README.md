@@ -1,6 +1,6 @@
 ---
 title: "Materials I Cut"
-description: "Metals I cut on Amada CNC lasers: 304 stainless, 5052 aluminum, HRPO, galvanized and cold-rolled steel, usually 22 gauge to 10 gauge, with photos."
+description: "Metals I cut on Amada CNC lasers: 304 stainless, 5052 aluminum, HRPO, galvanized and cold-rolled steel, usually 22 gauge sheet up to 10 gauge, with photos."
 permalink: /materials/
 ---
 
@@ -260,7 +260,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 <a id="metal-aluminum"></a>
 ### 5052 Aluminum
 
-<p class="material-note"><strong>5052 Aluminum:</strong> Programmed and cut in production across my usual 22 gauge to 10 gauge sheet range (and plate) within our .003-inch shop tolerance. Shop photography of a 5052 aluminum part will be added here once captured on the floor.</p>
+<p class="material-note"><strong>5052 Aluminum:</strong> I program and cut 5052 aluminum on Amada CNC lasers, usually 22 gauge sheet up to 10 gauge, within a .003-inch shop tolerance.</p>
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
