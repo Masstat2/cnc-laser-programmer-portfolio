@@ -1,11 +1,12 @@
 <a id="top"></a>
+<div class="hero-split">
 <section class="hero-x" aria-label="Jason Vines, CNC Laser Programmer &amp; Operator">
   <h1 class="hero-x-name">Jason Vines</h1>
-  <p class="hero-x-role">CNC Laser Programmer &amp; Operator at Metalworking Solutions. I program and run Amada lasers, cutting 304 stainless, 5052 aluminum, HRPO, galvanized and cold-rolled steel, usually 22 gauge sheet up to 10 gauge, within a shop tolerance of .003 inch.</p>
+  <p class="hero-x-role"><strong>CNC Laser Programmer &amp; Operator</strong> at Metalworking Solutions in the Chattanooga, Tennessee area. I program and operate automated Amada laser cutting systems, producing precision parts in 304 stainless steel, 5052 aluminum, HRPO, galvanized, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, plus plate from 1/8 inch to 1 1/4 inch — held within a .003-inch shop tolerance.</p>
   <!-- Fact chips: one place to change the wording. -->
   <ul class="hero-x-chips" aria-label="Quick facts">
-    <li class="hero-x-chip">Shop tolerance: .003"</li>
-    <li class="hero-x-chip">Usually 22–10 gauge</li>
+    <li class="hero-x-chip">.003" Shop Tolerance</li>
+    <li class="hero-x-chip">Usually 22–10 Gauge Sheet</li>
     <li class="hero-x-chip">Amada 3015 · FO 4020NT · F1</li>
   </ul>
   <div class="hero-x-buttons">
@@ -15,8 +16,6 @@
   </div>
 </section>
 
-<p class="proof-strip">Shop tolerance .003" · Usually 22–10 gauge · Plate 1/8–1 1/4 in · Amada 3015 &amp; 4020 beds · 3+ years CNC experience</p>
-
 <p align="center" class="hero-clip-wrap">
   <video class="hero-clip" muted autoplay loop playsinline preload="metadata" width="720" height="1280" poster="projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
     <source src="projects/images/amada-3015-6k-cutting-phone.mp4" type="video/mp4" media="(max-width: 700px)">
@@ -25,6 +24,9 @@
   <br>
   <sub><em>Amada LCG 3015 AJ 6kW</em></sub>
 </p>
+</div>
+
+<p class="proof-strip">.003" Shop Tolerance · Usually 22–10 Gauge Sheet · 1/8"–1 1/4" Plate · Amada 3015 &amp; 4020 Systems · 3+ Years CNC Experience</p>
 
 <p align="center">
   <a class="btn-resume" href="resume/Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
@@ -101,7 +103,7 @@
 <a id="project-showcase"></a>
 ## ⭐ Featured Parts
 
-Three parts I programmed and cut. Every other part is on the [Projects](./projects/) page and in the [Photo Gallery](./gallery/).
+Three representative parts I programmed and cut in production. Additional parts and shop photography are available on the [Projects](./projects/) page and in the [Photo Gallery](./gallery/).
 <div class="photo-grid featured-parts">
 <figure class="photo-tile">
   <a href="projects/images/slotted-panel.jpg" title="Open the full-size photo">
@@ -110,10 +112,10 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
       <img src="projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="997" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em><a href="projects/slotted-panel/">Slotted Panel in 11 Gauge HRPO</a></em>
+  <figcaption class="photo-caption"><em><a href="projects/slotted-panel/">Slotted Panel — 11 Gauge HRPO Steel</a></em>
     <details>
       <summary>Notes</summary>
-      <p>Laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled).</p>
+      <p>Programmed with laser-engraved part marking and .001" micro-tabs in each slot to prevent knockout tip-up during cutting, then finished cleanly after removal.</p>
     </details>
   </figcaption>
 </figure>
@@ -125,10 +127,10 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
       <img src="projects/images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="1075" height="1440" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em><a href="projects/christmas-ornament/">Christmas Ornament with Company Logo</a></em>
+  <figcaption class="photo-caption"><em><a href="projects/christmas-ornament/">Custom Company-Logo Ornament — 3/16" Stainless Steel</a></em>
     <details>
       <summary>Notes</summary>
-      <p>Cut from 3/16" stainless steel on the laser, then run through the Costa for a textured finish.</p>
+      <p>Programmed with preliminary engraving passes on fine lettering to manage heat buildup prior to final profile cutting, followed by Costa surface texturing.</p>
     </details>
   </figcaption>
 </figure>
@@ -140,7 +142,12 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
       <img src="projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="1448" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em><a href="projects/#spin-a-part-3d">Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</a></em></figcaption>
+  <figcaption class="photo-caption"><em><a href="projects/#spin-a-part-3d">Slider Door Latch — 12 Gauge HRPO Steel</a></em>
+    <details>
+      <summary>Notes</summary>
+      <p>Programmed and cut on the Amada FO 4020NT to meet a .003-inch shop tolerance.</p>
+    </details>
+  </figcaption>
 </figure>
 </div>
 
@@ -158,7 +165,7 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
       <img src="projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><strong>The drawing</strong><br><em>A laser job starts from the drawing of the part. The nest is lined up with the print or the forming plan.</em></figcaption>
+  <figcaption class="photo-caption"><strong>The Drawing</strong><br><em>Every production run begins with the engineering print, lining up the nest with the print or forming plan.</em></figcaption>
 </figure>
 
 <figure class="job-strip-item">
@@ -168,7 +175,7 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
       <img src="projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="1600" height="1236" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><strong>The nest</strong><br><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></figcaption>
+  <figcaption class="photo-caption"><strong>The Nest</strong><br><em>Production nest layout on a 42.5 × 120 inch sheet, arranged to maximize material utilization and cut stability.</em></figcaption>
 </figure>
 
 <figure class="job-strip-item">
@@ -178,7 +185,7 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
       <img src="projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><strong>The cut</strong><br><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></figcaption>
+  <figcaption class="photo-caption"><strong>The Cut</strong><br><em>Amada LASMAC cutting head executing a programmed toolpath on the Amada FO 4020NT.</em></figcaption>
 </figure>
 
 <figure class="job-strip-item">
@@ -188,7 +195,7 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
       <img src="projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" height="1054" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><strong>The skeleton</strong><br><em>12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></figcaption>
+  <figcaption class="photo-caption"><strong>The Skeleton</strong><br><em>Remaining 12 gauge HRPO sheet skeleton following a completed nested production run.</em></figcaption>
 </figure>
 
 <figure class="job-strip-item">
@@ -198,7 +205,7 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
       <img src="projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="1200" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><strong>The tower</strong><br><em>Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared.</em></figcaption>
+  <figcaption class="photo-caption"><strong>The Tower</strong><br><em>Amada AS LUL 3015 automated load/unload tower staged for continuous sheet cycling.</em></figcaption>
 </figure>
 
 <figure class="job-strip-item">
@@ -208,7 +215,7 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
       <img src="projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" height="1136" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><strong>The check</strong><br><em>Checking parts with an SPI digital caliper and a tape measure. Quality control is one of my skills.</em></figcaption>
+  <figcaption class="photo-caption"><strong>The Check</strong><br><em>Checking parts with an SPI digital caliper and a tape measure to verify tolerance compliance.</em></figcaption>
 </figure>
 
 <figure class="job-strip-item">
@@ -218,7 +225,7 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
       <img src="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><strong>Ready to ship</strong><br><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></figcaption>
+  <figcaption class="photo-caption"><strong>Ready to Ship</strong><br><em>Completed sheet metal components inspected, wrapped, and palletized for shipment.</em></figcaption>
 </figure>
 
 <figure class="job-strip-item">
@@ -228,7 +235,7 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
       <img src="projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="1452" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><strong>Finished part</strong><br><em>Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table.</em></figcaption>
+  <figcaption class="photo-caption"><strong>Finished Part</strong><br><em>Laser-cut 14 gauge galvanized component with twin circular cutouts resting on the shuttle table.</em></figcaption>
 </figure>
 
 </div>
@@ -249,7 +256,7 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
 
 <section id="tolerance-ruler" class="tolerance-ruler" aria-labelledby="tolerance-ruler-title">
 <h2 id="tolerance-ruler-title">🎯 How Small Is .003 Inch?</h2>
-<p class="tr-lead">I work within a shop tolerance of .003 inch. That is hard to picture, so here it is at real size on your screen. Hold a bank card up to your screen, match the box, and see it for yourself.</p>
+<p class="tr-lead">Precision sheet metal work is measured in thousandths of an inch. At Metalworking Solutions, I hold parts within a .003-inch shop tolerance. Because three thousandths of an inch is difficult to visualize, use this interactive real-size scale — calibrate it with a standard payment card against your screen to view .003" alongside familiar everyday thicknesses.</p>
 <div class="tr-app" data-tr-app>
 <ul class="tr-fallback">
 <li>.001 inch is one thousandth of an inch.</li>
@@ -270,7 +277,7 @@ Three parts I programmed and cut. Every other part is on the [Projects](./projec
 <a id="what-i-do"></a>
 ## 🔧 What I Do
 
-At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I do CNC laser programming and I run the lasers, including machines with full automation. I cut stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.
+At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I handle CNC laser programming and operate automated Amada laser cutting systems in a precision metal fabrication environment. My daily work spans 304 stainless steel, 5052 aluminum, HRPO (hot-rolled, pickled and oiled) steel, galvanized steel, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, as well as plate from 1/8 inch to 1 1/4 inch.
 
 <div class="photo-grid" style="grid-template-columns: minmax(0, 300px);">
 
@@ -286,9 +293,7 @@ At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I do CNC la
 
 </div>
 
-CNC Laser Programmer &amp; Operator with 3+ years of CNC experience.
-
-Previously, I did CAD/CAM programming and machine setup at Victory Sign Industries, cutting production time by 20% through efficient setups and improving part accuracy by 15%. I also have experience in manual machining, quality control, training new operators, and leading production teams.
+With 3+ years of CNC experience, I bring a practical, floor-tested approach to programming, nesting, setup, and quality verification. Previously at Victory Sign Industries, I managed CAD/CAM programming and machine setup, reducing production time by 20% through streamlined setups and improving part accuracy by 15%. My background also includes manual machining, equipment maintenance, operator training, and production supervision.
 
 <p align="center">
   <img src="assets/divider-kerf.svg" alt="" width="100%">
@@ -315,25 +320,37 @@ Previously, I did CAD/CAM programming and machine setup at Victory Sign Industri
   <a href="assets/tower-as-lul.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="assets/tower-as-lul-800.webp">
-      <img src="assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 tower automation (photo I took at work)" width="1600" height="1200" loading="lazy" decoding="async">
+      <img src="assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 automated load/unload tower" width="1600" height="1200" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption">
-    <em>Amada AS LUL 3015 tower automation (photo I took at work)</em><br>
-    The tower has 7 material shelves, 3 cutting shelves, and 1 finished-goods shelf. The 3 cutting shelves allow continuous loading and unloading when running large jobs.
+    <em>Amada AS LUL 3015 automated load/unload tower</em><br>
+    The Amada AS LUL 3015 load/unload tower features 7 raw-material shelves, 3 active cutting shelves, and 1 finished-goods shelf. The three dedicated cutting shelves enable uninterrupted sheet cycling during high-volume production runs.
   </figcaption>
 </figure>
 
 </div>
 
-The links below go to official Amada pages so you can see the equipment. I have not copied Amada's photos onto this page.
+The reference cards below link directly to official Amada product documentation for the machine families I operate. All photographs on this site are my own shop photos; no manufacturer images have been copied.
 
-| What I run | Official Amada pages |
-| :--- | :--- |
-| **3015 and 4020 beds** | [ENSIS series](https://www.amada.com/america/ensis-series) · [VENTIS series](https://www.amada.com/america/ventis-aj) · [Laser Cutting Systems](https://www.amada.com/america/laser-cutting-systems) |
-| **4kW, 6kW, and 15kW** | [ENSIS series](https://www.amada.com/america/ensis-series) (6kW and 15kW) · [VENTIS series](https://www.amada.com/america/ventis-aj) (6kW) · [F1 series](https://www.amada.co.jp/english/products/bankin/laser/lc_f1_nt_series.html) (4kW) |
-| **F1** | [F1 series](https://www.amada.co.jp/english/products/bankin/laser/lc_f1_nt_series.html) · [Amada Canada](https://www.amada.ca/laser-f1). There is not a current F1 product page on Amada America's website. |
-| **Full automation** | [AMS CL/CLT](https://www.amada.com/america/ams-3015-cl) · [blanking automation](https://www.amada.com/america/blanking-automation) |
+<div class="equip-cards">
+  <div class="equip-card">
+    <div class="equip-card-title">3015 and 4020 Beds</div>
+    <p class="equip-card-links"><a href="https://www.amada.com/america/ensis-series">ENSIS series</a> · <a href="https://www.amada.com/america/ventis-aj">VENTIS series</a> · <a href="https://www.amada.com/america/laser-cutting-systems">Laser Cutting Systems</a></p>
+  </div>
+  <div class="equip-card">
+    <div class="equip-card-title">4kW, 6kW, and 15kW</div>
+    <p class="equip-card-links"><a href="https://www.amada.com/america/ensis-series">ENSIS series</a> (6kW and 15kW) · <a href="https://www.amada.com/america/ventis-aj">VENTIS series</a> (6kW) · <a href="https://www.amada.co.jp/english/products/bankin/laser/lc_f1_nt_series.html">F1 series</a> (4kW)</p>
+  </div>
+  <div class="equip-card">
+    <div class="equip-card-title">Amada F1</div>
+    <p class="equip-card-links"><a href="https://www.amada.co.jp/english/products/bankin/laser/lc_f1_nt_series.html">F1 series</a> · <a href="https://www.amada.ca/laser-f1">Amada Canada</a> (no current F1 page on Amada America)</p>
+  </div>
+  <div class="equip-card">
+    <div class="equip-card-title">Full Automation</div>
+    <p class="equip-card-links"><a href="https://www.amada.com/america/ams-3015-cl">AMS CL/CLT</a> · <a href="https://www.amada.com/america/blanking-automation">Blanking automation</a></p>
+  </div>
+</div>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -353,10 +370,10 @@ The links below go to official Amada pages so you can see the equipment. I have 
     <p><strong><a href="https://www.metalworkingsolutions.com/">Metalworking Solutions (MWS)</a></strong> — Chattanooga, TN</p>
     <p class="timeline-dates"><em>June 2026 – Present</em></p>
     <ul>
-      <li>Program the CNC lasers for the shop</li>
-      <li>Run Amada lasers (3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation) on 2nd shift in a precision metal fabrication shop</li>
-      <li>Program and cut stainless steel, aluminum, HRPO steel, galvanized steel, and cold rolled steel, usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch</li>
-      <li>Apply setup, quality-control, and machine-maintenance experience to keep jobs accurate and on schedule</li>
+      <li>Perform CNC laser programming and nest preparation for precision metal fabrication jobs.</li>
+      <li>Operate automated Amada laser systems (3015 and 4020 beds; 4kW, 6kW, and 15kW; F1; with full load/unload automation) on 2nd shift.</li>
+      <li>Program and process 304 stainless steel, 5052 aluminum, HRPO, galvanized, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, plus plate from 1/8 inch to 1 1/4 inch — within a .003-inch shop tolerance.</li>
+      <li>Apply disciplined setup, dimensional inspection, and routine equipment maintenance to protect part accuracy and keep production schedules on track.</li>
     </ul>
   </div>
 </div>
@@ -368,7 +385,7 @@ The links below go to official Amada pages so you can see the equipment. I have 
     <p><strong>LaBrie Group</strong></p>
     <p class="timeline-dates"><em>November 2025 – June 2026</em></p>
     <ul>
-      <li>Performed precision manual machining for heavy-duty components</li>
+      <li>Executed precision manual machining operations on heavy-duty components, maintaining tight dimensional control and safe shop practices.</li>
     </ul>
   </div>
 </div>
@@ -380,9 +397,9 @@ The links below go to official Amada pages so you can see the equipment. I have 
     <p><strong>Alloway Stamping &amp; Machine / Wise Staffing</strong></p>
     <p class="timeline-dates"><em>June 2025 – November 2025</em></p>
     <ul>
-      <li>Operated CNC machines to achieve precision manufacturing results</li>
-      <li>Machined outsourced parts for major clients</li>
-      <li>Maintained equipment to ensure minimal downtime and consistent output</li>
+      <li>Operated CNC laser equipment to produce precision-cut components meeting customer specifications.</li>
+      <li>Processed outsourced production orders for major clients while maintaining consistent cut quality.</li>
+      <li>Performed routine equipment upkeep to minimize unplanned downtime and sustain steady output.</li>
     </ul>
   </div>
 </div>
@@ -394,12 +411,12 @@ The links below go to official Amada pages so you can see the equipment. I have 
     <p><strong>Victory Sign Industries</strong> — Fort Oglethorpe, GA</p>
     <p class="timeline-dates"><em>February 2023 – May 2025</em></p>
     <ul>
-      <li>Programmed CNC jobs using CAD/CAM software, turning designs into accurate machine programs</li>
-      <li>Set up CNC machines for production runs; reduced production time by 20% through efficient setups</li>
-      <li>Implemented quality control measures, improving product accuracy by 15%</li>
-      <li>Operated and maintained CNC machines for precise, consistent output with minimal downtime</li>
-      <li>Trained new operators, boosting team productivity and skill levels</li>
-      <li>Streamlined workflow and consistently met or exceeded production targets</li>
+      <li>Developed CNC machining programs using CAD/CAM software, translating customer designs into accurate, shop-ready toolpaths.</li>
+      <li>Managed machine setups for production runs, reducing total production time by 20% through more efficient setup practices.</li>
+      <li>Strengthened quality-control verification procedures, improving finished part accuracy by 15%.</li>
+      <li>Operated and maintained CNC machinery to deliver consistent precision with minimal downtime.</li>
+      <li>Trained incoming operators on machine operation and shop standards, raising overall team capability and throughput.</li>
+      <li>Refined day-to-day shop workflow to consistently meet or surpass production targets.</li>
     </ul>
   </div>
 </div>
@@ -414,22 +431,21 @@ The links below go to official Amada pages so you can see the equipment. I have 
 <p><strong>Old Mill Kettle Corn</strong> — Chickamauga, GA</p>
 <p class="timeline-dates"><em>March 2020 – January 2023</em></p>
 <ul>
-  <li>Trained staff, reducing errors by 40%; collaborated with engineering to improve product quality by 20%</li>
-  <li>Managed inventory, cutting costs by 15% annually; achieved a 98% on-time delivery rate</li>
+  <li>Trained production staff, reducing operational errors by 40%; partnered with engineering to raise product quality by 20%; managed inventory controls to cut annual costs by 15% while maintaining a 98% on-time delivery rate.</li>
 </ul>
 
 <h3>📦 Picker</h3>
 <p><strong>Amazon</strong> — Chattanooga, TN</p>
 <p class="timeline-dates"><em>July 2015 – March 2020</em></p>
 <ul>
-  <li>Achieved 99% picking accuracy and exceeded daily targets by 20% using scanning technology for real-time inventory tracking</li>
+  <li>Maintained 99% order-picking accuracy and outperformed daily productivity targets by 20% using real-time inventory scanning systems.</li>
 </ul>
 
 <h3>🏠 Restoration Technician</h3>
 <p><strong>ServPro</strong> — LaFayette, GA</p>
 <p class="timeline-dates"><em>May 2011 – July 2015</em></p>
 <ul>
-  <li>Restored properties after water, fire, and mold damage while maintaining high safety standards</li>
+  <li>Executed residential and commercial restoration following water, fire, and mold damage in strict compliance with workplace safety protocols.</li>
 </ul>
 
 </details>
@@ -539,38 +555,38 @@ More about my work and education is on my [Resume](./resume/).
 ## ❓ Hiring FAQ
 
 <details>
-<summary>What do you do?</summary>
-<p>CNC laser programming, and I run the lasers.</p>
+<summary>What is your current role?</summary>
+<p>I am a CNC Laser Programmer &amp; Operator at Metalworking Solutions, where I handle CNC laser programming and operate automated Amada laser systems.</p>
 </details>
 
 <details>
-<summary>What metals do you cut?</summary>
-<p>304 stainless, 5052 aluminum, HRPO, galvanized, and cold-rolled steel.</p>
+<summary>Which materials do you process?</summary>
+<p>I cut 304 stainless steel, 5052 aluminum, HRPO (hot-rolled, pickled and oiled) steel, galvanized steel, and cold-rolled steel.</p>
 </details>
 
 <details>
-<summary>What thicknesses do you cut?</summary>
-<p>Usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.</p>
+<summary>What material thicknesses do you run?</summary>
+<p>Usually 22 gauge sheet up to 10 gauge, along with heavier plate ranging from 1/8 inch to 1 1/4 inch.</p>
 </details>
 
 <details>
-<summary>What tolerance do you work to?</summary>
-<p>Within a shop tolerance of .003 inch.</p>
+<summary>What dimensional tolerance do you hold?</summary>
+<p>I work within a .003-inch shop tolerance.</p>
 </details>
 
 <details>
-<summary>What machines do you run?</summary>
-<p>Amada 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation.</p>
+<summary>Which machines and automation systems do you operate?</summary>
+<p>Amada 3015 and 4020 beds across 4kW, 6kW, and 15kW classes, plus the Amada LC 3015 F1 NT, paired with Amada AS LUL 3015 and AMS 4020 CL automation.</p>
 </details>
 
 <details>
-<summary>Where are you located?</summary>
-<p>Fairview, Georgia.</p>
+<summary>Where are you based?</summary>
+<p>Fairview, Georgia (working in the Chattanooga, Tennessee area).</p>
 </details>
 
 <details>
-<summary>How do I reach you?</summary>
-<p>Email, LinkedIn, or GitHub.</p>
+<summary>What is the best way to contact you?</summary>
+<p>Reach me directly by email at <a href="mailto:masstat.jv@gmail.com">masstat.jv@gmail.com</a>, on <a href="https://www.linkedin.com/in/jason-vines-cnc/">LinkedIn</a>, or through <a href="https://github.com/Masstat2">GitHub</a>.</p>
 </details>
 
 ## 📚 Resources
@@ -590,30 +606,33 @@ More about my work and education is on my [Resume](./resume/).
 </p>
 
 <a id="whats-new"></a>
-<details class="home-news" markdown="1">
-<summary>🆕 What's New on this site</summary>
+## 🆕 What's New
 
 - **Dec 11, 2026** — New: a real-size .003" tolerance ruler on the [home page](#tolerance-ruler), which shows how tiny three thousandths of an inch really is
 - **Dec 11, 2026** — New: Gauge Thickness Side View on [Materials](./materials/#gauge-side-view), where you can see sheets from 22 gauge up to 10 gauge side by side
 - **Dec 11, 2026** — New: "Cut It Yourself" scroll replay on [How a Laser Job Runs](./how-it-works/#cut-it-yourself), where you watch a laser cut a sample bracket as you scroll down
-- **Dec 11, 2026** — New: Spin-a-Part 3D viewer of my 12 gauge HRPO door latch on [Projects](./projects/#spin-a-part-3d). Drag to spin a 3D display model made from a photo of my part, not a CAD file
-- **Dec 10, 2026** — Added a QR code that opens my website to the top of my [resume PDF](./resume/Jason_Vines_Resume.pdf)
-- **Dec 10, 2026** — Added a [Save my contact](./assets/jason-vines.vcf) card to [Contact](#contact), so visitors can save my contact info to their phone or computer
-- **Dec 10, 2026** — On phones, visitors can now swipe sideways through the photos in the [Project Showcase](#project-showcase) and the [Gallery](./gallery/)
-- **Dec 10, 2026** — Added a thin line at the top of every page that fills as you scroll, to show how far down the page you are
-- **Dec 10, 2026** — Added 3 new helpful links: a guide to laser cutting aluminum, Amada's laser cutting machines page, and a fume safety page, to [Helpful Links](./resources/HELPFUL_LINKS.md)
-- **Dec 9, 2026** — Added a photo of a customer print to the drawing step on [How a Laser Job Runs](./how-it-works/#the-drawing) and to the [Gallery](./gallery/)
-- **Dec 9, 2026** — Added a photo of an SPI digital caliper and a tape measure to the check step on [How a Laser Job Runs](./how-it-works/#the-check) and to the [Gallery](./gallery/)
-- **Dec 3, 2026** — Added a photo of finished sheet metal parts, wrapped and stacked on a pallet, ready to ship, to the [Gallery](./gallery/) and the [Project Showcase](#project-showcase). [How a Laser Job Runs](./how-it-works/) now has seven steps (drawing, nest, cut, skeleton, tower, check, and ready to ship) on its page and on the home page
-- **Dec 3, 2026** — Added a photo of the Metalworking Solutions sign to [What I Do](#what-i-do) and the [Gallery](./gallery/)
-- **Dec 2, 2026** — Added 4 new photos (a 3/4 inch HRPO steel part and the Amada LCG 3015 AJ 6kW laser) to the [Gallery](./gallery/), [Machines I Run](./machines/), the [Project Showcase](#project-showcase) and [Materials I Cut](./materials/)
-- **Dec 2, 2026** — Added 4 new photos (1/4 inch cold rolled steel plates and 1/8 inch 304 stainless steel washers) to the [Gallery](./gallery/), the [Project Showcase](#project-showcase) and [Materials I Cut](./materials/)
-- **Dec 2, 2026** — New: [Materials I Cut](./materials/) — a chart of the metals and thicknesses shown on this site, with links to the photos
-- **Dec 2, 2026** — New: [Shop Words Explained](./resources/SHOP_WORDS.md) — simple definitions of shop terms used on this site
-- **Dec 2, 2026** — Added 5 new 14 gauge galvanized part photos to the [Gallery](./gallery/) and the [Project Showcase](#project-showcase)
-- **Dec 2, 2026** and **Dec 1, 2026** — Added new guides to [Helpful Links](./resources/HELPFUL_LINKS.md) (3 links on Dec 2, and 5 links on Dec 1)
-- **Nov 30, 2026** — New: [Code Reference (general)](./resources/GCODE_CHEAT_SHEET.md)
 
+<details class="home-news">
+<summary>Earlier updates (17)</summary>
+<ul>
+  <li><strong>Dec 11, 2026</strong> — New: Spin-a-Part 3D viewer of my 12 gauge HRPO door latch on <a href="./projects/#spin-a-part-3d">Projects</a>. Drag to spin a 3D display model made from a photo of my part, not a CAD file</li>
+  <li><strong>Dec 10, 2026</strong> — Added a QR code that opens my website to the top of my <a href="./resume/Jason_Vines_Resume.pdf">resume PDF</a></li>
+  <li><strong>Dec 10, 2026</strong> — Added a <a href="./assets/jason-vines.vcf">Save my contact</a> card to <a href="#contact">Contact</a>, so visitors can save my contact info to their phone or computer</li>
+  <li><strong>Dec 10, 2026</strong> — On phones, visitors can now swipe sideways through the photos in the <a href="#project-showcase">Project Showcase</a> and the <a href="./gallery/">Gallery</a></li>
+  <li><strong>Dec 10, 2026</strong> — Added a thin line at the top of every page that fills as you scroll, to show how far down the page you are</li>
+  <li><strong>Dec 10, 2026</strong> — Added 3 new helpful links: a guide to laser cutting aluminum, Amada's laser cutting machines page, and a fume safety page, to <a href="./resources/HELPFUL_LINKS.md">Helpful Links</a></li>
+  <li><strong>Dec 9, 2026</strong> — Added a photo of a customer print to the drawing step on <a href="./how-it-works/#the-drawing">How a Laser Job Runs</a> and to the <a href="./gallery/">Gallery</a></li>
+  <li><strong>Dec 9, 2026</strong> — Added a photo of an SPI digital caliper and a tape measure to the check step on <a href="./how-it-works/#the-check">How a Laser Job Runs</a> and to the <a href="./gallery/">Gallery</a></li>
+  <li><strong>Dec 3, 2026</strong> — Added a photo of finished sheet metal parts, wrapped and stacked on a pallet, ready to ship, to the <a href="./gallery/">Gallery</a> and the <a href="#project-showcase">Project Showcase</a>. <a href="./how-it-works/">How a Laser Job Runs</a> now has seven steps (drawing, nest, cut, skeleton, tower, check, and ready to ship) on its page and on the home page</li>
+  <li><strong>Dec 3, 2026</strong> — Added a photo of the Metalworking Solutions sign to <a href="#what-i-do">What I Do</a> and the <a href="./gallery/">Gallery</a></li>
+  <li><strong>Dec 2, 2026</strong> — Added 4 new photos (a 3/4 inch HRPO steel part and the Amada LCG 3015 AJ 6kW laser) to the <a href="./gallery/">Gallery</a>, <a href="./machines/">Machines I Run</a>, the <a href="#project-showcase">Project Showcase</a> and <a href="./materials/">Materials I Cut</a></li>
+  <li><strong>Dec 2, 2026</strong> — Added 4 new photos (1/4 inch cold rolled steel plates and 1/8 inch 304 stainless steel washers) to the <a href="./gallery/">Gallery</a>, the <a href="#project-showcase">Project Showcase</a> and <a href="./materials/">Materials I Cut</a></li>
+  <li><strong>Dec 2, 2026</strong> — New: <a href="./materials/">Materials I Cut</a> — a chart of the metals and thicknesses shown on this site, with links to the photos</li>
+  <li><strong>Dec 2, 2026</strong> — New: <a href="./resources/SHOP_WORDS.md">Shop Words Explained</a> — simple definitions of shop terms used on this site</li>
+  <li><strong>Dec 2, 2026</strong> — Added 5 new 14 gauge galvanized part photos to the <a href="./gallery/">Gallery</a> and the <a href="#project-showcase">Project Showcase</a></li>
+  <li><strong>Dec 2, 2026</strong> and <strong>Dec 1, 2026</strong> — Added new guides to <a href="./resources/HELPFUL_LINKS.md">Helpful Links</a> (3 links on Dec 2, and 5 links on Dec 1)</li>
+  <li><strong>Nov 30, 2026</strong> — New: <a href="./resources/GCODE_CHEAT_SHEET.md">Code Reference (general)</a></li>
+</ul>
 </details>
 
 <p align="center">
