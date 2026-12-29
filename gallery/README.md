@@ -61,7 +61,7 @@ image:
   <a href="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/hrpo-bar-three-quarter-inch-top-dec2-480.webp 480w, ../projects/images/hrpo-bar-three-quarter-inch-top-dec2-800.webp 800w" sizes="(max-width: 600px) 100vw, 952px">
-      <img src="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" alt="3/4" HRPO steel plate component with chamfered corners and circular bore" width="1600" height="573" loading="lazy" decoding="async">
+      <img src="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" alt="3/4&quot; HRPO steel plate component with chamfered corners and circular bore" width="1600" height="573" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><em>3/4" HRPO steel plate component with chamfered corners and circular bore</em></figcaption>
@@ -71,7 +71,7 @@ image:
   <a href="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-480.webp 480w, ../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-800.webp 800w" sizes="(max-width: 600px) 100vw, 952px">
-      <img src="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg" alt="3/4" HRPO steel plate component — side view showing laser-cut edge" width="1600" height="389" loading="lazy" decoding="async">
+      <img src="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg" alt="3/4&quot; HRPO steel plate component — side view showing laser-cut edge" width="1600" height="389" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><em>3/4" HRPO steel plate component — side view showing laser-cut edge</em></figcaption>
@@ -91,7 +91,7 @@ image:
   <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-480.webp 480w, ../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" alt="1/4" cold-rolled steel plates with slots and chamfered corners" width="1293" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" alt="1/4&quot; cold-rolled steel plates with slots and chamfered corners" width="1293" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><em>1/4" cold-rolled steel plates with slots and chamfered corners</em></figcaption>
@@ -101,7 +101,7 @@ image:
   <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-480.webp 480w, ../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" alt="1/4" cold-rolled steel slotted plates — alternate view" width="932" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" alt="1/4&quot; cold-rolled steel slotted plates — alternate view" width="932" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><em>1/4" cold-rolled steel slotted plates — alternate view</em></figcaption>
@@ -111,7 +111,7 @@ image:
   <a href="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/stainless-304-washer-eighth-inch-dec2-480.webp 480w, ../projects/images/stainless-304-washer-eighth-inch-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg" alt="1/8" 304 stainless steel washer on roller table" width="1536" height="1440" loading="lazy" decoding="async">
+      <img src="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg" alt="1/8&quot; 304 stainless steel washer on roller table" width="1536" height="1440" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><em>1/8" 304 stainless steel washer on roller table</em></figcaption>
@@ -121,7 +121,7 @@ image:
   <a href="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2-480.webp 480w, ../projects/images/stainless-304-washer-sheet-eighth-inch-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" alt="1/8" 304 stainless steel washers — nested sheet" width="1463" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" alt="1/8&quot; 304 stainless steel washers — nested sheet" width="1463" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><em>1/8" 304 stainless steel washers — nested sheet</em></figcaption>
