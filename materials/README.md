@@ -81,7 +81,7 @@ The table below lists only the specific gauges and thicknesses that appear in ph
 | Cold rolled steel | 1/4 inch (photos added Dec 2, 2026) | [1/4 inch cold rolled steel plates with slots and chamfered corners](../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp) |
 | Aluminum (grades I cut include 5052) | The site says I cut aluminum in the usual range above. No aluminum part photos, and no specific aluminum gauges or thicknesses, are shown on the site yet. | Stated on the [home page](../), [How a Laser Job Runs](../how-it-works/), [Machines I Run](../machines/), and [Resume](../resume/) |
 
-The usual range of 22 gauge up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch, is stated on the pages above. The photos on this site show 11, 12, 14, and 16 gauge, plus 3/16 inch stainless plate. There are not yet photos labeled 10 gauge, 22 gauge, 1/8 inch plate, or 1 1/4 inch plate. Photos added Dec 2, 2026 also show 1/8 inch 304 stainless steel (washers), 1/4 inch cold rolled steel, and a 3/4 inch HRPO steel part.
+My sheet range — usually 22 gauge sheet up to 10 gauge — and plate from 1/8 inch to 1 1/4 inch are stated on the pages above. The photos on this site show 11, 12, 14, and 16 gauge, plus 3/16 inch stainless plate. There are not yet photos labeled 10 gauge, 22 gauge, 1/8 inch plate, or 1 1/4 inch plate. Photos added Dec 2, 2026 also show 1/8 inch 304 stainless steel (washers), 1/4 inch cold rolled steel, and a 3/4 inch HRPO steel part.
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
