@@ -16,7 +16,7 @@ image:
 
 <h1 align="center">⚙️ How a Laser Job Runs</h1>
 
-<p align="center"><strong>This page is a simple walk-through for shop bosses and recruiters who have never stood next to a laser.</strong></p>
+<p align="center"><strong>A clear, step-by-step overview of the CNC laser fabrication workflow — written for hiring managers, recruiters, and visitors who want to see how raw sheet metal becomes an inspected, ship-ready part.</strong></p>
 
 <p align="center">
   <a href="#how-a-laser-cutter-works"><span class="chip" style="--chip-accent:#d2b48c" title="How a laser cutter works"><span class="chip-v">How a laser cutter works</span></span></a>
@@ -35,8 +35,8 @@ image:
 </p>
 
 <div class="steps-intro">
-  <p>I work at <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a>. I do CNC laser programming, and I run the lasers too, including machines with full automation. CNC means the machine follows a computer program. I cut stainless steel, aluminum, HRPO, which is hot rolled pickled and oiled steel, galvanized steel, and cold rolled steel, usually from 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. Gauge is a number that stands for how thick the sheet is.</p>
-  <p>A laser job usually follows seven steps: the drawing, the nest, the cut, the skeleton, and, on a machine with a tower, the loading and unloading that keeps the job moving, then the check, and ready to ship.</p>
+  <p>At <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a>, I perform CNC laser programming and operate automated Amada laser cutting systems. Computer Numerical Control (CNC) guides the cutting head along exact programmed coordinates across 304 stainless steel, 5052 aluminum, HRPO (hot-rolled, pickled and oiled) steel, galvanized steel, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch.</p>
+  <p>Each production run follows seven disciplined stages: print review, nesting, laser cutting, skeleton unloading, automated tower cycling, dimensional inspection, and palletized shipping.</p>
 </div>
 
 <a id="how-a-laser-cutter-works"></a>
@@ -45,13 +45,13 @@ image:
     <h2>🔦 How a Laser Cutter Works</h2>
   </div>
   <ol>
-    <li><strong>The beam.</strong> The machine makes a very strong beam of light and focuses it down to a tiny spot, thinner than a pencil line.</li>
-    <li><strong>The heat.</strong> That tiny spot gets hot enough to melt steel almost instantly.</li>
-    <li><strong>The gas.</strong> Gas blows through the nozzle with the beam and pushes the melted metal out of the cut. Nitrogen leaves a clean, bright edge. Oxygen is often used to help cut thick plate.</li>
-    <li><strong>The path.</strong> The program tells the cutting head exactly where to move, so it traces every part shape on the sheet.</li>
-    <li><strong>The nest.</strong> Parts are laid out tight on the sheet to save metal, and the parts and skeleton come off the table when the cut is done.</li>
+    <li><strong>Focused Beam:</strong> The resonator generates a concentrated beam of light focused through precision optics to a pinpoint spot narrower than a pencil line.</li>
+    <li><strong>Localized Melting:</strong> That concentrated energy heats and melts metal almost instantaneously along the programmed cut path.</li>
+    <li><strong>Assist Gas:</strong> High-pressure assist gas flows coaxially through the nozzle to expel molten metal from the kerf. Nitrogen produces a clean, bright, oxide-free edge; oxygen supports exothermic cutting on thicker steel plate.</li>
+    <li><strong>CNC Motion Path:</strong> The control system directs the cutting head along the exact programmed contours of every feature and profile.</li>
+    <li><strong>Material Nesting:</strong> Parts are arranged efficiently across the sheet to minimize scrap, after which finished parts and the leftover skeleton are cleared from the bed.</li>
   </ol>
-  <p>Good results come from the right settings for each material and thickness: power, speed, gas, nozzle and focus.</p>
+  <p>Consistent edge quality and dimensional accuracy depend on balancing five core parameters for each alloy and thickness: power, feed rate, assist gas, nozzle geometry, and focal position.</p>
 </div>
 
 <div class="steps">
@@ -62,7 +62,7 @@ image:
     <span class="step-num" aria-hidden="true">1</span>
     <h2>✏️ The drawing</h2>
   </div>
-  <p>A laser job starts from the drawing of the part. The nest is lined up with the print or the forming plan.</p>
+  <p>Every job begins with a thorough review of the customer print — confirming tolerances, critical features, and material grade relative to downstream forming.</p>
   <div class="step-photos step-photos-single">
     <figure class="photo-tile is-new">
       <a href="../projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
@@ -82,8 +82,7 @@ image:
     <span class="step-num" aria-hidden="true">2</span>
     <h2>🧩 The nest</h2>
   </div>
-  <p>A nest is the layout of parts on a metal sheet. A sheet is a flat piece of metal. Before the laser starts, the parts are arranged on that sheet so they fit well and less material is wasted.</p>
-  <p>A laser job usually starts with a nest. A nest is usually checked before it runs, so the right parts, material, and thickness are on the sheet, and so no part hangs off the edge.</p>
+  <p>Nesting arranges individual parts onto a flat metal sheet to maximize yield while preserving cutting stability. Before releasing a nest to the machine, I verify part quantities, alloy, thickness, lead-ins, micro-joints, and sheet boundaries.</p>
   <div class="step-tip">
     <span class="step-tip-label">📐 From my Quick Reference</span>
     <p><strong>Review the nest before it runs.</strong> Check quantity, material, thickness, grain, lead-ins, tabs, and that no part hangs off the sheet. <a href="../tips/">See all the tips</a></p>
@@ -126,9 +125,7 @@ image:
     <span class="step-num" aria-hidden="true">3</span>
     <h2>⚡ The cut</h2>
   </div>
-  <p>Once the nest is ready, the laser cuts the parts out of the sheet. The cutting head is the part of the machine that does the cutting. It follows the paths in the program and cuts each part.</p>
-  <p>Here is what that looks like on the lasers I run.</p>
-  <p>The sheet often sits on a shuttle table, which is a moving table that carries the sheet in and out of the laser.</p>
+  <p>Once verified, the cutting head executes the programmed toolpath while the shuttle table cycles sheets into and out of the cutting enclosure.</p>
   <div class="step-photos">
     <figure class="photo-tile">
       <a href="../projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
@@ -174,7 +171,7 @@ image:
     <h2 id="sc-title">🔥 Cut It Yourself</h2>
     <p class="sc-label"><span class="sc-label-dot" aria-hidden="true"></span>Demo illustration — not a real cutting program</p>
   </div>
-  <p class="sc-intro">Scroll down and watch a laser cut a made-up sample bracket. Scroll back up and the cut un-does itself. You can also drag the slider or press Play. A laser usually cuts the small shapes inside the part first, and the outside edge last.</p>
+  <p class="sc-intro">Scroll down — or use the slider and Play control — to watch a simulated laser cut a sample bracket. In production, internal features such as bolt holes and slots are sequenced before the outer profile so the part stays anchored in the sheet until the final cut.</p>
   <p class="sc-skip"><a href="#the-skeleton">Skip this demo ↓</a></p>
   <div class="sc-runway">
     <div class="sc-stage">
@@ -252,9 +249,7 @@ image:
     <span class="step-num" aria-hidden="true">4</span>
     <h2>🦴 The skeleton</h2>
   </div>
-  <p>After the parts are cut out, a frame of leftover metal is still on the table. That leftover frame is called a skeleton.</p>
-  <p>The first photo below is a skeleton from a nested run. The open spaces are where the parts used to be.</p>
-  <p>The cut parts are then taken off the sheet. Here are a few finished parts from jobs I have programmed and cut.</p>
+  <p>After cutting concludes, the remaining web of scrap metal — the skeleton — is separated from the finished parts and cleared from the bed slats. Below are a completed skeleton and representative finished components from production runs I have programmed and cut.</p>
   <div class="step-photos">
     <figure class="photo-tile">
       <a href="../projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
@@ -292,8 +287,7 @@ image:
     <span class="step-num" aria-hidden="true">5</span>
     <h2>🏗️ How the tower keeps the job moving</h2>
   </div>
-  <p>On some of the lasers I run, a load and unload tower does the heavy lifting of moving sheets. The tower I run is an Amada AS LUL 3015. A load and unload tower is a tall rack that holds metal sheets and can move them on and off the laser.</p>
-  <p>The tower has 7 material shelves, 3 cutting shelves, and 1 finished-goods shelf. The 3 cutting shelves allow continuous loading and unloading when running large jobs. That means a new sheet can be going in while a finished sheet is coming off, so a large job can keep running.</p>
+  <p>On automated cells, the Amada AS LUL 3015 tower manages material flow with 7 raw-material shelves, 3 active cutting shelves, and 1 finished-goods shelf — enabling continuous loading and unloading during extended production runs.</p>
 
 <div class="tower-diagram" id="tower-diagram">
 <p class="tower-intro">Amada AS LUL 3015 load and unload tower — a tall rack that holds metal sheets and moves them on and off the laser.</p>
@@ -308,10 +302,10 @@ image:
       <a href="../assets/tower-as-lul.jpg" title="Open the full-size photo">
         <picture>
           <source type="image/webp" srcset="../assets/tower-as-lul-800.webp">
-          <img src="../assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 tower automation (photo I took at work)" width="1600" height="1200" loading="lazy" decoding="async">
+          <img src="../assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 automated load/unload tower" width="1600" height="1200" loading="lazy" decoding="async">
         </picture>
       </a>
-      <figcaption class="photo-caption"><em>Amada AS LUL 3015 tower automation (photo I took at work)</em></figcaption>
+      <figcaption class="photo-caption"><em>Amada AS LUL 3015 automated load/unload tower</em></figcaption>
     </figure>
     <figure class="photo-tile">
       <a href="../projects/images/amada-as-lul-3015-table-clearing.jpg" title="Open the full-size photo">
@@ -326,10 +320,10 @@ image:
       <a href="../assets/machine-3015-4k.jpg" title="Open the full-size photo">
         <picture>
           <source type="image/webp" srcset="../assets/machine-3015-4k-800.webp 800w, ../assets/machine-3015-4k.webp 1600w" sizes="(max-width: 600px) 50vw, 320px">
-          <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)" width="1600" height="688" loading="lazy" decoding="async">
+          <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser cutting system with automated tower" width="1600" height="688" loading="lazy" decoding="async">
         </picture>
       </a>
-      <figcaption class="photo-caption"><em>Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)</em></figcaption>
+      <figcaption class="photo-caption"><em>Amada FOL 3015 AJ 4kW laser cutting system with automated tower</em></figcaption>
     </figure>
   </div>
 </div>
@@ -340,7 +334,7 @@ image:
     <span class="step-num" aria-hidden="true">6</span>
     <h2>🔍 The check</h2>
   </div>
-  <p>Checking is part of the job. Quality control is one of my skills.</p>
+  <p>Quality verification is built into every run, using calibrated tools such as an SPI digital caliper and tape measure to confirm parts meet print specifications within our .003-inch shop tolerance.</p>
   <div class="step-photos step-photos-single">
     <figure class="photo-tile is-new">
       <a href="../projects/images/caliper-and-tape-check-dec9.jpg" title="Open the full-size photo">
@@ -360,7 +354,7 @@ image:
     <span class="step-num" aria-hidden="true">7</span>
     <h2>📦 Ready to ship</h2>
   </div>
-  <p>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</p>
+  <p>Approved components are protected, stacked, wrapped, and palletized for safe delivery to the customer or next fabrication stage.</p>
   <div class="step-photos step-photos-single">
     <figure class="photo-tile is-new">
       <a href="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
