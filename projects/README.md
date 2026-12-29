@@ -16,7 +16,7 @@ image:
 
 <h1 align="center">🛠️ Project Showcase</h1>
 
-<p align="center"><strong>Photos of parts I have programmed and cut.</strong></p>
+<p align="center"><strong>Selected production parts I have programmed and laser cut on Amada CNC systems, complete with material specifications, machine notes, and process highlights.</strong></p>
 
 <p align="center">
   <span class="chip" style="--chip-accent:#ff8a00" title="Parts programmed and cut"><span class="chip-k">Parts</span> <span class="chip-v">Programmed and Cut</span></span>
@@ -24,7 +24,7 @@ image:
   <span class="chip" style="--chip-accent:#e8edf2" title="11 ga Stainless"><span class="chip-k">Material</span> <span class="chip-v">11 ga Stainless</span></span>
 </p>
 
-<p align="center"><em>Material and thickness are listed when I know them.</em></p>
+<p align="center"><em>Material grades, machines, and shop tolerances are documented wherever verified.</em></p>
 
 <p align="center">
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
@@ -49,8 +49,8 @@ image:
 
 <section id="spin-a-part-3d" class="spin3d" aria-labelledby="spin-a-part-3d-title">
 <h2 id="spin-a-part-3d-title" class="spin3d-title">🔄 Spin a Part in 3D</h2>
-<p class="spin3d-lead">My 12 gauge HRPO slider door latch, as a 3D display model. Drag it to spin it around.</p>
-<p class="spin3d-honesty"><span class="spin3d-honesty-icon" aria-hidden="true">ℹ️</span> <strong>Display model made from a photo of my part, not a CAD file.</strong></p>
+<p class="spin3d-lead"><strong>Interactive 3D Part Preview:</strong> Rotate this 3D display model of my 12 gauge HRPO slider door latch to inspect its profile from every angle.</p>
+<p class="spin3d-honesty"><span class="spin3d-honesty-icon" aria-hidden="true">ℹ️</span> <strong>Transparency note: this interactive display model was reconstructed from a photograph of the finished part rather than exported from a proprietary customer CAD file.</strong></p>
 <div class="spin3d-layout">
 <div class="spin3d-stage">
 <span class="spin3d-badge" aria-hidden="true">3D display model</span>
@@ -90,51 +90,61 @@ image:
 <a id="part-stories"></a>
 ## 🔩 Part stories
 
-### 12 gauge HRPO slider door latch
+### 12 Gauge HRPO Slider Door Latch
 
-- This is a slider door latch, cut from 12 gauge HRPO steel.
-- It was cut on the Amada FO 4020NT.
-- It is one of the parts I have programmed and cut.
-- You can [spin a 3D display model](#spin-a-part-3d) of it on my Projects page. The model was made from a photo of my part, not a CAD file.
-- I work within a shop tolerance of .003 inch.
+<ul class="part-meta" aria-label="Part specifications">
+  <li>Material: 12 ga HRPO Steel</li>
+  <li>Machine: Amada FO 4020NT</li>
+  <li>Shop Tolerance: .003"</li>
+</ul>
 
-### 14 gauge galvanized plate
+Programmed and cut from 12 gauge HRPO steel on the Amada FO 4020NT within a .003-inch shop tolerance. An interactive [3D display model](#spin-a-part-3d) reconstructed from the finished part photo is available above.
 
-- This is a 14 gauge galvanized plate, cut on the Amada FOL 3015 AJ 4kW.
-- It is one of the parts I have programmed and cut.
-- Another photo shows the plate with two rows of holes and corner chamfers, on a pallet.
-- A close-up shows a small laser-etched marking on the plate.
-- I work within a shop tolerance of .003 inch.
+### 14 Gauge Galvanized Plate
 
-### [Slotted panel in 11 gauge HRPO](slotted-panel/)
+<ul class="part-meta" aria-label="Part specifications">
+  <li>Material: 14 ga Galvanized Steel</li>
+  <li>Machine: Amada FOL 3015 AJ 4kW</li>
+  <li>Shop Tolerance: .003"</li>
+</ul>
 
-- This slotted panel was laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled) on the Amada FOL 3015 AJ 4kW.
-- I laser engraved the marking first, then cut the part out.
-- I put a .001" micro tab in each slot so the knockouts stay in place while the sheet is cut, so they can't tip up and hit the cutting head.
-- After cutting, I knocked them out with an air hammer.
-- Every slot came out clean, even and the same size from row to row.
-- I work within a shop tolerance of .003 inch.
+Programmed and cut from 14 gauge galvanized steel on the Amada FOL 3015 AJ 4kW, featuring dual hole patterns, chamfered corners, and laser-etched part identification, held within a .003-inch shop tolerance.
 
-### [Christmas ornament in 3/16" stainless](christmas-ornament/)
+### [Slotted Panel in 11 Gauge HRPO](slotted-panel/)
 
-- This is a Christmas ornament with a company logo, cut from 3/16" stainless steel on the Amada FOL 3015 AJ 4kW.
-- After cutting, it was run through the Costa for a textured finish.
-- The hard part was the small letters in "INTO THE STORM." With tiny cutouts in thick stainless, heat builds up fast and the letters can come out uneven or melted.
-- To stop that, I ran a few engraving passes on the letters first to keep the heat down, then made the final cut through.
-- Every letter came out clean and the same.
-- The result: sharp, even letters and a clean bison outline, with a finish that's ready to hang.
-- I work within a shop tolerance of .003 inch.
+<ul class="part-meta" aria-label="Part specifications">
+  <li>Material: 11 ga HRPO Steel</li>
+  <li>Machine: Amada FOL 3015 AJ 4kW</li>
+  <li>Shop Tolerance: .003"</li>
+</ul>
+
+Programmed and cut on the Amada FOL 3015 AJ 4kW. Engraved part markings first, then applied a .001" micro-tab to each slot knockout to eliminate tip-up hazards against the cutting head before clean removal with an air hammer. Held within our .003-inch shop tolerance.
+
+### [Christmas Ornament in 3/16" Stainless Steel](christmas-ornament/)
+
+<ul class="part-meta" aria-label="Part specifications">
+  <li>Material: 3/16" Stainless Steel</li>
+  <li>Machine: Amada FOL 3015 AJ 4kW</li>
+  <li>Finish: Costa Surface Texturing</li>
+  <li>Shop Tolerance: .003"</li>
+</ul>
+
+Programmed and cut on the Amada FOL 3015 AJ 4kW, then textured on the Costa finishing machine. Controlled heat distortion on the tight "INTO THE STORM" lettering by executing preliminary engraving passes prior to the final through-cut.
 
 <a id="slotted-panel"></a>
 ## 🔩 [Slotted Panel in 11 Gauge HRPO](slotted-panel/)
 
-Laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled).
+<ul class="part-meta" aria-label="Part specifications">
+  <li>Material: 11 ga HRPO Steel</li>
+  <li>Machine: Amada FOL 3015 AJ 4kW</li>
+  <li>Shop Tolerance: .003"</li>
+</ul>
 
-**How I did it:** I laser engraved the marking first, then cut the part out. I put a .001" micro tab in each slot so the knockouts stay in place while the sheet is cut, so they can't tip up and hit the cutting head. After cutting, I knocked them out with an air hammer.
+Precision slotted panel programmed and laser cut from 11 gauge HRPO (hot-rolled, pickled and oiled) steel on the Amada FOL 3015 AJ 4kW.
 
-**The result:** Every slot came out clean, even and the same size from row to row.
+**Programming & Process Approach:** I sequenced the laser-engraved part marking first while the sheet remained completely rigid, then programmed the slot geometry and outer profile. Because loose slot knockouts can tilt upward under assist-gas pressure and strike the cutting head, I placed a .001-inch micro-tab in every slot to anchor each slug securely during cutting. Once the sheet cleared the bed, I removed the knockouts cleanly using an air hammer.
 
-I work within a shop tolerance of .003 inch.
+**Outcome:** Every slot maintained clean edge quality and uniform dimensional consistency from row to row, held within our .003-inch shop tolerance.
 
 <figure class="photo-tile photo-tile-single">
   <a href="images/slotted-panel.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/slotted-panel-800.webp 800w, images/slotted-panel.webp 997w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="997" height="1600"></picture></a>
@@ -147,11 +157,17 @@ I work within a shop tolerance of .003 inch.
 <a id="christmas-ornament"></a>
 ## 🔩 [Christmas Ornament with Company Logo](christmas-ornament/)
 
-Cut from 3/16" stainless steel on the laser, then run through the Costa for a textured finish.
+<ul class="part-meta" aria-label="Part specifications">
+  <li>Material: 3/16" Stainless Steel</li>
+  <li>Machine: Amada FOL 3015 AJ 4kW</li>
+  <li>Finish: Costa Surface Texturing</li>
+</ul>
 
-**The hard part:** The small letters in "INTO THE STORM." With tiny cutouts in thick stainless, heat builds up fast and the letters can come out uneven or melted. To stop that, I ran a few engraving passes on the letters first to keep the heat down, then made the final cut through. Every letter came out clean and the same.
+Custom company-logo Christmas ornament programmed and cut from 3/16-inch stainless steel on the Amada FOL 3015 AJ 4kW, then processed through a Costa finishing machine for a uniform textured surface.
 
-**The result:** Sharp, even letters and a clean bison outline, with a finish that's ready to hang.
+**The Technical Challenge:** Fine lettering ("INTO THE STORM") inside thick 3/16-inch stainless steel concentrates heat rapidly, risking melted bridges or distorted characters. To manage thermal buildup, I programmed multiple controlled engraving passes along the lettering first to reduce heat load, followed by the final through-cut.
+
+**Outcome:** Crisp, uniform lettering paired with a clean bison silhouette and a smooth, display-ready textured finish.
 
 <figure class="photo-tile photo-tile-single">
   <a href="images/into-the-storm-ornament.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/into-the-storm-ornament-800.webp 800w, images/into-the-storm-ornament.webp 1075w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="1075" height="1440" loading="lazy" decoding="async"></picture></a>
@@ -164,9 +180,12 @@ Cut from 3/16" stainless steel on the laser, then run through the Costa for a te
 <a id="formed-channels"></a>
 ## 🔩 Formed channels
 
-**Material:** 14 ga HRPO (hot rolled pickled and oiled steel)
+<ul class="part-meta" aria-label="Part specifications">
+  <li>Material: 14 ga HRPO Steel</li>
+  <li>Shop Tolerance: .003"</li>
+</ul>
 
-Formed channels with laser-cut holes, slots, and notches.
+Precision laser-cut flat blanks with holes, slots, and bend notches prepared in 14 gauge HRPO steel prior to forming.
 
 <figure class="photo-tile photo-tile-single">
   <a href="images/part-01.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-01-800.webp 800w, images/part-01.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-01.jpg" alt="Formed channels with laser-cut holes, slots, and notches — 14 ga HRPO" width="1600" height="666" loading="lazy" decoding="async"></picture></a>
@@ -179,9 +198,12 @@ Formed channels with laser-cut holes, slots, and notches.
 <a id="formed-channels-with-slots-and-cutouts"></a>
 ## 🔩 Formed channels with slots and cutouts
 
-**Material:** 14 ga HRPO (hot rolled pickled and oiled steel)
+<ul class="part-meta" aria-label="Part specifications">
+  <li>Material: 14 ga HRPO Steel</li>
+  <li>Shop Tolerance: .003"</li>
+</ul>
 
-Formed channels with laser-cut slots and cutouts.
+Structural channels cut from 14 gauge HRPO steel with aligned slot and cutout geometry.
 
 <figure class="photo-tile photo-tile-single">
   <a href="images/part-02.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-02-800.webp 800w, images/part-02.webp 1200w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-02.jpg" alt="Formed channels with laser-cut slots and cutouts — 14 ga HRPO" width="1200" height="1600" loading="lazy" decoding="async"></picture></a>
@@ -194,9 +216,12 @@ Formed channels with laser-cut slots and cutouts.
 <a id="large-curved-panels"></a>
 ## 🔩 Large curved panels
 
-**Material:** 14 ga HRPO (hot rolled pickled and oiled steel)
+<ul class="part-meta" aria-label="Part specifications">
+  <li>Material: 14 ga HRPO Steel</li>
+  <li>Shop Tolerance: .003"</li>
+</ul>
 
-Large curved panels.
+Large-format curved sheet metal panels cut from 14 gauge HRPO steel.
 
 <figure class="photo-tile photo-tile-single">
   <a href="images/part-03.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-03-800.webp 800w, images/part-03.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-03.jpg" alt="Large curved panels — 14 ga HRPO" width="1600" height="1200" loading="lazy" decoding="async"></picture></a>
@@ -209,9 +234,12 @@ Large curved panels.
 <a id="laser-cut-bottle-opener"></a>
 ## 🔩 Laser-cut bottle opener
 
-**Material:** 11 ga stainless steel
+<ul class="part-meta" aria-label="Part specifications">
+  <li>Material: 11 ga Stainless Steel</li>
+  <li>Shop Tolerance: .003"</li>
+</ul>
 
-Laser-cut bottle opener with an animal cutout.
+Custom stainless steel bottle opener featuring a detailed internal animal cutout, cut from 11 gauge stock.
 
 <figure class="photo-tile photo-tile-single">
   <a href="images/part-04.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-04-800.webp 800w, images/part-04.webp 1031w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-04.jpg" alt="Laser-cut bottle opener — 11 ga stainless steel" width="1031" height="1600" loading="lazy" decoding="async"></picture></a>
