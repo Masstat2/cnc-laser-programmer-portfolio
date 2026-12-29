@@ -620,7 +620,7 @@ More about my work and education is on my [Resume](./resume/).
   <li><strong>Dec 10, 2026</strong> — Added a <a href="./assets/jason-vines.vcf">Save my contact</a> card to <a href="#contact">Contact</a>, so visitors can save my contact info to their phone or computer</li>
   <li><strong>Dec 10, 2026</strong> — On phones, visitors can now swipe sideways through the photos in the <a href="#project-showcase">Project Showcase</a> and the <a href="./gallery/">Gallery</a></li>
   <li><strong>Dec 10, 2026</strong> — Added a thin line at the top of every page that fills as you scroll, to show how far down the page you are</li>
-  <li><strong>Dec 10, 2026</strong> — Added 3 new helpful links: a guide to laser cutting aluminum, Amada's laser cutting machines page, and a fume safety page, to <a href="./resources/HELPFUL_LINKS.md">Helpful Links</a></li>
+  <li><strong>Dec 10, 2026</strong> — Added 3 new helpful links: a guide to laser cutting aluminum, Amada's laser cutting machines page, and a fume safety page, to <a href="./resources/HELPFUL_LINKS.html">Helpful Links</a></li>
   <li><strong>Dec 9, 2026</strong> — Added a photo of a customer print to the drawing step on <a href="./how-it-works/#the-drawing">How a Laser Job Runs</a> and to the <a href="./gallery/">Gallery</a></li>
   <li><strong>Dec 9, 2026</strong> — Added a photo of an SPI digital caliper and a tape measure to the check step on <a href="./how-it-works/#the-check">How a Laser Job Runs</a> and to the <a href="./gallery/">Gallery</a></li>
   <li><strong>Dec 3, 2026</strong> — Added a photo of finished sheet metal parts, wrapped and stacked on a pallet, ready to ship, to the <a href="./gallery/">Gallery</a> and the <a href="#project-showcase">Project Showcase</a>. <a href="./how-it-works/">How a Laser Job Runs</a> now has seven steps (drawing, nest, cut, skeleton, tower, check, and ready to ship) on its page and on the home page</li>
@@ -628,10 +628,10 @@ More about my work and education is on my [Resume](./resume/).
   <li><strong>Dec 2, 2026</strong> — Added 4 new photos (a 3/4 inch HRPO steel part and the Amada LCG 3015 AJ 6kW laser) to the <a href="./gallery/">Gallery</a>, <a href="./machines/">Machines I Run</a>, the <a href="#project-showcase">Project Showcase</a> and <a href="./materials/">Materials I Cut</a></li>
   <li><strong>Dec 2, 2026</strong> — Added 4 new photos (1/4 inch cold rolled steel plates and 1/8 inch 304 stainless steel washers) to the <a href="./gallery/">Gallery</a>, the <a href="#project-showcase">Project Showcase</a> and <a href="./materials/">Materials I Cut</a></li>
   <li><strong>Dec 2, 2026</strong> — New: <a href="./materials/">Materials I Cut</a> — a chart of the metals and thicknesses shown on this site, with links to the photos</li>
-  <li><strong>Dec 2, 2026</strong> — New: <a href="./resources/SHOP_WORDS.md">Shop Words Explained</a> — simple definitions of shop terms used on this site</li>
+  <li><strong>Dec 2, 2026</strong> — New: <a href="./resources/SHOP_WORDS.html">Shop Words Explained</a> — simple definitions of shop terms used on this site</li>
   <li><strong>Dec 2, 2026</strong> — Added 5 new 14 gauge galvanized part photos to the <a href="./gallery/">Gallery</a> and the <a href="#project-showcase">Project Showcase</a></li>
-  <li><strong>Dec 2, 2026</strong> and <strong>Dec 1, 2026</strong> — Added new guides to <a href="./resources/HELPFUL_LINKS.md">Helpful Links</a> (3 links on Dec 2, and 5 links on Dec 1)</li>
-  <li><strong>Nov 30, 2026</strong> — New: <a href="./resources/GCODE_CHEAT_SHEET.md">Code Reference (general)</a></li>
+  <li><strong>Dec 2, 2026</strong> and <strong>Dec 1, 2026</strong> — Added new guides to <a href="./resources/HELPFUL_LINKS.html">Helpful Links</a> (3 links on Dec 2, and 5 links on Dec 1)</li>
+  <li><strong>Nov 30, 2026</strong> — New: <a href="./resources/GCODE_CHEAT_SHEET.html">Code Reference (general)</a></li>
 </ul>
 </details>
 
