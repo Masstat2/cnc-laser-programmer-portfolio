@@ -11,9 +11,7 @@ body_class: gcode-sheet-page
 
 # 📋 Code Reference (general)
 
-This is a general reference compiled from the sources listed at the bottom of the page. It is not a machine manual, and it is not tied to any one brand of control.
-
-**Codes vary by machine and control.** The same code can behave differently from one control to another, and some machines do not use every code listed here. Always check the machine's manual before relying on a code.
+A general quick-reference summary of standard CNC G-codes and M-codes compiled from public NIST RS274/NGC and LinuxCNC documentation. This page is provided strictly as a general reference — not as a machine manual, a control-specific guide, or a claim of manual G-code authoring. Because code behavior varies across CNC controls and machine builders, always consult the official machine documentation before applying any command.
 
 The sources below write these codes without a leading zero (for example, G0 or M3). This sheet also shows the two-digit form (G00, M03), which many controls treat as the same codes.
 
