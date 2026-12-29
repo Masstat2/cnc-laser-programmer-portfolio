@@ -11,7 +11,7 @@ permalink: /tips/
 
 <h1 align="center">📐 Laser Cutting Quick Reference</h1>
 
-<p align="center"><strong>A short reference for sheet-metal gauges and everyday laser programming and nesting habits.</strong></p>
+<p align="center"><strong>A practical technical reference covering nominal sheet-metal gauge conversions alongside foundational CNC laser programming and nesting practices.</strong></p>
 
 <p align="center">
   <span class="chip" style="--chip-accent:#c5d0d8" title="Gauge Chart"><span class="chip-k">Gauge Chart</span> <span class="chip-v">10 to 16</span></span>
@@ -19,7 +19,7 @@ permalink: /tips/
   <span class="chip" style="--chip-accent:#ff8a00" title="Programming and Nesting Tips"><span class="chip-k">Programming</span> <span class="chip-v">Nesting Tips</span></span>
 </p>
 
-<p align="center"><em>These are general good practices, not a description of any one shop's process.</em></p>
+<p align="center"><em>These guidelines reflect general industry standards rather than proprietary procedures of any specific facility.</em></p>
 
 <p align="center">
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
@@ -27,9 +27,7 @@ permalink: /tips/
 
 ## 📏 Sheet-metal gauge to thickness
 
-The same gauge number is not the same thickness in every metal. Steel (including HRPO) uses the Manufacturer's Standard Gauge. Stainless steel uses a slightly different scale. Aluminum uses the Brown & Sharpe (American Wire Gauge) scale.
-
-Nominal thicknesses below are from [The Engineering Toolbox, "Weight vs. Gauges Chart"](https://www.engineeringtoolbox.com/gauge-sheet-d_915.html). Inches are copied from that chart. Millimeters are inches × 25.4, rounded to three decimal places. Actual sheet can vary within mill tolerances, so confirm thickness with a caliper or the material cert when it matters.
+Sheet-metal gauge numbers do not translate uniformly across alloys: carbon steel (including HRPO) follows the Manufacturer's Standard Gauge, stainless steel uses a distinct schedule, and aluminum follows the Brown & Sharpe (AWG) scale. Nominal values below are sourced from [The Engineering Toolbox, "Weight vs. Gauges Chart"](https://www.engineeringtoolbox.com/gauge-sheet-d_915.html) and cross-checked against [Metal Supermarkets](https://www.metalsupermarkets.com/sheet-metal-gauge-chart/). Because mill tolerances vary, best practice when ordering or programming is to specify both the alloy and exact decimal thickness alongside the gauge number.
 
 | Gauge | Steel (HRPO / standard steel gauge) | Stainless steel | Aluminum |
 | :---: | ---: | ---: | ---: |
@@ -55,14 +53,14 @@ Want to see how many rectangular parts fit on a sheet? Try the [Sheet Calculator
 
 These are common, general practices for laser programming and nesting:
 
-- **Lead-ins and lead-outs.** Start the cut on a lead-in away from a finished edge or sharp corner, so the pierce mark is less likely to show on the part.
-- **Common-line cutting.** Where two parts share a straight edge, a single shared cut can save time and gas. Only use it when both parts can tolerate that shared edge, and watch heat buildup on thin material.
-- **Micro-joints or tabs.** Leave small tabs so parts stay in the skeleton during cutting and unloading. Too few tabs and parts can tip, move, or fall into the slats; too many and they are hard to break out cleanly.
-- **Keep small parts from tipping.** Nest small parts over slats, add tabs, or leave them attached to the skeleton so they do not tip or get blown by the assist gas.
-- **Check grain or grain direction.** On some parts, especially those that will be bent later, grain direction matters. Line the nest up with the print or the forming plan.
-- **Pierce placement.** Put pierces in scrap or in a lead-in whenever you can, not in the middle of a tight feature.
-- **Spacing and heat.** Leave enough gap between parts for the kerf and for heat. Crowding thin stainless or aluminum can cause warping or edge burn.
-- **Review the nest before it runs.** Check quantity, material, thickness, grain, lead-ins, tabs, and that no part hangs off the sheet.
+- **Lead-Ins & Lead-Outs:** Position pierces on a lead-in away from cosmetic edges and tight corners so pierce blemishes stay in scrap rather than on the finished contour.
+- **Common-Line Cutting:** Sharing a single cut path between adjacent straight edges can reduce cycle time and assist-gas consumption, provided tolerance requirements permit it and thermal distortion on thin stock is controlled.
+- **Micro-Joints (Tabs):** Retain small uncut tabs to anchor parts and slugs within the skeleton during cutting and unloading — balancing tip-up prevention against clean manual breakout.
+- **Small-Part Stability:** Support compact geometries over bed slats or secure them with micro-joints so assist-gas pressure cannot flip parts into the cutting head's path.
+- **Grain Direction Alignment:** For parts scheduled for press-brake forming, align nest orientation with rolling grain direction per the engineering print or forming plan.
+- **Pierce Placement:** Locate pierces in scrap zones or on a lead-in rather than inside tight finished features.
+- **Thermal Spacing:** Maintain sufficient web spacing between parts for kerf width and heat dissipation, especially on thin stainless steel and aluminum where crowding invites warping or edge discoloration.
+- **Pre-Run Nest Verification:** Before releasing a program, audit part counts, alloy, thickness, grain direction, lead-ins, micro-joints, and sheet edge clearances.
 
 <div class="nest-checklist" id="nest-checklist">
 <p class="nest-title"><strong>✅ Before I Press Cycle Start</strong></p>

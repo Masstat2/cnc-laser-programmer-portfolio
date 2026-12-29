@@ -11,19 +11,20 @@ permalink: /resume/
 
 <h1 align="center">📄 Resume</h1>
 
-<p align="center">I am a CNC Laser Programmer & Operator with 3+ years of CNC experience. I currently do CNC laser programming and run the lasers at Metalworking Solutions, in a precision metal fabrication shop. You can also download the full PDF.</p>
+<p align="center">Full professional background for Jason Vines, CNC Laser Programmer &amp; Operator at Metalworking Solutions, with 3+ years of hands-on CNC programming, setup, and production experience. A formatted PDF copy is available for download below.</p>
 
 <p align="center">
   <a class="btn-resume" href="Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
 </p>
 
-<figure class="stock-photo stock-banner">
-  <picture>
-    <source type="image/webp" srcset="../assets/stock/stock-perforated-metal-closeup-800.webp 800w, ../assets/stock/stock-perforated-metal-closeup.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px">
-    <img src="../assets/stock/stock-perforated-metal-closeup.jpg" alt="Stock photo: close-up of perforated metal" width="1600" height="500">
-  </picture>
-  <span class="stock-tag" aria-hidden="true">Stock photo</span>
-  <figcaption class="stock-credit">Stock photo: close-up of perforated metal. <a href="https://www.pexels.com/photo/close-up-photo-of-a-metal-2798152/">Photo by Brett Sayles on Pexels</a></figcaption>
+<figure class="resume-banner">
+  <a href="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-800.webp 800w, ../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px">
+      <img src="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting system with automated tower on the shop floor" width="1600" height="720" loading="eager" decoding="async">
+    </picture>
+  </a>
+  <figcaption>Amada LCG 3015 AJ 6kW laser cutting system with automated tower</figcaption>
 </figure>
 
 <p align="center">
@@ -40,7 +41,7 @@ permalink: /resume/
 ## 👤 Professional Summary
 
 <div class="resume-block">
-  <p>CNC Laser Programmer &amp; Operator with 3+ years of CNC experience. Currently handle CNC laser programming at Metalworking Solutions. Previously did CAD/CAM programming and machine setup at Victory Sign Industries, cutting production time by 20% through efficient setups and improving part accuracy by 15%. Also experienced in manual machining, quality control, training new operators, and leading production teams.</p>
+  <p>Detail-driven <strong>CNC Laser Programmer &amp; Operator</strong> with 3+ years of CNC manufacturing experience across precision sheet metal fabrication and machining. Currently responsible for CNC laser programming and automated Amada laser operation at Metalworking Solutions, holding parts within a .003-inch shop tolerance across 304 stainless, 5052 aluminum, HRPO, galvanized, and cold-rolled steel (usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch). Previously led CAD/CAM programming and machine setup at Victory Sign Industries, reducing production time by 20% through optimized setups and improving part accuracy by 15%. Proven strengths in manual machining, dimensional quality control, equipment maintenance, operator training, and production leadership.</p>
 </div>
 
 <a id="skills"></a>
@@ -95,10 +96,10 @@ permalink: /resume/
     <p><strong>Metalworking Solutions (MWS)</strong> — Chattanooga, TN</p>
     <p class="timeline-dates"><em>June 2026 – Present</em></p>
     <ul>
-      <li>Handle CNC laser programming for the shop</li>
-      <li>Run Amada lasers (3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation) on 2nd shift in a precision metal fabrication shop</li>
-      <li>Program and cut stainless steel, aluminum, HRPO steel, galvanized steel, and cold rolled steel, usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch</li>
-      <li>Apply setup, quality-control, and machine-maintenance experience to keep jobs accurate and on schedule</li>
+      <li>Perform CNC laser programming and nest preparation for precision metal fabrication jobs.</li>
+      <li>Operate automated Amada laser systems (3015 and 4020 beds; 4kW, 6kW, and 15kW; F1; with full load/unload automation) on 2nd shift.</li>
+      <li>Program and process 304 stainless steel, 5052 aluminum, HRPO, galvanized, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, plus plate from 1/8 inch to 1 1/4 inch — within a .003-inch shop tolerance.</li>
+      <li>Apply disciplined setup, dimensional inspection, and routine equipment maintenance to protect part accuracy and keep production schedules on track.</li>
     </ul>
   </div>
 </div>
@@ -110,7 +111,7 @@ permalink: /resume/
     <p><strong>LaBrie Group</strong></p>
     <p class="timeline-dates"><em>November 2025 – June 2026</em></p>
     <ul>
-      <li>Performed precision manual machining for heavy-duty components</li>
+      <li>Executed precision manual machining operations on heavy-duty components, maintaining tight dimensional control and safe shop practices.</li>
     </ul>
   </div>
 </div>
@@ -122,9 +123,9 @@ permalink: /resume/
     <p><strong>Alloway Stamping &amp; Machine / Wise Staffing</strong></p>
     <p class="timeline-dates"><em>June 2025 – November 2025</em></p>
     <ul>
-      <li>Operated CNC machines to achieve precision manufacturing results</li>
-      <li>Machined outsourced parts for major clients</li>
-      <li>Maintained equipment to ensure minimal downtime and consistent output</li>
+      <li>Operated CNC laser equipment to produce precision-cut components meeting customer specifications.</li>
+      <li>Processed outsourced production orders for major clients while maintaining consistent cut quality.</li>
+      <li>Performed routine equipment upkeep to minimize unplanned downtime and sustain steady output.</li>
     </ul>
   </div>
 </div>
@@ -136,12 +137,12 @@ permalink: /resume/
     <p><strong>Victory Sign Industries</strong> — Fort Oglethorpe, GA</p>
     <p class="timeline-dates"><em>February 2023 – May 2025</em></p>
     <ul>
-      <li>Programmed CNC jobs using CAD/CAM software, turning designs into accurate machine programs</li>
-      <li>Set up CNC machines for production runs; reduced production time by 20% through efficient setups</li>
-      <li>Implemented quality control measures, improving product accuracy by 15%</li>
-      <li>Operated and maintained CNC machines for precise, consistent output with minimal downtime</li>
-      <li>Trained new operators, boosting team productivity and skill levels</li>
-      <li>Streamlined workflow and consistently met or exceeded production targets</li>
+      <li>Developed CNC machining programs using CAD/CAM software, translating customer designs into accurate, shop-ready toolpaths.</li>
+      <li>Managed machine setups for production runs, reducing total production time by 20% through more efficient setup practices.</li>
+      <li>Strengthened quality-control verification procedures, improving finished part accuracy by 15%.</li>
+      <li>Operated and maintained CNC machinery to deliver consistent precision with minimal downtime.</li>
+      <li>Trained incoming operators on machine operation and shop standards, raising overall team capability and throughput.</li>
+      <li>Refined day-to-day shop workflow to consistently meet or surpass production targets.</li>
     </ul>
   </div>
 </div>
@@ -153,8 +154,8 @@ permalink: /resume/
     <p><strong>Old Mill Kettle Corn</strong> — Chickamauga, GA</p>
     <p class="timeline-dates"><em>March 2020 – January 2023</em></p>
     <ul>
-      <li>Trained staff, reducing errors by 40%; collaborated with engineering to improve product quality by 20%</li>
-      <li>Managed inventory, cutting costs by 15% annually; achieved a 98% on-time delivery rate</li>
+      <li>Trained production staff, reducing operational errors by 40%; partnered with engineering to raise product quality by 20%.</li>
+      <li>Managed inventory controls to cut annual costs by 15% while maintaining a 98% on-time delivery rate.</li>
     </ul>
   </div>
 </div>
@@ -166,7 +167,7 @@ permalink: /resume/
     <p><strong>Amazon</strong> — Chattanooga, TN</p>
     <p class="timeline-dates"><em>July 2015 – March 2020</em></p>
     <ul>
-      <li>Achieved 99% picking accuracy and exceeded daily targets by 20% using scanning technology for real-time inventory tracking</li>
+      <li>Maintained 99% order-picking accuracy and outperformed daily productivity targets by 20% using real-time inventory scanning systems.</li>
     </ul>
   </div>
 </div>
@@ -178,7 +179,7 @@ permalink: /resume/
     <p><strong>ServPro</strong> — LaFayette, GA</p>
     <p class="timeline-dates"><em>May 2011 – July 2015</em></p>
     <ul>
-      <li>Restored properties after water, fire, and mold damage while maintaining high safety standards</li>
+      <li>Executed residential and commercial restoration following water, fire, and mold damage in strict compliance with workplace safety protocols.</li>
     </ul>
   </div>
 </div>

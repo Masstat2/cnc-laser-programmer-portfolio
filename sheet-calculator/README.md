@@ -13,9 +13,9 @@ permalink: /sheet-calculator/
 
 <h1 align="center">🧮 Sheet Calculator</h1>
 
-<p align="center"><strong>Type a sheet size, a part size and the spacing to see how many parts fit.</strong></p>
+<p align="center"><strong>Enter sheet dimensions, part dimensions, and optional kerf/edge clearances to estimate rectangular part yield and material utilization.</strong></p>
 
-<p align="center"><em>This is a simple rectangular estimate, not nesting software. It uses only the numbers you type.</em></p>
+<p align="center"><em>This calculator provides a quick grid-based layout estimate rather than full CAM nesting software, computing results strictly from the dimensions you provide.</em></p>
 
 <p align="center">
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
@@ -69,12 +69,11 @@ permalink: /sheet-calculator/
 </p>
 
 <a id="how-the-estimate-works"></a>
-## 📝 How the estimate works
+## 📝 Methodology
 
-- Parts go in a plain grid of rows and columns, all facing the same way.
-- The space between parts is the number you type. The margin is the number you type. The calculator adds nothing of its own.
-- Sheet used is the area of all the parts divided by the area of the whole sheet.
-- A real nest can mix part sizes and shapes, so it can fit more or fewer than this grid.
+- Parts are arranged in a uniform row-and-column grid with consistent orientation (or rotated 90° when enabled to select the higher yield).
+- Part-to-part spacing and four-edge sheet margins are applied exactly as entered, with no hidden allowances added.
+- Material utilization represents total part area divided by gross sheet area. True production nests that combine mixed geometries or common-line cutting may achieve different yields.
 
 <p align="center">
   <img src="../assets/divider-kerf.svg" alt="" width="100%">
