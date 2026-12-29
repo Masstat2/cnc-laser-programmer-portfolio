@@ -16,14 +16,21 @@ image:
 
 <h1 align="center">📸 Photo Gallery</h1>
 
-<p align="center"><strong>These are photos of parts I have programmed and cut, and of the Amada lasers I run at work. Material and thickness are listed when I know them.</strong></p>
+<p align="center"><strong>A visual archive of production parts I have programmed and cut alongside the Amada CNC laser systems, automation towers, and support equipment I operate daily. Material grades and thicknesses are documented wherever verified.</strong></p>
 
 <p align="center">
   <span class="chip" style="--chip-accent:#ff8a00" title="Parts"><span class="chip-k">Parts</span> <span class="chip-v">Programmed and Cut</span></span>
   <span class="chip" style="--chip-accent:#e8edf2" title="Amada lasers"><span class="chip-k">Amada</span> <span class="chip-v">3015 | 4020</span></span>
 </p>
 
-<p align="center"><em>Click any photo to zoom in. Use the arrows to flip through them.</em></p>
+<p align="center"><em>Select any image to inspect full-resolution details, or filter by category and material below.</em></p>
+
+<nav class="jump-bar" aria-label="Jump to a gallery section">
+  <span class="jump-bar-label">Jump to</span>
+  <a href="#parts">Parts</a>
+  <a href="#machines">Machines &amp; Shop</a>
+  <a href="#top">Top</a>
+</nav>
 
 <p align="center">
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
@@ -54,70 +61,70 @@ image:
   <a href="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/hrpo-bar-three-quarter-inch-top-dec2-480.webp 480w, ../projects/images/hrpo-bar-three-quarter-inch-top-dec2-800.webp 800w" sizes="(max-width: 600px) 100vw, 952px">
-      <img src="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" alt="A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser." width="1600" height="573" loading="lazy" decoding="async">
+      <img src="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" alt="3/4" HRPO steel plate component with chamfered corners and circular bore" width="1600" height="573" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser.</em></figcaption>
+  <figcaption class="photo-caption"><em>3/4" HRPO steel plate component with chamfered corners and circular bore</em></figcaption>
 </figure>
 
 <figure class="photo-tile is-wide is-new" data-gallery-group="parts" data-metal="hrpo">
   <a href="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-480.webp 480w, ../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-800.webp 800w" sizes="(max-width: 600px) 100vw, 952px">
-      <img src="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg" alt="Side view of the same 3/4 inch HRPO part, showing the laser-cut edge." width="1600" height="389" loading="lazy" decoding="async">
+      <img src="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg" alt="3/4" HRPO steel plate component — side view showing laser-cut edge" width="1600" height="389" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Side view of the same 3/4 inch HRPO part, showing the laser-cut edge.</em></figcaption>
+  <figcaption class="photo-caption"><em>3/4" HRPO steel plate component — side view showing laser-cut edge</em></figcaption>
 </figure>
 
 <figure class="photo-tile is-new" data-gallery-group="parts">
   <a href="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, ../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal components wrapped and palletized for shipment" width="1494" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></figcaption>
+  <figcaption class="photo-caption"><em>Finished sheet metal components wrapped and palletized for shipment</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="cold-rolled">
   <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-480.webp 480w, ../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" alt="1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box." width="1293" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" alt="1/4" cold-rolled steel plates with slots and chamfered corners" width="1293" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box.</em></figcaption>
+  <figcaption class="photo-caption"><em>1/4" cold-rolled steel plates with slots and chamfered corners</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="cold-rolled">
   <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-480.webp 480w, ../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" alt="Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners." width="932" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" alt="1/4" cold-rolled steel slotted plates — alternate view" width="932" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners.</em></figcaption>
+  <figcaption class="photo-caption"><em>1/4" cold-rolled steel slotted plates — alternate view</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="stainless">
   <a href="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/stainless-304-washer-eighth-inch-dec2-480.webp 480w, ../projects/images/stainless-304-washer-eighth-inch-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg" alt="A 1/8 inch 304 stainless steel washer on a roller table." width="1536" height="1440" loading="lazy" decoding="async">
+      <img src="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg" alt="1/8" 304 stainless steel washer on roller table" width="1536" height="1440" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>A 1/8 inch 304 stainless steel washer on a roller table.</em></figcaption>
+  <figcaption class="photo-caption"><em>1/8" 304 stainless steel washer on roller table</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="stainless">
   <a href="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2-480.webp 480w, ../projects/images/stainless-304-washer-sheet-eighth-inch-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" alt="A sheet of 1/8 inch 304 stainless steel washers, still in the sheet." width="1463" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" alt="1/8" 304 stainless steel washers — nested sheet" width="1463" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>A sheet of 1/8 inch 304 stainless steel washers, still in the sheet.</em></figcaption>
+  <figcaption class="photo-caption"><em>1/8" 304 stainless steel washers — nested sheet</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="hrpo">
@@ -207,7 +214,7 @@ image:
       <img src="../projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="1448" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></figcaption>
+  <figcaption class="photo-caption"><em>Slider door latch — 12 ga HRPO steel / Amada FO 4020NT</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="galvanized">
@@ -217,7 +224,7 @@ image:
       <img src="../projects/images/galvanized-strips-16ga.jpg" alt="Strips of 16 gauge galvanized sheet metal cut on the laser" width="968" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>16 gauge galvanized strips cut on the laser.</em></figcaption>
+  <figcaption class="photo-caption"><em>Laser-cut strips — 16 ga galvanized steel</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="galvanized">
@@ -227,57 +234,57 @@ image:
       <img src="../projects/images/galvanized-plate-14ga.jpg" alt="14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background" width="1237" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background.</em></figcaption>
+  <figcaption class="photo-caption"><em>Laser-cut plate — 14 ga galvanized steel with Amada AMS 3015 ROS table</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-part-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-part-14ga-dec2-480.webp 480w, ../projects/images/galvanized-part-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="1452" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut component with twin circular cutouts — 14 ga galvanized steel" width="1452" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table.</em></figcaption>
+  <figcaption class="photo-caption"><em>Laser-cut component with twin circular cutouts — 14 ga galvanized steel</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-part-in-sheet-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-part-in-sheet-14ga-dec2-480.webp 480w, ../projects/images/galvanized-part-in-sheet-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/galvanized-part-in-sheet-14ga-dec2.jpg" alt="The same 14 gauge galvanized part still in the sheet, on the laser shuttle table." width="1600" height="1064" loading="lazy" decoding="async">
+      <img src="../projects/images/galvanized-part-in-sheet-14ga-dec2.jpg" alt="Laser-cut component in sheet on shuttle table — 14 ga galvanized steel" width="1600" height="1064" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>The same 14 gauge galvanized part still in the sheet, on the laser shuttle table.</em></figcaption>
+  <figcaption class="photo-caption"><em>Laser-cut component in sheet on shuttle table — 14 ga galvanized steel</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-knockouts-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-knockouts-14ga-dec2-480.webp 480w, ../projects/images/galvanized-knockouts-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/galvanized-knockouts-14ga-dec2.jpg" alt="Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer&#x27;s request." width="1600" height="1200" loading="lazy" decoding="async">
+      <img src="../projects/images/galvanized-knockouts-14ga-dec2.jpg" alt="Micro-jointed knockouts — 14 ga galvanized steel (retained per customer request)" width="1600" height="1200" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer&#x27;s request.</em></figcaption>
+  <figcaption class="photo-caption"><em>Micro-jointed knockouts — 14 ga galvanized steel (retained per customer request)</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-plate-holes-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-plate-holes-14ga-dec2-480.webp 480w, ../projects/images/galvanized-plate-holes-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/galvanized-plate-holes-14ga-dec2.jpg" alt="14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet." width="1600" height="1227" loading="lazy" decoding="async">
+      <img src="../projects/images/galvanized-plate-holes-14ga-dec2.jpg" alt="Dual hole-pattern plate with corner chamfers — 14 ga galvanized steel" width="1600" height="1227" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet.</em></figcaption>
+  <figcaption class="photo-caption"><em>Dual hole-pattern plate with corner chamfers — 14 ga galvanized steel</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="galvanized">
   <a href="../projects/images/galvanized-etch-closeup-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/galvanized-etch-closeup-14ga-dec2-480.webp 480w, ../projects/images/galvanized-etch-closeup-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/galvanized-etch-closeup-14ga-dec2.jpg" alt="Close-up of the small laser-etched marking on the 14 gauge galvanized plate." width="1143" height="1440" loading="lazy" decoding="async">
+      <img src="../projects/images/galvanized-etch-closeup-14ga-dec2.jpg" alt="Laser-etched part identification close-up — 14 ga galvanized steel" width="1143" height="1440" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Close-up of the small laser-etched marking on the 14 gauge galvanized plate.</em></figcaption>
+  <figcaption class="photo-caption"><em>Laser-etched part identification close-up — 14 ga galvanized steel</em></figcaption>
 </figure>
 
 </div>
@@ -296,60 +303,60 @@ image:
   <a href="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-480.webp 480w, ../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-800.webp 800w, ../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-1600.webp 1600w" sizes="(max-width: 600px) 100vw, 952px">
-      <img src="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop." width="2400" height="850" loading="lazy" decoding="async">
+      <img src="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting system with automated tower" width="2400" height="850" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop.</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada LCG 3015 AJ 6kW laser cutting system with automated tower</em></figcaption>
 </figure>
 
 <figure class="photo-tile is-wide is-new" data-gallery-group="machines">
   <a href="../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2-480.webp 480w, ../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2-800.webp 800w, ../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2-1600.webp 1600w" sizes="(max-width: 600px) 100vw, 952px">
-      <img src="../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2.jpg" alt="Inside the cutting area of the Amada LCG 3015 AJ 6kW, with the cutting head and a sheet on the pallet." width="2400" height="576" loading="lazy" decoding="async">
+      <img src="../projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2.jpg" alt="Amada LCG 3015 AJ 6kW cutting enclosure and shuttle pallet" width="2400" height="576" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Inside the cutting area of the Amada LCG 3015 AJ 6kW, with the cutting head and a sheet on the pallet.</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada LCG 3015 AJ 6kW cutting enclosure and shuttle pallet</em></figcaption>
 </figure>
 
 <figure class="photo-tile is-new" data-gallery-group="shop">
   <a href="../projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/drawing-hinge-guard-dec9-480.webp 480w, ../projects/images/drawing-hinge-guard-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/drawing-hinge-guard-dec9.jpg" alt="Engineering print — curved sheet metal guard with metric dimensions" width="1482" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>A customer print I work from: a curved sheet metal guard with metric dimensions.</em></figcaption>
+  <figcaption class="photo-caption"><em>Engineering print — curved sheet metal guard with metric dimensions</em></figcaption>
 </figure>
 
 <figure class="photo-tile is-new" data-gallery-group="shop">
   <a href="../projects/images/caliper-and-tape-check-dec9.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/caliper-and-tape-check-dec9-480.webp 480w, ../projects/images/caliper-and-tape-check-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" height="1136" loading="lazy" decoding="async">
+      <img src="../projects/images/caliper-and-tape-check-dec9.jpg" alt="Dimensional quality inspection using an SPI digital caliper and tape measure" width="1080" height="1136" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Checking parts with an SPI digital caliper and a tape measure.</em></figcaption>
+  <figcaption class="photo-caption"><em>Dimensional quality inspection using an SPI digital caliper and tape measure</em></figcaption>
 </figure>
 
 <figure class="photo-tile is-new" data-gallery-group="shop">
   <a href="../projects/images/mws-shop-sign-front-dec3.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/mws-shop-sign-front-dec3-480.webp 480w, ../projects/images/mws-shop-sign-front-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/mws-shop-sign-front-dec3.jpg" alt="The Metalworking Solutions sign on the front of the shop where I work." width="1333" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/mws-shop-sign-front-dec3.jpg" alt="Metalworking Solutions — shop exterior sign" width="1333" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>The Metalworking Solutions sign on the front of the shop where I work.</em></figcaption>
+  <figcaption class="photo-caption"><em>Metalworking Solutions — shop exterior sign</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
   <a href="../assets/machine-3015-4k.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../assets/machine-3015-4k-480.webp 480w, ../assets/machine-3015-4k-800.webp 800w, ../assets/machine-3015-4k.webp 1600w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)" width="1600" height="688" loading="lazy" decoding="async">
+      <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser cutting system with automated tower" width="1600" height="688" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada FOL 3015 AJ 4kW laser cutting system with automated tower</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
@@ -366,10 +373,10 @@ image:
   <a href="../assets/tower-as-lul.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../assets/tower-as-lul-480.webp 480w, ../assets/tower-as-lul-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 tower automation (photo I took at work)" width="1600" height="1200" loading="lazy" decoding="async">
+      <img src="../assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 automated load/unload tower" width="1600" height="1200" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Amada AS LUL 3015 tower automation (photo I took at work)</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada AS LUL 3015 automated load/unload tower</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
@@ -379,7 +386,7 @@ image:
       <img src="../projects/images/amada-fo-4020nt-full-machine.jpg" alt="Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left" width="1600" height="1200" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Amada FO 4020NT laser cutter in the shop.</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada FO 4020NT laser cutting system</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
@@ -389,7 +396,7 @@ image:
       <img src="../projects/images/amada-lcg-3015aj-6kw-full-machine.jpg" alt="Full view of the gray Amada LCG 3015 AJ 6kW laser cutter in the shop, with its operator console in front" width="1600" height="1186" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Amada LCG 3015 AJ 6kW laser cutter.</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada LCG 3015 AJ 6kW laser cutting system</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
@@ -399,7 +406,7 @@ image:
       <img src="../projects/images/lcg-3015-aj-console.jpg" alt="Amada AMNC 3i control panel and touch screen on the Amada 3015 6kW laser, with screen details blurred" width="1298" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>AMNC 3i control on the Amada 3015 6kW laser.</em></figcaption>
+  <figcaption class="photo-caption"><em>AMNC 3i control console — Amada LCG 3015 AJ 6kW</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
@@ -409,17 +416,17 @@ image:
       <img src="../projects/images/x-direction-conveyor.jpg" alt="Amada X-direction conveyor dropping scrap and small parts into a bin beside the machine" width="1048" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Amada X-direction conveyor, which carries scrap and small parts out of the machine.</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada X-direction scrap and small-part conveyor</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="shop">
   <a href="../projects/images/camfil-dust-collector-lcg-3015-aj.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/camfil-dust-collector-lcg-3015-aj-480.webp 480w, ../projects/images/camfil-dust-collector-lcg-3015-aj-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/camfil-dust-collector-lcg-3015-aj.jpg" alt="Camfil dust collector that pulls smoke and dust out of the Amada LCG 3015 AJ 6kW laser." width="1076" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/camfil-dust-collector-lcg-3015-aj.jpg" alt="Camfil fume and dust collector — Amada LCG 3015 AJ 6kW" width="1076" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Camfil dust collector that pulls smoke and dust out of the Amada LCG 3015 AJ 6kW laser.</em></figcaption>
+  <figcaption class="photo-caption"><em>Camfil fume and dust collector — Amada LCG 3015 AJ 6kW</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
@@ -429,17 +436,17 @@ image:
       <img src="../projects/images/ensis-3015-aj.jpg" alt="Gray Amada ENSIS 3015 AJ laser cutting machine in the shop, with an FL 15000 badge on its side panel" width="1250" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Amada ENSIS 3015 AJ laser cutting machine, with an FL 15000 badge.</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada ENSIS 3015 AJ 15kW laser cutting system</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
   <a href="../projects/images/lc-3015-f1-nt.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/lc-3015-f1-nt-480.webp 480w, ../projects/images/lc-3015-f1-nt-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="../projects/images/lc-3015-f1-nt.jpg" alt="Amada LC 3015 F1 NT laser cutter with its load/unload tower." width="1200" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/lc-3015-f1-nt.jpg" alt="Amada LC 3015 F1 NT laser cutting system with automated tower" width="1200" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Amada LC 3015 F1 NT laser cutter with its load/unload tower.</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada LC 3015 F1 NT laser cutting system with automated tower</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
@@ -449,7 +456,7 @@ image:
       <img src="../projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="1200" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Amada AS LUL 3015 load/unload tower waiting for table clearing.</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada AS LUL 3015 automated load/unload tower staged for table clearing</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
@@ -479,7 +486,7 @@ image:
       <img src="../projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" height="1600" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada LASMAC cutting head — Amada FO 4020NT</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
@@ -558,7 +565,7 @@ image:
       <source src="../projects/images/amada-3015-6k-cutting.mp4" type="video/mp4">
     </video>
   </a>
-  <figcaption class="photo-caption"><em>Amada 3015 6kW laser cutting.</em></figcaption>
+  <figcaption class="photo-caption"><em>Amada LCG 3015 AJ 6kW laser in operation</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="shop">
