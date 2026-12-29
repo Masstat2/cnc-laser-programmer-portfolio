@@ -21,7 +21,7 @@ permalink: /capability-sheet/
   <button type="button" class="btn-print" data-print-page>🖨️ Print / Save as PDF</button>
 </p>
 
-<p align="center"><em>One-page printable overview for hiring managers and shop owners. You can also press Ctrl+P (Windows) or Cmd+P (Mac) to print or save as a PDF.</em></p>
+<p align="center"><em>Concise, print-ready technical capability summary for shop supervisors, hiring managers, and fabrication leads. Select <strong>Print / Save as PDF</strong> (or press Ctrl+P / Cmd+P) for a clean single-page handout.</em></p>
 
 <p align="center">
   <img src="../assets/divider-kerf-animated.svg" alt="" width="100%">
@@ -29,7 +29,7 @@ permalink: /capability-sheet/
 
 ## ⚡ Current Role &amp; Experience
 
-- **Current Role:** CNC Laser Programmer &amp; Operator at [Metalworking Solutions (MWS)](https://www.metalworkingsolutions.com/) — Chattanooga, TN (June 2026 – Present). Handle CNC laser programming and run Amada lasers with full automation on 2nd shift in a precision metal fabrication shop.
+- **Current Role:** CNC Laser Programmer &amp; Operator at [Metalworking Solutions (MWS)](https://www.metalworkingsolutions.com/) (Chattanooga, TN | June 2026 – Present), handling CNC laser programming and operating automated Amada laser systems on 2nd shift in a precision metal fabrication facility.
 - **CNC Experience:** 3+ years of CNC experience across precision metal fabrication, manual machining (LaBrie Group, Nov 2025 – Jun 2026), CNC laser operation (Alloway Stamping &amp; Machine, Jun 2025 – Nov 2025), and CAD/CAM programming and machine setup (Victory Sign Industries, Feb 2023 – May 2025 — reduced production time by 20% through efficient setups and improved product accuracy by 15%).
 
 ## 🏭 Machines &amp; Automation
@@ -47,7 +47,7 @@ permalink: /capability-sheet/
 
 ## 🛠️ Core Skills
 
-- **Programming &amp; Nesting:** CNC laser programming, CAD/CAM programming, lead-ins, micro-joints/tabs, grain-direction alignment, heat management, and nest review before running.
+- **Core Strengths:** Precision nesting and programming (lead-ins, micro-joints, grain alignment, thermal management, pre-run nest verification), automated tower operation, dimensional quality control within .003", equipment maintenance, and operator training.
 - **Setup &amp; Operation:** CNC machine setup, CNC laser operation, automated tower operation, and manual machining.
 - **Quality &amp; Team:** Quality control, equipment maintenance, workflow and process improvement, training new operators, and inventory control.
 
