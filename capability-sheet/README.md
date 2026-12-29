@@ -29,7 +29,7 @@ permalink: /capability-sheet/
 
 ## ⚡ Current Role &amp; Experience
 
-- **Current Role:** CNC Laser Programmer &amp; Operator at [Metalworking Solutions (MWS)](https://www.metalworkingsolutions.com/) (Chattanooga, TN | June 2026 – Present), handling CNC laser programming and operating automated Amada laser systems on 2nd shift in a precision metal fabrication facility.
+- **Current Role:** CNC Laser Programmer &amp; Operator at [Metalworking Solutions (MWS)](https://www.metalworkingsolutions.com/) (Chattanooga, TN, June 2026 – Present), handling CNC laser programming and operating automated Amada laser systems on 2nd shift in a precision metal fabrication facility.
 - **CNC Experience:** 3+ years of CNC experience across precision metal fabrication, manual machining (LaBrie Group, Nov 2025 – Jun 2026), CNC laser operation (Alloway Stamping &amp; Machine, Jun 2025 – Nov 2025), and CAD/CAM programming and machine setup (Victory Sign Industries, Feb 2023 – May 2025 — reduced production time by 20% through efficient setups and improved product accuracy by 15%).
 
 ## 🏭 Machines &amp; Automation
