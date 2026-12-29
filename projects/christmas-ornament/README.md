@@ -30,11 +30,11 @@ image:
   <figcaption class="photo-caption"><em>Christmas Ornament with Company Logo</em></figcaption>
 </figure>
 
-<p>Cut from 3/16" stainless steel on the laser, then run through the Costa for a textured finish.</p>
+<p>Custom company-logo Christmas ornament programmed and cut from 3/16-inch stainless steel on the Amada FOL 3015 AJ 4kW, then processed through a Costa finishing machine for a uniform textured surface.</p>
 
-<p><strong>The hard part:</strong> The small letters in "INTO THE STORM." With tiny cutouts in thick stainless, heat builds up fast and the letters can come out uneven or melted. To stop that, I ran a few engraving passes on the letters first to keep the heat down, then made the final cut through. Every letter came out clean and the same.</p>
+<p><strong>The Technical Challenge:</strong> Fine lettering ("INTO THE STORM") inside thick 3/16-inch stainless steel concentrates heat rapidly, risking melted bridges or distorted characters. To manage thermal buildup, I programmed multiple controlled engraving passes along the lettering first to reduce heat load, followed by the final through-cut.</p>
 
-<p><strong>The result:</strong> Sharp, even letters and a clean bison outline, with a finish that's ready to hang.</p>
+<p><strong>Outcome:</strong> Crisp, uniform lettering paired with a clean bison silhouette and a smooth, display-ready textured finish.</p>
 
 <p align="center">
   <img src="../../assets/divider-kerf.svg" alt="" width="100%">
