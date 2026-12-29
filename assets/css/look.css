@@ -473,9 +473,11 @@ html.search-lock { overflow: hidden; }
      in the row is about the same height. "contain" shows the whole photo with no crop. */
   .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile) > .photo-tile.is-wide img,
   .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile) > .photo-tile.is-wide video {
-    height: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: contain;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: 50% 50%;
   }
 }
 
@@ -1237,7 +1239,7 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
    Prints /capability-sheet/ on one US Letter page. Site menu, header bar, footer, back-to-top,
    the print button and the decorative dividers are left off the printed page. */
 @media print {
-  @page { size: letter; margin: 0.4in; }
+  @page { size: letter; margin: 0.28in 0.36in; }
   html, body { background: #fff !important; color: #000 !important; }
   body { padding: 0 !important; }
   .site-header-bar, nav[aria-label="Site menu"], .site-footer, .back-to-top, .skip-link,
@@ -1249,18 +1251,18 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
   .markdown-body { margin: 0 !important; padding: 0 !important; max-width: none !important; }
   body:has(.btn-print) .markdown-body, body:has(.btn-print) .markdown-body * { color: #000 !important; }
   body:has(.btn-print) .markdown-body a { text-decoration: underline; }
-  body:has(.btn-print) .markdown-body { font-size: 9.2pt; line-height: 1.3; color: #000 !important; }
-  body:has(.btn-print) .markdown-body h1 { font-size: 20pt; margin: 0 0 2pt; padding: 0; border: 0; color: #000 !important; }
-  body:has(.btn-print) .markdown-body h2 { font-size: 12.5pt; margin: 7pt 0 2pt; padding: 0 0 1pt; color: #000 !important; border-bottom: 1px solid #999; }
-  body:has(.btn-print) .markdown-body p, body:has(.btn-print) .markdown-body ul { margin: 0 0 3pt; }
-  body:has(.btn-print) .markdown-body li { margin: 0 0 1pt; }
-  body:has(.btn-print) .markdown-body li + li { margin-top: 1pt; }
+  body:has(.btn-print) .markdown-body { font-size: 8.6pt; line-height: 1.24; color: #000 !important; }
+  body:has(.btn-print) .markdown-body h1 { font-size: 17pt; margin: 0 0 1pt; padding: 0; border: 0; color: #000 !important; }
+  body:has(.btn-print) .markdown-body h2 { font-size: 11.2pt; margin: 5pt 0 2pt; padding: 0 0 1pt; color: #000 !important; border-bottom: 1px solid #999; }
+  body:has(.btn-print) .markdown-body p, body:has(.btn-print) .markdown-body ul { margin: 0 0 2pt; }
+  body:has(.btn-print) .markdown-body li { margin: 0 0 0.5pt; }
+  body:has(.btn-print) .markdown-body li + li { margin-top: 0.5pt; }
   body:has(.btn-print) .markdown-body a { color: #000 !important; text-decoration: none; }
-  body:has(.btn-print) .markdown-body table { margin: 2pt 0 4pt; border-color: #666 !important; }
+  body:has(.btn-print) .markdown-body table { margin: 1.5pt 0 3pt; border-color: #666 !important; }
   body:has(.btn-print) .markdown-body table th, body:has(.btn-print) .markdown-body table td {
-    padding: 2pt 6pt; color: #000 !important; background: transparent !important; border-bottom-color: #bbb !important;
+    padding: 1.5pt 5pt; color: #000 !important; background: transparent !important; border-bottom-color: #bbb !important;
   }
-  body:has(.btn-print) .markdown-body table img { width: 58px !important; height: auto !important; }
+  body:has(.btn-print) .markdown-body table img { width: 46px !important; height: auto !important; }
   body:has(.btn-print) .markdown-body p:has(> a[href$="../"]) { display: none !important; }
 }
 
@@ -2252,8 +2254,9 @@ body:has(.btn-print) .fx-in.is-in {
   color: var(--text);
 }
 
-/* Upgrade 12: Uniform 4:3 thumbnail crops on Home "How a Laser Job Runs" strip */
-.markdown-body .job-strip .job-strip-item img {
+/* Upgrade 12: Uniform 4:3 thumbnail crops on Home "How a Laser Job Runs" strip (including :first-child) */
+.markdown-body .job-strip .job-strip-item img,
+.markdown-body .job-strip .job-strip-item:first-child img {
   aspect-ratio: 4 / 3;
   width: 100%;
   height: auto;
