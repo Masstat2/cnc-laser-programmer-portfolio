@@ -2375,3 +2375,43 @@ body:has(.btn-print) .fx-in.is-in {
 ) {
   border-radius: 7px 7px 0 0;
 }
+
+/* Cut-out photo links: keep every link border color charcoal, and keep the keyboard focus
+   outline on the surrounding card so no orange or brown line crosses above the caption (Dec 30). */
+.markdown-body figure.photo-tile a:has(:is(img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-b"], img[src*="galvanized-plate-holes-14ga-dec2"], img[src*="hrpo-bar-three-quarter-inch-edge-dec2"], img[src*="hrpo-bar-three-quarter-inch-top-dec2"], img[src*="part-04"], img[src*="stainless-304-washer-eighth-inch-dec2"], img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-a"])) {
+  border-color: #343b44;
+}
+.markdown-body figure.photo-tile a:focus-visible:has(:is(img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-b"], img[src*="galvanized-plate-holes-14ga-dec2"], img[src*="hrpo-bar-three-quarter-inch-edge-dec2"], img[src*="hrpo-bar-three-quarter-inch-top-dec2"], img[src*="part-04"], img[src*="stainless-304-washer-eighth-inch-dec2"], img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-a"])) {
+  outline: none;
+}
+figure.photo-tile:has(a:focus-visible :is(img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-b"], img[src*="galvanized-plate-holes-14ga-dec2"], img[src*="hrpo-bar-three-quarter-inch-edge-dec2"], img[src*="hrpo-bar-three-quarter-inch-top-dec2"], img[src*="part-04"], img[src*="stainless-304-washer-eighth-inch-dec2"], img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-a"])) {
+  border-color: var(--ember);
+  outline: 2px solid var(--ember);
+  outline-offset: -2px;
+}
+
+/* Phones: show both 3/4 inch HRPO bar photos whole, keeping the existing 16:9 frames.
+   The Loupe button sits in the empty charcoal at the top left, away from the NEW badge. */
+@media screen and (max-width: 700px) {
+  .markdown-body .photo-grid:not([hidden]):has(> .photo-tile) > .photo-tile.is-wide img:is(
+    img[src*="hrpo-bar-three-quarter-inch-top-dec2"],
+    img[src*="hrpo-bar-three-quarter-inch-edge-dec2"]
+  ) {
+    object-fit: contain;
+    object-position: 50% 50%;
+  }
+  .markdown-body .photo-grid:not([hidden]) > .photo-tile .loupe-host:has(img[src*="hrpo-bar-three-quarter-inch-edge-dec2"]) > .loupe-toggle {
+    top: 6px;
+    left: 6px;
+    right: auto;
+    bottom: auto;
+  }
+}
+
+/* Capability Sheet: zoom the galvanized thumbnail in on the large circular knockout.
+   The thumbnail keeps its existing size, on screen and in print. */
+body:has(.btn-print) .markdown-body table img[src*="galvanized-knockouts-14ga-dec2"] {
+  object-fit: cover;
+  object-view-box: inset(36% 25% 14% 25%);
+  object-position: 50% 50%;
+}

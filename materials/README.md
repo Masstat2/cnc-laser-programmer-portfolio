@@ -195,7 +195,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 
 </div>
 
-1/8 inch 304 stainless steel washers, photos added Dec 2, 2026. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
+1/8 inch 304 stainless steel washers, photos added Dec 2, 2026. See the [Parts section of the Gallery](../gallery/README.md#parts).
 
 <a id="metal-galvanized"></a>
 ### Galvanized steel
@@ -229,7 +229,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 </figure>
 
 <figure class="photo-tile">
-  <a href="../projects/images/galvanized-plate-holes-14ga-dec2.jpg"><img src="../projects/images/galvanized-plate-holes-14ga-dec2-800.webp" alt="14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet." width="800" height="614" loading="lazy" decoding="async"></a>
+  <a href="../projects/images/galvanized-plate-holes-14ga-dec2.jpg"><img src="../projects/images/galvanized-plate-holes-14ga-dec2-800.webp" alt="14 gauge galvanized plate with two rows of holes and corner chamfers." width="800" height="614" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
@@ -255,7 +255,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 
 </div>
 
-1/4 inch cold-rolled steel plates with slots and chamfered corners. See the [Gallery](../gallery/) and the [home Project Showcase](../#project-showcase).
+1/4 inch cold-rolled steel plates with slots and chamfered corners. See the [Parts section of the Gallery](../gallery/README.md#parts).
 
 <a id="metal-aluminum"></a>
 ### 5052 Aluminum
