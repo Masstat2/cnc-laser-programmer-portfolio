@@ -471,18 +471,18 @@ html.search-lock { overflow: hidden; }
   }
   /* Wide photos (bars, panoramas) use the same square frame as the other photos in the row, so every card
      in the row is about the same height. "contain" shows the whole photo with no crop. */
-  /* Wide-photo swipe rows on phones: stretch cards to match tallest caption in the row, while square rows fit their own content. */
-  .markdown-body .photo-grid.photo-grid-wide:has(> .photo-tile ~ .photo-tile):not([hidden]) {
+  /* Swipe rows on phones (wide and square): stretch every card in a row to match its tallest caption, keeping image frames fixed with zero gap under photos. */
+  .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile):not([hidden]) {
     align-items: stretch;
   }
-  .markdown-body .photo-grid.photo-grid-wide > .photo-tile {
+  .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile) > .photo-tile {
     display: flex;
     flex-direction: column;
   }
-  .markdown-body .photo-grid.photo-grid-wide > .photo-tile > a {
+  .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile) > .photo-tile > a {
     flex: 0 0 auto;
   }
-  .markdown-body .photo-grid.photo-grid-wide > .photo-tile .photo-caption {
+  .markdown-body .photo-grid:has(> .photo-tile ~ .photo-tile) > .photo-tile .photo-caption {
     flex: 1 1 auto;
     display: flex;
     align-items: center;
@@ -1357,10 +1357,15 @@ img[src*="cutting-poster"] { --photo-pos: 50% 40%; }
   .markdown-body .metal-swatch > a { transition: none; }
 }
 @media (max-width: 700px) {
-  .markdown-body .metal-swatch-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .markdown-body .metal-swatch:last-child { grid-column: 1 / -1; }
-  .markdown-body .metal-swatch:last-child img,
-  .markdown-body .metal-swatch:last-child .metal-swatch-plate { aspect-ratio: 2.4 / 1; }
+  .markdown-body .metal-swatch-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  .markdown-body .metal-swatch {
+    flex: 0 0 calc((100% - 10px) / 2);
+  }
   [id^="metal-"] { scroll-margin-top: 1rem; }
 }
 
@@ -2308,3 +2313,6 @@ body:has(.btn-print) .fx-in.is-in {
     color: #000 !important;
   }
 }
+
+/* GitHub strips <video>; keep fallback poster + watch link visible on GitHub only, never on the live site. */
+.gh-video-fallback { display: none; }
