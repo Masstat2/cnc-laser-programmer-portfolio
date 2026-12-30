@@ -13,6 +13,7 @@
     <a class="hero-x-btn hero-x-btn-primary" href="./projects/">View my work</a>
     <a class="hero-x-btn" href="mailto:masstat.jv@gmail.com">Email me</a>
     <a class="hero-x-btn" href="./resume/">View my resume</a>
+    <a class="hero-x-btn" href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf">Download my resume (PDF)</a>
   </div>
 </section>
 
@@ -114,10 +115,14 @@ Three representative parts I programmed and cut in production. Additional parts 
     </picture>
   </a>
   <figcaption class="photo-caption"><em><a href="projects/slotted-panel/">Slotted Panel — 11 Gauge HRPO Steel</a></em>
-    <details>
-      <summary>Notes</summary>
-      <p>Programmed with laser-engraved part marking and .001" micro-tabs in each slot to prevent knockout tip-up during cutting, then finished cleanly after removal.</p>
-    </details>
+<dl class="case-study">
+<dt>The job</dt>
+<dd>11 gauge HRPO steel, programmed and cut on the Amada FOL 3015 AJ 4kW.</dd>
+<dt>How I programmed it</dt>
+<dd>Laser-engraved part marking first, then a .001" micro-tab in each slot to stop knockout tip-up.</dd>
+<dt>The result</dt>
+<dd>I removed the knockouts cleanly with an air hammer, and every slot was held within the .003" shop tolerance.</dd>
+</dl>
   </figcaption>
 </figure>
 
@@ -129,10 +134,14 @@ Three representative parts I programmed and cut in production. Additional parts 
     </picture>
   </a>
   <figcaption class="photo-caption"><em><a href="projects/christmas-ornament/">Custom Company-Logo Ornament — 3/16" Stainless Steel</a></em>
-    <details>
-      <summary>Notes</summary>
-      <p>Programmed with preliminary engraving passes on fine lettering to manage heat buildup prior to final profile cutting, followed by Costa surface texturing.</p>
-    </details>
+<dl class="case-study">
+<dt>The job</dt>
+<dd>3/16" stainless steel, programmed and cut on the Amada FOL 3015 AJ 4kW.</dd>
+<dt>How I programmed it</dt>
+<dd>Engraving passes on the "INTO THE STORM" lettering first to keep heat down, then the final cut.</dd>
+<dt>The result</dt>
+<dd>Processed through a Costa finishing machine for a uniform textured surface.</dd>
+</dl>
   </figcaption>
 </figure>
 
@@ -144,10 +153,14 @@ Three representative parts I programmed and cut in production. Additional parts 
     </picture>
   </a>
   <figcaption class="photo-caption"><em><a href="projects/#spin-a-part-3d">Slider Door Latch — 12 Gauge HRPO Steel</a></em>
-    <details>
-      <summary>Notes</summary>
-      <p>Programmed and cut on the Amada FO 4020NT to meet a .003-inch shop tolerance.</p>
-    </details>
+<dl class="case-study">
+<dt>The job</dt>
+<dd>Slider door latch made from 12 gauge HRPO steel.</dd>
+<dt>How I programmed it</dt>
+<dd>I programmed and cut this latch on the Amada FO 4020NT.</dd>
+<dt>The result</dt>
+<dd>The finished latch was held within the .003" shop tolerance.</dd>
+</dl>
   </figcaption>
 </figure>
 </div>
@@ -248,9 +261,9 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="laser-line-wrap">
 <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/laser-line-decoration-static.svg">
-    <img class="laser-line-drawing" src="assets/laser-line-decoration.svg" alt="Original decorative drawing — not a real cutting program, and not a photo of parts or equipment." width="400" height="240">
+    <img class="laser-line-drawing" src="assets/laser-line-decoration.svg" alt="Decorative drawing" width="400" height="240">
   </picture>
-  <figcaption class="photo-caption">Original decorative drawing — not a real cutting program, and not a photo of parts or equipment.</figcaption>
+  <figcaption class="photo-caption">Decorative drawing</figcaption>
 </figure>
 
 <link rel="stylesheet" href="assets/css/tolerance-ruler.css">
@@ -466,42 +479,6 @@ More about my work and education is on my [Resume](./resume/).
 <a id="core-skills"></a>
 ## 🧰 Core Skills
 
-<p align="center" class="skill-badges">
-  <span class="chip" style="--chip-accent:#ff8a00" title="Amada 3015"><span class="chip-k">Amada</span> <span class="chip-v">3015</span></span>
-  <span class="chip" style="--chip-accent:#ff8a00" title="Amada FO 4020NT"><span class="chip-k">Amada</span> <span class="chip-v">FO 4020NT</span></span>
-  <span class="chip" style="--chip-accent:#ff8a00" title="Amada F1"><span class="chip-k">Amada</span> <span class="chip-v">F1</span></span>
-  <span class="chip" style="--chip-accent:#e8edf2" title="4kW"><span class="chip-v">4kW</span></span>
-  <span class="chip" style="--chip-accent:#e8edf2" title="6kW"><span class="chip-v">6kW</span></span>
-  <span class="chip" style="--chip-accent:#e8edf2" title="15kW"><span class="chip-v">15kW</span></span>
-  <span class="chip" style="--chip-accent:#e3983a" title="Full automation"><span class="chip-v">Full automation</span></span>
-</p>
-<p align="center" class="skill-badges">
-  <span class="chip" style="--chip-accent:#d2b48c" title="Stainless steel"><span class="chip-v">Stainless steel</span></span>
-  <span class="chip" style="--chip-accent:#d2b48c" title="Aluminum"><span class="chip-v">Aluminum</span></span>
-  <span class="chip" style="--chip-accent:#d2b48c" title="HRPO (hot rolled pickled and oiled) steel"><span class="chip-v">HRPO</span></span>
-  <span class="chip" style="--chip-accent:#d2b48c" title="Galvanized steel"><span class="chip-v">Galvanized</span></span>
-  <span class="chip" style="--chip-accent:#d2b48c" title="Cold rolled steel"><span class="chip-v">Cold rolled</span></span>
-  <span class="chip" style="--chip-accent:#c5d0d8" title="Usually 22 gauge sheet up to 10 gauge"><span class="chip-v">Usually 22–10 gauge</span></span>
-  <span class="chip" style="--chip-accent:#c5d0d8" title="Plate from 1/8 inch to 1 1/4 inch"><span class="chip-v">1/8 in – 1 1/4 in plate</span></span>
-  <span class="chip" style="--chip-accent:#c5d0d8" title="Works within a shop tolerance of .003 inch"><span class="chip-v">Works within a shop tolerance of .003 inch</span></span>
-</p>
-<p align="center" class="skill-badges">
-  <span class="chip" style="--chip-accent:#ff8a00" title="CNC laser programming"><span class="chip-v">CNC laser programming</span></span>
-  <span class="chip" style="--chip-accent:#ff8a00" title="CAD/CAM"><span class="chip-v">CAD/CAM</span></span>
-  <span class="chip" style="--chip-accent:#e8edf2" title="CNC machine setup"><span class="chip-v">CNC machine setup</span></span>
-  <span class="chip" style="--chip-accent:#e8edf2" title="CNC operation"><span class="chip-v">CNC operation</span></span>
-  <span class="chip" style="--chip-accent:#e8edf2" title="CNC laser operation"><span class="chip-v">CNC laser operation</span></span>
-  <span class="chip" style="--chip-accent:#e8edf2" title="Manual machining"><span class="chip-v">Manual machining</span></span>
-</p>
-<p align="center" class="skill-badges">
-  <span class="chip" style="--chip-accent:#8a9ba8" title="Quality control"><span class="chip-v">Quality control</span></span>
-  <span class="chip" style="--chip-accent:#8a9ba8" title="Workflow and process improvement"><span class="chip-v">Workflow and process improvement</span></span>
-  <span class="chip" style="--chip-accent:#8a9ba8" title="Equipment maintenance"><span class="chip-v">Equipment maintenance</span></span>
-  <span class="chip" style="--chip-accent:#8a9ba8" title="Training new operators"><span class="chip-v">Training new operators</span></span>
-  <span class="chip" style="--chip-accent:#8a9ba8" title="Production supervision"><span class="chip-v">Production supervision</span></span>
-  <span class="chip" style="--chip-accent:#8a9ba8" title="Inventory control"><span class="chip-v">Inventory control</span></span>
-</p>
-
 <table class="skill-cards">
   <tr>
     <td width="50%" valign="top">
@@ -516,7 +493,7 @@ More about my work and education is on my [Resume](./resume/).
   <tr>
     <td width="50%" valign="top">
       <span class="skill-label">📏 Thickness</span>
-      <p>Usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch</p>
+      <p>Usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. Works within a shop tolerance of .003 inch.</p>
     </td>
     <td width="50%" valign="top">
       <span class="skill-label">⚙️ Programming</span>
@@ -540,7 +517,7 @@ More about my work and education is on my [Resume](./resume/).
     </td>
     <td width="50%" valign="top">
       <span class="skill-label">👥 Leadership</span>
-      <p>Training new operators, inventory control</p>
+      <p>Training new operators, production supervision, inventory control</p>
     </td>
   </tr>
 </table>
@@ -609,13 +586,17 @@ More about my work and education is on my [Resume](./resume/).
 <a id="whats-new"></a>
 ## 🆕 What's New
 
-- **Dec 11, 2026** — New: a real-size .003" tolerance ruler on the [home page](#tolerance-ruler), which shows how tiny three thousandths of an inch really is
-- **Dec 11, 2026** — New: Gauge Thickness Side View on [Materials](./materials/#gauge-side-view), where you can see sheets from 22 gauge up to 10 gauge side by side
-- **Dec 11, 2026** — New: "Cut It Yourself" scroll replay on [How a Laser Job Runs](./how-it-works/#cut-it-yourself), where you watch a laser cut a sample bracket as you scroll down
+- **Dec 30, 2026** — Added 5 Helpful Links: Amada's ASR 3015N automated storage and retrieval tower, a sheet and plate weight calculator, a 304 vs 316 stainless steel guide, a guide to HRPO steel, and a guide to micro-joints in laser cutting, on [Helpful Links](./resources/HELPFUL_LINKS.html)
+- **Dec 30, 2026** — New: my resume is available as a GitHub Release. [Download my resume (PDF)](https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf) · [Release page](https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/tag/resume-2026-12)
+- **Dec 29–30, 2026** — Refreshed shop photos and the cutting video, with matching charcoal backgrounds
+- **Dec 29, 2026** — Rewrote the wording across the site
 
 <details class="home-news">
-<summary>Earlier updates (17)</summary>
+<summary>Earlier updates (20)</summary>
 <ul>
+  <li><strong>Dec 11, 2026</strong> — New: a real-size .003" tolerance ruler on the <a href="#tolerance-ruler">home page</a>, which shows how tiny three thousandths of an inch really is</li>
+  <li><strong>Dec 11, 2026</strong> — New: Gauge Thickness Side View on <a href="./materials/#gauge-side-view">Materials</a>, where you can see sheets from 22 gauge up to 10 gauge side by side</li>
+  <li><strong>Dec 11, 2026</strong> — New: "Cut It Yourself" scroll replay on <a href="./how-it-works/#cut-it-yourself">How a Laser Job Runs</a>, where you watch a laser cut a sample bracket as you scroll down</li>
   <li><strong>Dec 11, 2026</strong> — New: Spin-a-Part 3D viewer of my 12 gauge HRPO door latch on <a href="./projects/#spin-a-part-3d">Projects</a>. Drag to spin a 3D display model made from a photo of my part, not a CAD file</li>
   <li><strong>Dec 10, 2026</strong> — Added a QR code that opens my website to the top of my <a href="./resume/Jason_Vines_Resume.pdf">resume PDF</a></li>
   <li><strong>Dec 10, 2026</strong> — Added a <a href="./assets/jason-vines.vcf">Save my contact</a> card to <a href="#contact">Contact</a>, so visitors can save my contact info to their phone or computer</li>
