@@ -2412,6 +2412,6 @@ figure.photo-tile:has(a:focus-visible :is(img[src*="cold-rolled-slotted-plates-q
    The thumbnail keeps its existing size, on screen and in print. */
 body:has(.btn-print) .markdown-body table img[src*="galvanized-knockouts-14ga-dec2"] {
   object-fit: cover;
-  object-view-box: inset(36% 25% 14% 25%);
-  object-position: 50% 50%;
+  object-view-box: inset(10% 25% 15% 0%);
+  object-position: 0% 50%;
 }
