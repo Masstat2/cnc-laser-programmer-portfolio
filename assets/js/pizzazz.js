@@ -92,17 +92,27 @@
     bar.removeAttribute('hidden');
 
     function syncSections() {
-      document.querySelectorAll('.photo-grid').forEach(function (grid) {
+      var grids = document.querySelectorAll('.photo-grid');
+      grids.forEach(function (grid) {
         var any = false;
         grid.querySelectorAll('.photo-tile').forEach(function (tile) {
           if (!tile.hidden) any = true;
         });
         grid.hidden = !any;
+      });
+      grids.forEach(function (grid) {
         var el = grid.previousElementSibling;
+        if (el && el.classList && el.classList.contains('photo-grid')) return;
+        var secAny = !grid.hidden;
+        var next = grid.nextElementSibling;
+        while (next && next.classList && next.classList.contains('photo-grid')) {
+          if (!next.hidden) secAny = true;
+          next = next.nextElementSibling;
+        }
         while (el) {
           if (el.classList && el.classList.contains('photo-grid')) break;
           if (el.tagName === 'H2' || (el.id === 'parts') || (el.id === 'machines') || (el.tagName === 'A' && el.id)) {
-            el.hidden = !any;
+            el.hidden = !secAny;
           }
           if (el.tagName === 'H2') break;
           el = el.previousElementSibling;
