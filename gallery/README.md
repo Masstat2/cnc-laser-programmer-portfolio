@@ -123,10 +123,10 @@ image:
   <a href="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/stainless-304-washer-eighth-inch-dec2-480.webp 480w, ../projects/images/stainless-304-washer-eighth-inch-dec2-800.webp 800w" sizes="(max-width: 700px) 78vw, 320px">
-      <img src="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg" alt="1/8&quot; 304 stainless steel washer on roller table" width="1536" height="1440" loading="lazy" decoding="async">
+      <img src="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg" alt="1/8&quot; 304 stainless steel washer" width="1536" height="1440" loading="lazy" decoding="async">
     </picture>
   </a>
-  <figcaption class="photo-caption"><em>1/8" 304 stainless steel washer on roller table</em></figcaption>
+  <figcaption class="photo-caption"><em>1/8" 304 stainless steel washer</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="stainless">
