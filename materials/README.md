@@ -246,7 +246,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg"><img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp" alt="1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box." width="800" height="990" loading="lazy" decoding="async"></a>
+  <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg"><img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp" alt="1/4 inch cold rolled steel plates with slots and chamfered corners." width="800" height="990" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
