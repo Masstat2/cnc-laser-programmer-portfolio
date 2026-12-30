@@ -100,19 +100,35 @@
         });
         grid.hidden = !any;
       });
+      var seenSections = [];
       grids.forEach(function (grid) {
+        var sec = grid.closest ? grid.closest('.ed-section') : null;
+        if (sec) {
+          if (seenSections.indexOf(sec) !== -1) return;
+          seenSections.push(sec);
+          var secAny = false;
+          sec.querySelectorAll('.photo-grid').forEach(function (g) {
+            if (!g.hidden) secAny = true;
+          });
+          sec.hidden = !secAny;
+          var prev = sec.previousElementSibling;
+          if (prev && prev.tagName === 'P' && prev.querySelector('a[id]') && !prev.textContent.trim()) {
+            prev.hidden = !secAny;
+          }
+          return;
+        }
         var el = grid.previousElementSibling;
         if (el && el.classList && el.classList.contains('photo-grid')) return;
-        var secAny = !grid.hidden;
+        var grpAny = !grid.hidden;
         var next = grid.nextElementSibling;
         while (next && next.classList && next.classList.contains('photo-grid')) {
-          if (!next.hidden) secAny = true;
+          if (!next.hidden) grpAny = true;
           next = next.nextElementSibling;
         }
         while (el) {
           if (el.classList && el.classList.contains('photo-grid')) break;
-          if (el.tagName === 'H2' || (el.id === 'parts') || (el.id === 'machines') || (el.tagName === 'A' && el.id)) {
-            el.hidden = !secAny;
+          if (el.tagName === 'H2' || el.tagName === 'HR' || (el.id === 'parts') || (el.id === 'machines') || (el.tagName === 'A' && el.id)) {
+            el.hidden = !grpAny;
           }
           if (el.tagName === 'H2') break;
           el = el.previousElementSibling;
