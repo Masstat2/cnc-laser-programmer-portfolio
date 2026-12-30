@@ -141,6 +141,11 @@ These are free articles and charts from other sources, shared here as links.
 | [Laser Cutting Design Rules for Sheet Metal](https://smslaserfab.com/resources/laser-cutting-design-rules) | SMS Laser | A simple checklist from a laser shop on how big holes should be, how far they should sit from edges, and how kerf (the cut width) works, so parts come out right the first time. |
 | [Pierce Time in Laser Cutting](https://lapas.io/blog/pierce-time-laser-cutting/) | Lapas | Explains why poking the first hole into the metal (the pierce) can take up a big part of a job's time, and how to cut that down. |
 | [High-power laser cutting requires more than kilowatts](https://www.thefabricator.com/thefabricator/article/lasercutting/high-power-laser-cutting-requires-more-than-kilowatts) | The Fabricator | Shows that clean, fast cuts depend on the lens, the software, and a steady machine, not just a stronger laser. |
+| [ASR 3015N Automated Storage and Retrieval Tower](https://www.amada.com/america/asr-3015n) | Amada America | Amada's own page for a tall rack that stores sheets and feeds them to the laser by itself, a cousin of the AS LUL tower. |
+| [Sheet & Plate Weight Calculator](https://www.fabworks.com/resources/calculators/weight-materials/sheet-metal-weight/sheet-plate-weight) | Fabworks | Type in a size and a metal, and it tells you how heavy the sheet is before you lift it. |
+| [304 vs 316 Stainless Steel](https://westcoastaluminumstainless.com/resources/304-vs-316-stainless-steel/) | West Coast Aluminum & Stainless | Explains in plain terms how 304 stainless is different from 316 stainless. |
+| [What is HRPO Steel?](https://www.steelwarehouse.com/hrpo-steel/) | Steel Warehouse | Explains what hot rolled, pickled and oiled (HRPO) steel is and why it has a clean surface. |
+| [Micro-joints in Laser Cutting](https://lapas.io/blog/micro-joints-laser-cutting/) | Lapas | Explains the tiny tabs that keep cut parts from falling out of the sheet, and how big to make them. |
 
 <p class="sheet-ref">On this site: <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/GCODE_CHEAT_SHEET.html">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
 
