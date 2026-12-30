@@ -186,7 +186,7 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 <div class="photo-grid">
 
 <figure class="photo-tile">
-  <a href="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg"><img src="../projects/images/stainless-304-washer-eighth-inch-dec2-800.webp" alt="A 1/8 inch 304 stainless steel washer on a roller table." width="800" height="750" loading="lazy" decoding="async"></a>
+  <a href="../projects/images/stainless-304-washer-eighth-inch-dec2.jpg"><img src="../projects/images/stainless-304-washer-eighth-inch-dec2-800.webp" alt="A 1/8 inch 304 stainless steel washer." width="800" height="750" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile">
