@@ -50,7 +50,7 @@ image:
 <section id="spin-a-part-3d" class="spin3d" aria-labelledby="spin-a-part-3d-title">
 <h2 id="spin-a-part-3d-title" class="spin3d-title">🔄 Spin a Part in 3D</h2>
 <p class="spin3d-lead"><strong>Interactive 3D Part Preview:</strong> Rotate this 3D display model of my 12 gauge HRPO slider door latch to inspect its profile from every angle.</p>
-<p class="spin3d-honesty"><span class="spin3d-honesty-icon" aria-hidden="true">ℹ️</span> <strong>Transparency note: this interactive display model was reconstructed from a photograph of the finished part rather than exported from a proprietary customer CAD file.</strong></p>
+<p class="spin3d-honesty"><span class="spin3d-honesty-icon" aria-hidden="true">ℹ️</span> This 3D display model was made from a photograph of the finished part, not from a customer CAD file.</p>
 <div class="spin3d-layout">
 <div class="spin3d-stage">
 <span class="spin3d-badge" aria-hidden="true">3D display model</span>
@@ -100,6 +100,15 @@ image:
 
 Programmed and cut from 12 gauge HRPO steel on the Amada FO 4020NT within a .003-inch shop tolerance. An interactive [3D display model](#spin-a-part-3d) reconstructed from the finished part photo is available above.
 
+<dl class="case-study">
+<dt>The job</dt>
+<dd>Slider door latch made from 12 gauge HRPO steel.</dd>
+<dt>How I programmed it</dt>
+<dd>I programmed and cut this latch on the Amada FO 4020NT.</dd>
+<dt>The result</dt>
+<dd>The finished latch was held within the .003" shop tolerance.</dd>
+</dl>
+
 ### 14 Gauge Galvanized Plate
 
 <ul class="part-meta" aria-label="Part specifications">
@@ -130,6 +139,15 @@ Programmed and cut from 14 gauge galvanized steel on the Amada FOL 3015 AJ 4kW, 
 
 Programmed and cut on the Amada FOL 3015 AJ 4kW. Engraved part markings first, then applied a .001" micro-tab to each slot knockout to eliminate tip-up hazards against the cutting head before clean removal with an air hammer. Held within our .003-inch shop tolerance.
 
+<dl class="case-study">
+<dt>The job</dt>
+<dd>11 gauge HRPO steel, programmed and cut on the Amada FOL 3015 AJ 4kW.</dd>
+<dt>How I programmed it</dt>
+<dd>Laser-engraved part marking first, then a .001" micro-tab in each slot to stop knockout tip-up.</dd>
+<dt>The result</dt>
+<dd>I removed the knockouts cleanly with an air hammer, and every slot was held within the .003" shop tolerance.</dd>
+</dl>
+
 ### [Christmas Ornament in 3/16" Stainless Steel](christmas-ornament/)
 
 <ul class="part-meta" aria-label="Part specifications">
@@ -140,6 +158,15 @@ Programmed and cut on the Amada FOL 3015 AJ 4kW. Engraved part markings first, t
 </ul>
 
 Programmed and cut on the Amada FOL 3015 AJ 4kW, then textured on the Costa finishing machine. Controlled heat distortion on the tight "INTO THE STORM" lettering by executing preliminary engraving passes prior to the final through-cut.
+
+<dl class="case-study">
+<dt>The job</dt>
+<dd>3/16" stainless steel, programmed and cut on the Amada FOL 3015 AJ 4kW.</dd>
+<dt>How I programmed it</dt>
+<dd>Engraving passes on the "INTO THE STORM" lettering first to keep heat down, then the final cut.</dd>
+<dt>The result</dt>
+<dd>Processed through a Costa finishing machine for a uniform textured surface.</dd>
+</dl>
 
 <a id="slotted-panel"></a>
 ## 🔩 [Slotted Panel in 11 Gauge HRPO](slotted-panel/)
