@@ -215,10 +215,11 @@ document.addEventListener('click', function (e) {
 (function () {
   'use strict';
   var photos = {
-    '12 gauge HRPO slider door latch': ['images/slider-door-latch-12ga.jpg', 'images/slider-door-latch-12ga-800.webp', 'Slider door latch cut from 12 gauge HRPO steel', 1448, 1600],
+    '12 gauge hrpo slider door latch': ['images/slider-door-latch-12ga.jpg', 'images/slider-door-latch-12ga-800.webp', 'Slider door latch cut from 12 gauge HRPO steel', 1448, 1600],
     '14 gauge galvanized plate': ['images/galvanized-plate-14ga.jpg', 'images/galvanized-plate-14ga-800.webp', '14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background', 1237, 1600],
-    'Slotted panel in 11 gauge HRPO': ['images/slotted-panel.jpg', 'images/slotted-panel-800.webp', 'Finished laser-cut 11 gauge HRPO slotted panel', 997, 1600],
-    'Christmas ornament in 3/16" stainless': ['images/into-the-storm-ornament.jpg', 'images/into-the-storm-ornament-800.webp', 'Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM', 1075, 1440]
+    'slotted panel in 11 gauge hrpo': ['images/slotted-panel.jpg', 'images/slotted-panel-800.webp', 'Finished laser-cut 11 gauge HRPO slotted panel', 997, 1600],
+    'christmas ornament in 3/16" stainless': ['images/into-the-storm-ornament.jpg', 'images/into-the-storm-ornament-800.webp', 'Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM', 1075, 1440],
+    'christmas ornament in 3/16" stainless steel': ['images/into-the-storm-ornament.jpg', 'images/into-the-storm-ornament-800.webp', 'Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM', 1075, 1440]
   };
   function ready(fn) {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
@@ -228,29 +229,51 @@ document.addEventListener('click', function (e) {
     var start = document.getElementById('part-stories');
     if (!start) return;
     var block = (start.parentNode && start.parentNode.tagName === 'P') ? start.parentNode : start;
-    var h2 = block.nextElementSibling;
-    while (h2 && h2.tagName !== 'H2') h2 = h2.nextElementSibling;
-    if (!h2 || h2.tagName !== 'H2') return;
-    var node = h2.nextElementSibling;
+    var node = null;
+    var sec = block.closest ? block.closest('.ed-section') : null;
+    if (sec) {
+      var body = sec.querySelector('.ed-body');
+      node = body ? body.firstElementChild : null;
+    } else {
+      var h2 = block.nextElementSibling;
+      while (h2 && h2.tagName !== 'H2') h2 = h2.nextElementSibling;
+      if (h2 && h2.tagName === 'H2') node = h2.nextElementSibling;
+    }
     while (node && node.tagName !== 'H2') {
       var next = node.nextElementSibling;
       if (node.tagName === 'H3') {
-        var key = node.textContent.replace(/\s+/g, ' ').replace(/[“”]/g, '"').trim();
+        var key = node.textContent.replace(/\s+/g, ' ').replace(/[“”]/g, '"').trim().toLowerCase();
         var ph = photos[key];
         if (ph) {
+          // Collect all sibling nodes belonging to this story up to the next H3/H2
+          var storyNodes = [];
+          var sib = next;
+          while (sib && sib.tagName !== 'H3' && sib.tagName !== 'H2') {
+            storyNodes.push(sib);
+            sib = sib.nextElementSibling;
+          }
+          var inlineFig = null;
+          storyNodes.forEach(function (sn) {
+            if (!inlineFig && sn.tagName === 'FIGURE') inlineFig = sn;
+          });
           var wrap = document.createElement('div');
           wrap.className = 'part-story';
           var media = document.createElement('div');
           media.className = 'part-story-media';
           var stem = ph[0].replace(/^.*\//, '').replace(/\.[a-z]+$/i, '');
           var existing = null;
-          Array.prototype.forEach.call(document.querySelectorAll('main img'), function (im) {
-            if (existing || im.closest('.part-story-media') || im.closest('.part-spotlight')) return;
-            var src = (im.getAttribute('src') || '').replace(/^.*\//, '');
-            if (src.indexOf(stem) === 0) existing = im;
-          });
+          if (!inlineFig) {
+            Array.prototype.forEach.call(document.querySelectorAll('main img'), function (im) {
+              if (existing || im.closest('.part-story-media') || im.closest('.part-spotlight')) return;
+              var src = (im.getAttribute('src') || '').replace(/^.*\//, '');
+              if (src.indexOf(stem) === 0) existing = im;
+            });
+          }
           var inSpotlight = !!document.querySelector('.part-spotlight img[src*="' + stem + '"]');
-          if (existing) {
+          if (inlineFig) {
+            media.appendChild(inlineFig);
+            media.classList.add('part-story-media-moved');
+          } else if (existing) {
             var fig = existing.closest('figure') || existing.closest('a') || existing;
             media.appendChild(fig);
             media.classList.add('part-story-media-moved');
@@ -275,12 +298,9 @@ document.addEventListener('click', function (e) {
           else wrap.classList.add('part-story-nophoto');
           wrap.appendChild(text);
           text.appendChild(node);
-          var sib = next;
-          while (sib && sib.tagName !== 'H3' && sib.tagName !== 'H2') {
-            var after = sib.nextElementSibling;
-            text.appendChild(sib);
-            sib = after;
-          }
+          storyNodes.forEach(function (sn) {
+            if (sn !== inlineFig) text.appendChild(sn);
+          });
           next = sib;
         }
       }

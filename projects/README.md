@@ -110,6 +110,16 @@ Programmed and cut from 12 gauge HRPO steel on the Amada FO 4020NT within a .003
 
 Programmed and cut from 14 gauge galvanized steel on the Amada FOL 3015 AJ 4kW, featuring dual hole patterns, chamfered corners, and laser-etched part identification, held within a .003-inch shop tolerance.
 
+<figure class="photo-tile">
+  <a href="images/galvanized-plate-14ga.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="images/galvanized-plate-14ga-480.webp 480w, images/galvanized-plate-14ga-800.webp 800w" sizes="(max-width: 700px) 100vw, 320px">
+      <img src="images/galvanized-plate-14ga.jpg" alt="14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background" width="1237" height="1600" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Laser-cut plate — 14 ga galvanized steel with Amada AMS 3015 ROS table</em></figcaption>
+</figure>
+
 ### [Slotted Panel in 11 Gauge HRPO](slotted-panel/)
 
 <ul class="part-meta" aria-label="Part specifications">
