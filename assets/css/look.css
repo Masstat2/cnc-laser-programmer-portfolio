@@ -514,7 +514,8 @@ html.search-lock { overflow: hidden; }
 
 /* Even tile heights: a short caption leaves room so every tile in a grid is the same height. Nothing is cut off:
    a longer caption just grows its tile. The number is how many lines of caption room each grid keeps. */
-.photo-tile .photo-caption { min-height: var(--cap-min, 0); }
+.photo-tile:not(.is-wide) .photo-caption { min-height: var(--cap-min, 0); }
+.markdown-body .photo-grid-wide + .photo-grid { margin-top: 14px; }
 @media (min-width: 701px) {
   .markdown-body .photo-grid { --cap-min: calc(5 * 1.45em + 22px); }
 }
