@@ -55,12 +55,11 @@ image:
 <a id="parts"></a>
 ## 🔩 Parts
 
-<div class="photo-grid">
+<div class="photo-grid photo-grid-wide">
 
 <figure class="photo-tile is-wide is-new" data-gallery-group="parts" data-metal="hrpo">
   <a href="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="../projects/images/hrpo-bar-three-quarter-inch-top-dec2-480.webp 480w, ../projects/images/hrpo-bar-three-quarter-inch-top-dec2-800.webp 800w" sizes="(max-width: 600px) 100vw, 952px">
       <img src="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" alt="3/4&quot; HRPO steel plate component with chamfered corners and circular bore" width="1600" height="573" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -75,6 +74,20 @@ image:
   </a>
   <figcaption class="photo-caption"><em>3/4" HRPO steel plate component — side view showing laser-cut edge</em></figcaption>
 </figure>
+
+<figure class="photo-tile is-wide" data-gallery-group="parts" data-metal="hrpo">
+  <a href="../projects/images/part-01.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../projects/images/part-01.webp">
+      <img src="../projects/images/part-01.jpg" alt="Formed channels with laser-cut holes, slots, and notches — 14 ga HRPO" width="1600" height="666" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Formed channels — 14 ga HRPO</em></figcaption>
+</figure>
+
+</div>
+
+<div class="photo-grid">
 
 <figure class="photo-tile is-new" data-gallery-group="parts">
   <a href="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
@@ -164,16 +177,6 @@ image:
     </picture>
   </a>
   <figcaption class="photo-caption"><em>Christmas Ornament with Company Logo</em></figcaption>
-</figure>
-
-<figure class="photo-tile is-wide" data-gallery-group="parts" data-metal="hrpo">
-  <a href="../projects/images/part-01.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="../projects/images/part-01.webp">
-      <img src="../projects/images/part-01.jpg" alt="Formed channels with laser-cut holes, slots, and notches — 14 ga HRPO" width="1600" height="666" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>Formed channels — 14 ga HRPO</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="parts" data-metal="hrpo">
@@ -296,7 +299,7 @@ image:
 <a id="-machines"></a>
 ## 🏭 Machines and Shop
 
-<div class="photo-grid photo-grid-4">
+<div class="photo-grid photo-grid-wide photo-grid-4">
 
 <figure class="photo-tile is-wide is-new" data-gallery-group="machines">
   <a href="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" title="Open the full-size photo">
@@ -317,6 +320,20 @@ image:
   </a>
   <figcaption class="photo-caption"><em>Amada LCG 3015 AJ 6kW cutting enclosure and shuttle pallet</em></figcaption>
 </figure>
+
+<figure class="photo-tile is-wide" data-gallery-group="machines">
+  <a href="../assets/machine-3015-4k.jpg" title="Open the full-size photo">
+    <picture>
+      <source type="image/webp" srcset="../assets/machine-3015-4k.webp">
+      <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser cutting system with automated tower" width="1600" height="688" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption class="photo-caption"><em>Amada FOL 3015 AJ 4kW laser cutting system with automated tower</em></figcaption>
+</figure>
+
+</div>
+
+<div class="photo-grid photo-grid-4">
 
 <figure class="photo-tile is-new" data-gallery-group="shop">
   <a href="../projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
@@ -346,16 +363,6 @@ image:
     </picture>
   </a>
   <figcaption class="photo-caption"><em>Metalworking Solutions — shop exterior sign</em></figcaption>
-</figure>
-
-<figure class="photo-tile is-wide" data-gallery-group="machines">
-  <a href="../assets/machine-3015-4k.jpg" title="Open the full-size photo">
-    <picture>
-      <source type="image/webp" srcset="../assets/machine-3015-4k.webp">
-      <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser cutting system with automated tower" width="1600" height="688" loading="lazy" decoding="async">
-    </picture>
-  </a>
-  <figcaption class="photo-caption"><em>Amada FOL 3015 AJ 4kW laser cutting system with automated tower</em></figcaption>
 </figure>
 
 <figure class="photo-tile" data-gallery-group="machines">
