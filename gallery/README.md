@@ -70,7 +70,6 @@ image:
 <figure class="photo-tile is-wide is-new" data-gallery-group="parts" data-metal="hrpo">
   <a href="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-480.webp 480w, ../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-800.webp 800w" sizes="(max-width: 600px) 100vw, 952px">
       <img src="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg" alt="3/4&quot; HRPO steel plate component — side view showing laser-cut edge" width="1600" height="389" loading="lazy" decoding="async">
     </picture>
   </a>
