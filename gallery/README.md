@@ -570,6 +570,7 @@ image:
     <video muted playsinline preload="none" width="100%" poster="../projects/images/amada-3015-6k-cutting-poster.jpg" aria-label="Amada LCG 3015 AJ 6kW">
       <source src="../projects/images/amada-3015-6k-cutting.mp4" type="video/mp4">
     </video>
+    <span class="gh-video-fallback"><img src="../projects/images/amada-3015-6k-cutting-poster.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting video preview" width="480"><br>▶️ Watch the video (MP4)</span>
   </a>
   <figcaption class="photo-caption"><em>Amada LCG 3015 AJ 6kW laser in operation</em></figcaption>
 </figure>
