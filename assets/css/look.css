@@ -2316,3 +2316,62 @@ body:has(.btn-print) .fx-in.is-in {
 
 /* GitHub strips <video>; keep fallback poster + watch link visible on GitHub only, never on the live site. */
 .gh-video-fallback { display: none; }
+
+/* Charcoal display tiles for cut-out part photos (Dec 29), in light and dark mode.
+   The photos' own background fades from #1b1e23 at the top to #14171c at the bottom.
+   cold-rolled-slotted-plates-quarter-inch-dec2-a is included ahead of its cut-out swap.
+   Shadows and radius add no size, so the layout stays unchanged. The lightbox is outside .markdown-body. */
+.markdown-body :is(a, .loupe-host, .part-story-media, .metal-swatch):has(:is(
+  img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-b"],
+  img[src*="galvanized-plate-holes-14ga-dec2"],
+  img[src*="hrpo-bar-three-quarter-inch-edge-dec2"],
+  img[src*="hrpo-bar-three-quarter-inch-top-dec2"],
+  img[src*="part-04"],
+  img[src*="stainless-304-washer-eighth-inch-dec2"],
+  img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-a"]
+)),
+.markdown-body img:is(
+  img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-b"],
+  img[src*="galvanized-plate-holes-14ga-dec2"],
+  img[src*="hrpo-bar-three-quarter-inch-edge-dec2"],
+  img[src*="hrpo-bar-three-quarter-inch-top-dec2"],
+  img[src*="part-04"],
+  img[src*="stainless-304-washer-eighth-inch-dec2"],
+  img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-a"]
+) {
+  background: #171a1f linear-gradient(180deg, #1b1e23 0%, #14171c 100%);
+}
+.markdown-body figure.photo-tile:has(:is(
+  img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-b"],
+  img[src*="galvanized-plate-holes-14ga-dec2"],
+  img[src*="hrpo-bar-three-quarter-inch-edge-dec2"],
+  img[src*="hrpo-bar-three-quarter-inch-top-dec2"],
+  img[src*="part-04"],
+  img[src*="stainless-304-washer-eighth-inch-dec2"],
+  img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-a"]
+)) > :is(a, .loupe-host) {
+  border-radius: 7px 7px 0 0;
+  background: #171a1f linear-gradient(180deg, #1b1e23 0%, #14171c 100%);
+}
+.markdown-body figure.photo-tile a:has(:is(
+  img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-b"],
+  img[src*="galvanized-plate-holes-14ga-dec2"],
+  img[src*="hrpo-bar-three-quarter-inch-edge-dec2"],
+  img[src*="hrpo-bar-three-quarter-inch-top-dec2"],
+  img[src*="part-04"],
+  img[src*="stainless-304-washer-eighth-inch-dec2"],
+  img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-a"]
+)) {
+  border-bottom-color: #343b44;
+}
+.markdown-body img:is(
+  img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-b"],
+  img[src*="galvanized-plate-holes-14ga-dec2"],
+  img[src*="hrpo-bar-three-quarter-inch-edge-dec2"],
+  img[src*="hrpo-bar-three-quarter-inch-top-dec2"],
+  img[src*="part-04"],
+  img[src*="stainless-304-washer-eighth-inch-dec2"],
+  img[src*="cold-rolled-slotted-plates-quarter-inch-dec2-a"]
+) {
+  border-radius: 7px 7px 0 0;
+}
