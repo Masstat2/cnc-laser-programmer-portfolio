@@ -31,7 +31,7 @@
 <p class="proof-strip">.003" Shop Tolerance · Usually 22–10 Gauge Sheet · 1/8"–1 1/4" Plate · Amada 3015 &amp; 4020 Systems · 3+ Years CNC Experience</p>
 
 <p align="center">
-  <a class="btn-resume" href="resume/Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
+  <a class="btn-resume" href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
 </p>
 
 <div align="center" class="home-nav" id="home-menu-list">
@@ -111,7 +111,7 @@ Three representative parts I programmed and cut in production. Additional parts 
   <a href="projects/images/slotted-panel.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/slotted-panel-800.webp 800w, projects/images/slotted-panel.webp 997w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="997" height="1600" loading="lazy" decoding="async">
+      <img src="projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="997" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><em><a href="projects/slotted-panel/">Slotted Panel — 11 Gauge HRPO Steel</a></em>
@@ -130,7 +130,7 @@ Three representative parts I programmed and cut in production. Additional parts 
   <a href="projects/images/into-the-storm-ornament.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/into-the-storm-ornament-800.webp 800w, projects/images/into-the-storm-ornament.webp 1075w" sizes="(max-width: 600px) 50vw, 320px">
-      <img src="projects/images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="1075" height="1440" loading="lazy" decoding="async">
+      <img src="projects/images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="1075" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><em><a href="projects/christmas-ornament/">Custom Company-Logo Ornament — 3/16" Stainless Steel</a></em>
@@ -149,7 +149,7 @@ Three representative parts I programmed and cut in production. Additional parts 
   <a href="projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/slider-door-latch-12ga-800.webp">
-      <img src="projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="1448" height="1600" loading="lazy" decoding="async">
+      <img src="projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="1448" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><em><a href="projects/#spin-a-part-3d">Slider Door Latch — 12 Gauge HRPO Steel</a></em>
@@ -176,7 +176,7 @@ Three representative parts I programmed and cut in production. Additional parts 
   <a href="projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/drawing-hinge-guard-dec9-800.webp">
-      <img src="projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" height="1600" loading="lazy" decoding="async">
+      <img src="projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><strong>The Drawing</strong><br><em>Every production run begins with the engineering print, lining up the nest with the print or forming plan.</em></figcaption>
@@ -186,7 +186,7 @@ Three representative parts I programmed and cut in production. Additional parts 
   <a href="projects/images/nest-printout.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/nest-printout-800.webp">
-      <img src="projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="1600" height="1236" loading="lazy" decoding="async">
+      <img src="projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="1600" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><strong>The Nest</strong><br><em>Production nest layout on a 42.5 × 120 inch sheet, arranged to maximize material utilization and cut stability.</em></figcaption>
@@ -196,7 +196,7 @@ Three representative parts I programmed and cut in production. Additional parts 
   <a href="projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/amada-4020-laser-head-800.webp">
-      <img src="projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" height="1600" loading="lazy" decoding="async">
+      <img src="projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><strong>The Cut</strong><br><em>Amada LASMAC cutting head executing a programmed toolpath on the Amada FO 4020NT.</em></figcaption>
@@ -206,7 +206,7 @@ Three representative parts I programmed and cut in production. Additional parts 
   <a href="projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/skeleton-12ga-hrpo-800.webp">
-      <img src="projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" height="1054" loading="lazy" decoding="async">
+      <img src="projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><strong>The Skeleton</strong><br><em>Remaining 12 gauge HRPO sheet skeleton following a completed nested production run.</em></figcaption>
@@ -216,7 +216,7 @@ Three representative parts I programmed and cut in production. Additional parts 
   <a href="projects/images/amada-as-lul-3015-table-clearing.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/amada-as-lul-3015-table-clearing-480.webp 480w, projects/images/amada-as-lul-3015-table-clearing-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
-      <img src="projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="1200" height="1600" loading="lazy" decoding="async">
+      <img src="projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="1200" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><strong>The Tower</strong><br><em>Amada AS LUL 3015 automated load/unload tower staged for continuous sheet cycling.</em></figcaption>
@@ -226,7 +226,7 @@ Three representative parts I programmed and cut in production. Additional parts 
   <a href="projects/images/caliper-and-tape-check-dec9.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/caliper-and-tape-check-dec9-800.webp">
-      <img src="projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" height="1136" loading="lazy" decoding="async">
+      <img src="projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><strong>The Check</strong><br><em>Checking parts with an SPI digital caliper and a tape measure to verify tolerance compliance.</em></figcaption>
@@ -236,7 +236,7 @@ Three representative parts I programmed and cut in production. Additional parts 
   <a href="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
-      <img src="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" height="1600" loading="lazy" decoding="async">
+      <img src="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><strong>Ready to Ship</strong><br><em>Completed sheet metal components inspected, wrapped, and palletized for shipment.</em></figcaption>
@@ -246,7 +246,7 @@ Three representative parts I programmed and cut in production. Additional parts 
   <a href="projects/images/galvanized-part-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/galvanized-part-14ga-dec2-480.webp 480w, projects/images/galvanized-part-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
-      <img src="projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="1452" height="1600" loading="lazy" decoding="async">
+      <img src="projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="1452" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><strong>Finished Part</strong><br><em>Laser-cut 14 gauge galvanized component with twin circular cutouts resting on the shuttle table.</em></figcaption>
@@ -299,7 +299,7 @@ At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I handle CN
   <a href="projects/images/mws-shop-sign-front-dec3.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/mws-shop-sign-front-dec3-480.webp 480w, projects/images/mws-shop-sign-front-dec3-800.webp 800w" sizes="(max-width: 600px) 80vw, 300px">
-      <img src="projects/images/mws-shop-sign-front-dec3.jpg" alt="The Metalworking Solutions sign on the front of the shop where I work." width="1333" height="1600" loading="lazy" decoding="async">
+      <img src="projects/images/mws-shop-sign-front-dec3.jpg" alt="The Metalworking Solutions sign on the front of the shop where I work." width="1333" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><em>The Metalworking Solutions sign on the front of the shop where I work.</em></figcaption>
@@ -322,7 +322,7 @@ With 3+ years of CNC experience, I bring a practical, floor-tested approach to p
   <a href="projects/images/amada-fo-4020nt-full-machine.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="projects/images/amada-fo-4020nt-full-machine-480.webp 480w, projects/images/amada-fo-4020nt-full-machine-800.webp 800w" sizes="(max-width: 600px) 100vw, 600px">
-      <img src="projects/images/amada-fo-4020nt-full-machine.jpg" alt="Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left" width="1600" height="1200" loading="lazy" decoding="async">
+      <img src="projects/images/amada-fo-4020nt-full-machine.jpg" alt="Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left" width="1600" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption">
@@ -334,7 +334,7 @@ With 3+ years of CNC experience, I bring a practical, floor-tested approach to p
   <a href="assets/tower-as-lul.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="assets/tower-as-lul-800.webp">
-      <img src="assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 automated load/unload tower" width="1600" height="1200" loading="lazy" decoding="async">
+      <img src="assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 automated load/unload tower" width="1600" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption">
@@ -576,7 +576,7 @@ More about my work and education is on my [Resume](./resume/).
 - [📋 Code Reference (general)](./resources/GCODE_CHEAT_SHEET.md) — a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual)
 - [📸 Photo Gallery](./gallery/) — every part and machine photo in one place
 - [🏭 Machines I Run](./machines/) — the Amada lasers and automation I run, with photos
-- [📄 Resume](./resume/) — my resume on one page · [PDF](./resume/Jason_Vines_Resume.pdf)
+- [📄 Resume](./resume/) — my resume on one page · [PDF](https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf)
 - [⚙️ How a Laser Job Runs](./how-it-works/) — a simple walk-through of a laser job: the drawing, the nest, the cut, the skeleton, the tower, the check, and ready to ship
 
 <p align="center">
