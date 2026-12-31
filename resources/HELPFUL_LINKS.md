@@ -146,6 +146,7 @@ These are free articles and charts from other sources, shared here as links.
 | [304 vs 316 Stainless Steel](https://westcoastaluminumstainless.com/resources/304-vs-316-stainless-steel/) | West Coast Aluminum & Stainless | Explains in plain terms how 304 stainless is different from 316 stainless. |
 | [What is HRPO Steel?](https://www.steelwarehouse.com/hrpo-steel/) | Steel Warehouse | Explains what hot rolled, pickled and oiled (HRPO) steel is and why it has a clean surface. |
 | [Micro-joints in Laser Cutting](https://lapas.io/blog/micro-joints-laser-cutting/) | Lapas | Explains the tiny tabs that keep cut parts from falling out of the sheet, and how big to make them. |
+| [Nitrogen vs. Oxygen in Laser Cutting Stainless](https://www.actionstainless.com/nitrogen-vs-oxygen-in-laser-cutting-stainless-edge-color-dross-and-post-process-time) | Action Stainless | A plain comparison for stainless steel: nitrogen gives a shiny, clean edge, while oxygen leaves a dark edge and more stuck-on slag (dross) to clean off. |
 
 <p class="sheet-ref">On this site: <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/GCODE_CHEAT_SHEET.html">Code Reference (general)</a>, a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual).</p>
 
