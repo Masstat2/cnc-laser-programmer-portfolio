@@ -65,7 +65,7 @@ image:
     <div class="machine-photo">
     <a href="../assets/machine-3015-4k.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../assets/machine-3015-4k-930.webp 930w, ../assets/machine-3015-4k-480.webp 480w, ../assets/machine-3015-4k-800.webp 800w, ../assets/machine-3015-4k.webp 1600w" sizes="(max-width: 700px) 100vw, 340px">
+        <source type="image/webp" srcset="../assets/machine-3015-4k-930.webp 930w, ../assets/machine-3015-4k-480.webp 480w, ../assets/machine-3015-4k-800.webp 800w, ../assets/machine-3015-4k.webp 1600w" sizes="(max-width: 600px) calc(100vw - 56px), (max-width: 661px) calc(100vw - 76px), (max-width: 700px) calc(50vw - 59px), (max-width: 1000px) calc(44.5vw - 56px), 390px">
         <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser cutting system with automated tower" width="1600" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -75,7 +75,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/fol-3015-aj-4kw.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/fol-3015-aj-4kw-930.webp 930w, ../projects/images/fol-3015-aj-4kw-480.webp 480w, ../projects/images/fol-3015-aj-4kw-800.webp 800w" sizes="(max-width: 700px) 100vw, 340px">
+        <source type="image/webp" srcset="../projects/images/fol-3015-aj-4kw-930.webp 930w, ../projects/images/fol-3015-aj-4kw-480.webp 480w, ../projects/images/fol-3015-aj-4kw-800.webp 800w" sizes="(max-width: 600px) calc(100vw - 56px), (max-width: 661px) calc(100vw - 76px), (max-width: 700px) calc(50vw - 59px), (max-width: 1000px) calc(44.5vw - 56px), 390px">
         <img src="../projects/images/fol-3015-aj-4kw.jpg" alt="Amada FOL 3015 AJ 4kW laser cutter in the shop, with its red automation tower behind it" width="1330" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -91,7 +91,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/amada-lcg-3015aj-6kw-full-machine.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-full-machine-930.webp 930w, ../projects/images/amada-lcg-3015aj-6kw-full-machine-480.webp 480w, ../projects/images/amada-lcg-3015aj-6kw-full-machine-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-full-machine-930.webp 930w, ../projects/images/amada-lcg-3015aj-6kw-full-machine-480.webp 480w, ../projects/images/amada-lcg-3015aj-6kw-full-machine-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(37.3vw - 48px), 326px">
         <img src="../projects/images/amada-lcg-3015aj-6kw-full-machine.jpg" alt="Full view of the gray Amada LCG 3015 AJ 6kW laser cutter in the shop, with its operator console in front" width="1600" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -107,7 +107,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/lcg-3015-aj-console.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/lcg-3015-aj-console-930.webp 930w, ../projects/images/lcg-3015-aj-console-480.webp 480w, ../projects/images/lcg-3015-aj-console-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/lcg-3015-aj-console-930.webp 930w, ../projects/images/lcg-3015-aj-console-480.webp 480w, ../projects/images/lcg-3015-aj-console-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(21.1vw - 31px), 180px">
         <img src="../projects/images/lcg-3015-aj-console.jpg" alt="Amada AMNC 3i control panel and touch screen on the Amada 3015 6kW laser, with screen details blurred" width="1298" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -117,7 +117,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/x-direction-conveyor.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/x-direction-conveyor-930.webp 930w, ../projects/images/x-direction-conveyor-480.webp 480w, ../projects/images/x-direction-conveyor-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/x-direction-conveyor-930.webp 930w, ../projects/images/x-direction-conveyor-480.webp 480w, ../projects/images/x-direction-conveyor-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(17vw - 25px), 145px">
         <img src="../projects/images/x-direction-conveyor.jpg" alt="Amada X-direction conveyor dropping scrap and small parts into a bin beside the machine" width="1048" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -168,7 +168,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/amada-fo-4020nt-full-machine.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/amada-fo-4020nt-full-machine-930.webp 930w, ../projects/images/amada-fo-4020nt-full-machine-480.webp 480w, ../projects/images/amada-fo-4020nt-full-machine-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/amada-fo-4020nt-full-machine-930.webp 930w, ../projects/images/amada-fo-4020nt-full-machine-480.webp 480w, ../projects/images/amada-fo-4020nt-full-machine-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(33vw - 42px), 288px">
         <img src="../projects/images/amada-fo-4020nt-full-machine.jpg" alt="Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left" width="1600" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -178,7 +178,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/amada-4020-laser-head-930.webp 930w, ../projects/images/amada-4020-laser-head-480.webp 480w, ../projects/images/amada-4020-laser-head-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/amada-4020-laser-head-930.webp 930w, ../projects/images/amada-4020-laser-head-480.webp 480w, ../projects/images/amada-4020-laser-head-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(19.1vw - 26px), 166px">
         <img src="../projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -188,7 +188,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/amada-4020-operator-console.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/amada-4020-operator-console-930.webp 930w, ../projects/images/amada-4020-operator-console-480.webp 480w, ../projects/images/amada-4020-operator-console-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/amada-4020-operator-console-930.webp 930w, ../projects/images/amada-4020-operator-console-480.webp 480w, ../projects/images/amada-4020-operator-console-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(18vw - 24px), 156px">
         <img src="../projects/images/amada-4020-operator-console.jpg" alt="Amada operator console on the FO 4020NT, with its touch screen, control buttons, and keyboard" width="1160" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -198,7 +198,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/amada-4020-output-side.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/amada-4020-output-side-930.webp 930w, ../projects/images/amada-4020-output-side-480.webp 480w, ../projects/images/amada-4020-output-side-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/amada-4020-output-side-930.webp 930w, ../projects/images/amada-4020-output-side-480.webp 480w, ../projects/images/amada-4020-output-side-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(17.2vw - 23px), 149px">
         <img src="../projects/images/amada-4020-output-side.jpg" alt="Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table" width="1253" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -208,7 +208,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/fo-4020nt-nozzle.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/fo-4020nt-nozzle-930.webp 930w, ../projects/images/fo-4020nt-nozzle-480.webp 480w, ../projects/images/fo-4020nt-nozzle-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/fo-4020nt-nozzle-930.webp 930w, ../projects/images/fo-4020nt-nozzle-480.webp 480w, ../projects/images/fo-4020nt-nozzle-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(18.2vw - 25px), 158px">
         <img src="../projects/images/fo-4020nt-nozzle.jpg" alt="Close-up of a cutting nozzle for the Amada FO 4020NT laser, sitting on a steel workbench" width="1325" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -218,7 +218,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/fo-4020nt-ros-table.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/fo-4020nt-ros-table-930.webp 930w, ../projects/images/fo-4020nt-ros-table-480.webp 480w, ../projects/images/fo-4020nt-ros-table-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/fo-4020nt-ros-table-930.webp 930w, ../projects/images/fo-4020nt-ros-table-480.webp 480w, ../projects/images/fo-4020nt-ros-table-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(34.6vw - 43px), 303px">
         <img src="../projects/images/fo-4020nt-ros-table.jpg" alt="ROS table on the Amada FO 4020NT, with a fresh metal sheet resting on the slats" width="1600" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -234,7 +234,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/ams-4020-cl.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/ams-4020-cl-930.webp 930w, ../projects/images/ams-4020-cl-480.webp 480w, ../projects/images/ams-4020-cl-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/ams-4020-cl-930.webp 930w, ../projects/images/ams-4020-cl-480.webp 480w, ../projects/images/ams-4020-cl-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 600px) calc(50vw - 33px), (max-width: 661px) calc(50vw - 43px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(30vw - 47px), 254px">
         <img src="../projects/images/ams-4020-cl.jpg" alt="Amada AMS 4020 CL automation with a fresh sheet on the load table." width="1600" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -244,7 +244,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/ams-4020-cl-ros-table.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/ams-4020-cl-ros-table-930.webp 930w, ../projects/images/ams-4020-cl-ros-table-480.webp 480w, ../projects/images/ams-4020-cl-ros-table-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/ams-4020-cl-ros-table-930.webp 930w, ../projects/images/ams-4020-cl-ros-table-480.webp 480w, ../projects/images/ams-4020-cl-ros-table-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 600px) calc(50vw - 33px), (max-width: 661px) calc(50vw - 43px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(30vw - 47px), 254px">
         <img src="../projects/images/ams-4020-cl-ros-table.jpg" alt="Amada AMS 4020 CL automation with its ROS table." width="1600" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -260,7 +260,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/ensis-3015-aj.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/ensis-3015-aj-930.webp 930w, ../projects/images/ensis-3015-aj-480.webp 480w, ../projects/images/ensis-3015-aj-800.webp 800w" sizes="(max-width: 700px) 100vw, 340px">
+        <source type="image/webp" srcset="../projects/images/ensis-3015-aj-930.webp 930w, ../projects/images/ensis-3015-aj-480.webp 480w, ../projects/images/ensis-3015-aj-800.webp 800w" sizes="(max-width: 600px) calc(100vw - 56px), (max-width: 661px) calc(100vw - 76px), (max-width: 700px) calc(50vw - 59px), (max-width: 1000px) calc(52vw - 60px), 460px">
         <img src="../projects/images/ensis-3015-aj.jpg" alt="Gray Amada ENSIS 3015 AJ laser cutting machine in the shop, with an FL 15000 badge on its side panel" width="1250" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -279,7 +279,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/lc-3015-f1-nt.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/lc-3015-f1-nt-930.webp 930w, ../projects/images/lc-3015-f1-nt-480.webp 480w, ../projects/images/lc-3015-f1-nt-800.webp 800w" sizes="(max-width: 700px) 100vw, 340px">
+        <source type="image/webp" srcset="../projects/images/lc-3015-f1-nt-930.webp 930w, ../projects/images/lc-3015-f1-nt-480.webp 480w, ../projects/images/lc-3015-f1-nt-800.webp 800w" sizes="(max-width: 600px) calc(100vw - 56px), (max-width: 661px) calc(100vw - 76px), (max-width: 700px) calc(50vw - 59px), (max-width: 1000px) calc(48vw - 58px), 423px">
         <img src="../projects/images/lc-3015-f1-nt.jpg" alt="Amada LC 3015 F1 NT laser cutter with its load/unload tower." width="1200" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -309,7 +309,7 @@ image:
     <div class="machine-photo">
     <a href="../assets/tower-as-lul.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../assets/tower-as-lul-930.webp 930w, ../assets/tower-as-lul-480.webp 480w, ../assets/tower-as-lul-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../assets/tower-as-lul-930.webp 930w, ../assets/tower-as-lul-480.webp 480w, ../assets/tower-as-lul-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(36.2vw - 37px), 325px">
         <img src="../assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 automated load/unload tower" width="1600" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -319,7 +319,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/amada-as-lul-3015-table-clearing.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/amada-as-lul-3015-table-clearing-930.webp 930w, ../projects/images/amada-as-lul-3015-table-clearing-480.webp 480w, ../projects/images/amada-as-lul-3015-table-clearing-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/amada-as-lul-3015-table-clearing-930.webp 930w, ../projects/images/amada-as-lul-3015-table-clearing-480.webp 480w, ../projects/images/amada-as-lul-3015-table-clearing-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(20.4vw - 22px), 182px">
         <img src="../projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="1200" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -329,7 +329,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/as-lul-3015-controller.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/as-lul-3015-controller-930.webp 930w, ../projects/images/as-lul-3015-controller-480.webp 480w, ../projects/images/as-lul-3015-controller-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/as-lul-3015-controller-930.webp 930w, ../projects/images/as-lul-3015-controller-480.webp 480w, ../projects/images/as-lul-3015-controller-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(26vw - 28px), 233px">
         <img src="../projects/images/as-lul-3015-controller.jpg" alt="Operator control panel on the Amada AS LUL 3015 load/unload tower, with its screen, keypad and buttons" width="1529" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -339,7 +339,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/as-lul-3015-console.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/as-lul-3015-console-930.webp 930w, ../projects/images/as-lul-3015-console-480.webp 480w, ../projects/images/as-lul-3015-console-800.webp 800w" sizes="(max-width: 600px) 162px, 170px">
+        <source type="image/webp" srcset="../projects/images/as-lul-3015-console-930.webp 930w, ../projects/images/as-lul-3015-console-480.webp 480w, ../projects/images/as-lul-3015-console-800.webp 800w" sizes="(max-width: 301px) calc(100vw - 56px), (max-width: 429px) calc(50vw - 33px), (max-width: 555px) calc(33.3vw - 25px), (max-width: 600px) calc(25vw - 22px), (max-width: 661px) calc(25vw - 27px), (max-width: 700px) calc(25vw - 35px), (max-width: 1000px) calc(17.5vw - 19px), 156px">
         <img src="../projects/images/as-lul-3015-console.jpg" alt="Control terminal for the Amada AS LUL 3015 load/unload tower, with its screen and keyboard" width="1030" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -374,7 +374,7 @@ image:
     <div class="machine-photo">
       <a href="../projects/images/nest-control-screen.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/nest-control-screen-930.webp 930w, ../projects/images/nest-control-screen-480.webp 480w, ../projects/images/nest-control-screen-800.webp 800w" sizes="(max-width: 700px) 100vw, 340px">
+          <source type="image/webp" srcset="../projects/images/nest-control-screen-930.webp 930w, ../projects/images/nest-control-screen-480.webp 480w, ../projects/images/nest-control-screen-800.webp 800w" sizes="(max-width: 600px) calc(100vw - 56px), (max-width: 661px) calc(100vw - 76px), (max-width: 700px) calc(50vw - 59px), (max-width: 1000px) calc(63.5vw - 67px), 568px">
           <img src="../projects/images/nest-control-screen.jpg" alt="CNC laser control screen showing active cutting program and nest layout" width="1600" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -418,7 +418,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/liberty-systems-nitrogen-generator.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/liberty-systems-nitrogen-generator-930.webp 930w, ../projects/images/liberty-systems-nitrogen-generator-480.webp 480w, ../projects/images/liberty-systems-nitrogen-generator-800.webp 800w" sizes="(max-width: 700px) 100vw, 441px">
+        <source type="image/webp" srcset="../projects/images/liberty-systems-nitrogen-generator-930.webp 930w, ../projects/images/liberty-systems-nitrogen-generator-480.webp 480w, ../projects/images/liberty-systems-nitrogen-generator-800.webp 800w" sizes="(max-width: 600px) calc(100vw - 56px), (max-width: 700px) calc(50vw - 59px), (max-width: 1000px) calc(58.5vw - 64px), 521px">
         <img src="../projects/images/liberty-systems-nitrogen-generator.jpg" alt="Tanks and filters for the Liberty Systems nitrogen generator." width="1389" loading="lazy" decoding="async">
       </picture>
     </a>
@@ -448,7 +448,7 @@ image:
     <div class="machine-photo">
     <a href="../projects/images/amada-esd-unit.jpg" title="Open the full-size photo">
       <picture>
-        <source type="image/webp" srcset="../projects/images/amada-esd-unit-930.webp 930w, ../projects/images/amada-esd-unit-480.webp 480w, ../projects/images/amada-esd-unit-800.webp 800w" sizes="(max-width: 700px) 100vw, 441px">
+        <source type="image/webp" srcset="../projects/images/amada-esd-unit-930.webp 930w, ../projects/images/amada-esd-unit-480.webp 480w, ../projects/images/amada-esd-unit-800.webp 800w" sizes="(max-width: 600px) calc(100vw - 56px), (max-width: 700px) calc(50vw - 59px), (max-width: 1000px) calc(54.5vw - 62px), 484px">
         <img src="../projects/images/amada-esd-unit.jpg" alt="Amada ESD (Energy Saving Device) unit in the shop." width="1212" loading="lazy" decoding="async">
       </picture>
     </a>
