@@ -110,7 +110,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="photo-tile">
   <a href="projects/images/slotted-panel.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/slotted-panel-800.webp 800w, projects/images/slotted-panel.webp 997w" sizes="(max-width: 600px) 50vw, 320px">
+      <source type="image/webp" srcset="projects/images/slotted-panel.webp 997w, projects/images/slotted-panel-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
       <img src="projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="997" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -129,7 +129,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="photo-tile">
   <a href="projects/images/into-the-storm-ornament.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/into-the-storm-ornament-800.webp 800w, projects/images/into-the-storm-ornament.webp 1075w" sizes="(max-width: 600px) 50vw, 320px">
+      <source type="image/webp" srcset="projects/images/into-the-storm-ornament.webp 1075w, projects/images/into-the-storm-ornament-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
       <img src="projects/images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="1075" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -148,7 +148,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="photo-tile">
   <a href="projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/slider-door-latch-12ga-800.webp">
+      <source type="image/webp" srcset="projects/images/slider-door-latch-12ga-930.webp 930w, projects/images/slider-door-latch-12ga-800.webp 800w" sizes="(max-width: 600px) calc(78vw - 24px), (max-width: 700px) calc(78vw - 40px), (max-width: 1000px) calc(33.4vw - 27px), 306px">
       <img src="projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="1448" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -175,7 +175,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="job-strip-item">
   <a href="projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/drawing-hinge-guard-dec9-800.webp">
+      <source type="image/webp" srcset="projects/images/drawing-hinge-guard-dec9-930.webp 930w, projects/images/drawing-hinge-guard-dec9-800.webp 800w" sizes="(max-width: 600px) calc(50vw - 21px), (max-width: 1000px) calc(25vw - 24px), 226px">
       <img src="projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -185,7 +185,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="job-strip-item">
   <a href="projects/images/nest-printout.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/nest-printout-800.webp">
+      <source type="image/webp" srcset="projects/images/nest-printout-930.webp 930w, projects/images/nest-printout-800.webp 800w" sizes="(max-width: 600px) calc(50vw - 21px), (max-width: 1000px) calc(25vw - 24px), 226px">
       <img src="projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="1600" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -195,7 +195,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="job-strip-item">
   <a href="projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/amada-4020-laser-head-800.webp">
+      <source type="image/webp" srcset="projects/images/amada-4020-laser-head-930.webp 930w, projects/images/amada-4020-laser-head-800.webp 800w" sizes="(max-width: 600px) calc(50vw - 21px), (max-width: 1000px) calc(25vw - 24px), 226px">
       <img src="projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -205,7 +205,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="job-strip-item">
   <a href="projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/skeleton-12ga-hrpo-800.webp">
+      <source type="image/webp" srcset="projects/images/skeleton-12ga-hrpo-930.webp 930w, projects/images/skeleton-12ga-hrpo-800.webp 800w" sizes="(max-width: 600px) calc(50vw - 21px), (max-width: 1000px) calc(25vw - 24px), 226px">
       <img src="projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -215,7 +215,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="job-strip-item">
   <a href="projects/images/amada-as-lul-3015-table-clearing.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/amada-as-lul-3015-table-clearing-480.webp 480w, projects/images/amada-as-lul-3015-table-clearing-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
+      <source type="image/webp" srcset="projects/images/amada-as-lul-3015-table-clearing-930.webp 930w, projects/images/amada-as-lul-3015-table-clearing-480.webp 480w, projects/images/amada-as-lul-3015-table-clearing-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
       <img src="projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="1200" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -225,7 +225,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="job-strip-item">
   <a href="projects/images/caliper-and-tape-check-dec9.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/caliper-and-tape-check-dec9-800.webp">
+      <source type="image/webp" srcset="projects/images/caliper-and-tape-check-dec9-930.webp 930w, projects/images/caliper-and-tape-check-dec9-800.webp 800w" sizes="(max-width: 600px) calc(50vw - 21px), (max-width: 1000px) calc(25vw - 24px), 226px">
       <img src="projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -235,7 +235,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="job-strip-item">
   <a href="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
+      <source type="image/webp" srcset="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-930.webp 930w, projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
       <img src="projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -245,7 +245,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="job-strip-item">
   <a href="projects/images/galvanized-part-14ga-dec2.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/galvanized-part-14ga-dec2-480.webp 480w, projects/images/galvanized-part-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
+      <source type="image/webp" srcset="projects/images/galvanized-part-14ga-dec2-930.webp 930w, projects/images/galvanized-part-14ga-dec2-480.webp 480w, projects/images/galvanized-part-14ga-dec2-800.webp 800w" sizes="(max-width: 600px) 50vw, 25vw">
       <img src="projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="1452" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -298,7 +298,7 @@ At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I handle CN
 <figure class="photo-tile is-new">
   <a href="projects/images/mws-shop-sign-front-dec3.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/mws-shop-sign-front-dec3-480.webp 480w, projects/images/mws-shop-sign-front-dec3-800.webp 800w" sizes="(max-width: 600px) 80vw, 300px">
+      <source type="image/webp" srcset="projects/images/mws-shop-sign-front-dec3-930.webp 930w, projects/images/mws-shop-sign-front-dec3-480.webp 480w, projects/images/mws-shop-sign-front-dec3-800.webp 800w" sizes="(max-width: 600px) 80vw, 300px">
       <img src="projects/images/mws-shop-sign-front-dec3.jpg" alt="The Metalworking Solutions sign on the front of the shop where I work." width="1333" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -321,7 +321,7 @@ With 3+ years of CNC experience, I bring a practical, floor-tested approach to p
 <figure class="photo-tile" style="flex-grow: 2.326">
   <a href="projects/images/amada-fo-4020nt-full-machine.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/amada-fo-4020nt-full-machine-480.webp 480w, projects/images/amada-fo-4020nt-full-machine-800.webp 800w" sizes="(max-width: 600px) 100vw, 600px">
+      <source type="image/webp" srcset="projects/images/amada-fo-4020nt-full-machine-930.webp 930w, projects/images/amada-fo-4020nt-full-machine-480.webp 480w, projects/images/amada-fo-4020nt-full-machine-800.webp 800w" sizes="(max-width: 600px) 100vw, 600px">
       <img src="projects/images/amada-fo-4020nt-full-machine.jpg" alt="Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left" width="1600" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -333,7 +333,7 @@ With 3+ years of CNC experience, I bring a practical, floor-tested approach to p
 <figure class="photo-tile" style="flex-grow: 1.333">
   <a href="assets/tower-as-lul.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="assets/tower-as-lul-800.webp">
+      <source type="image/webp" srcset="assets/tower-as-lul-930.webp 930w, assets/tower-as-lul-800.webp 800w" sizes="(max-width: 600px) calc(100vw - 30px), (max-width: 1000px) calc(36.4vw - 24px), 340px">
       <img src="assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 automated load/unload tower" width="1600" loading="lazy" decoding="async">
     </picture>
   </a>
