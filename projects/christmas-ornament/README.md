@@ -24,7 +24,7 @@ image:
   <a href="../images/into-the-storm-ornament.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../images/into-the-storm-ornament-800.webp 800w, ../images/into-the-storm-ornament.webp 1075w" sizes="(max-width: 600px) 100vw, 520px">
-      <img src="../images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="1075" height="1440" style="height: auto; aspect-ratio: auto;">
+      <img src="../images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="1075" style="height: auto; aspect-ratio: auto;">
     </picture>
   </a>
   <figcaption class="photo-caption"><em>Christmas Ornament with Company Logo</em></figcaption>
