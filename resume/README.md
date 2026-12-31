@@ -14,14 +14,14 @@ permalink: /resume/
 <p align="center">Full professional background for Jason Vines, CNC Laser Programmer &amp; Operator at Metalworking Solutions, with 3+ years of hands-on CNC programming, setup, and production experience. A formatted PDF copy is available for download below.</p>
 
 <p align="center">
-  <a class="btn-resume" href="Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
+  <a class="btn-resume" href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
 </p>
 
 <figure class="resume-banner">
   <a href="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-800.webp 800w, ../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px">
-      <img src="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting system with automated tower on the shop floor" width="1600" height="720" loading="eager" decoding="async">
+      <img src="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting system with automated tower on the shop floor" width="1600" loading="eager" decoding="async">
     </picture>
   </a>
   <figcaption>Amada LCG 3015 AJ 6kW laser cutting system with automated tower</figcaption>
@@ -198,7 +198,7 @@ permalink: /resume/
 </div>
 
 <p align="center">
-  <a class="btn-resume" href="Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
+  <a class="btn-resume" href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
 </p>
 
 <p align="center">
