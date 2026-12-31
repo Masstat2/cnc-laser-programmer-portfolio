@@ -1093,7 +1093,7 @@ html[data-theme="light"] .theme-toggle-moon {
 
 .markdown-body .equip-row .photo-tile img {
   height: auto;
-  aspect-ratio: auto;
+  aspect-ratio: var(--reserved-image-ratio, auto);
 }
 
 @media (max-width: 600px) {
@@ -1127,7 +1127,7 @@ html[data-theme="light"] .theme-toggle-moon {
 
 .markdown-body .machine-card .machine-photos.machine-photos-natural img {
   height: auto;
-  aspect-ratio: auto;
+  aspect-ratio: var(--reserved-image-ratio, auto);
 }
 
 /* ---------- Stock photos (always labeled, never zoomable) ---------- */
@@ -1569,7 +1569,7 @@ html[data-theme="light"].fx-bg {
   display: block;
   width: 100%;
   height: 100%;
-  aspect-ratio: auto;
+  aspect-ratio: var(--reserved-image-ratio, auto);
   object-fit: cover;
   vertical-align: middle;
 }
@@ -1763,11 +1763,11 @@ html[data-theme="light"].fx-bg {
     grid-column: 1 / -1;
   }
   .markdown-body .job-strip .job-strip-item img {
-    aspect-ratio: auto;
+    aspect-ratio: var(--reserved-image-ratio, auto);
   }
   .markdown-body .job-strip .job-strip-item:first-child img {
     width: 100%;
-    aspect-ratio: auto;
+    aspect-ratio: var(--reserved-image-ratio, auto);
     object-fit: contain;
   }
   .markdown-body .job-strip .job-strip-item a {
