@@ -1620,6 +1620,9 @@ html[data-theme="light"].fx-bg {
   width: 100%;
   height: auto;
 }
+.markdown-body .laser-line-wrap img.laser-line-drawing {
+  aspect-ratio: 400 / 240;
+}
 .laser-line-wrap .photo-caption,
 .laser-line-caption {
   margin: 0.35rem 0 0;
