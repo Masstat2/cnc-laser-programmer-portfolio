@@ -23,13 +23,13 @@ image:
 <div class="ba-slider" role="group" aria-label="Slotted Panel in 11 Gauge HRPO">
   <div class="ba-slider-after">
     <picture>
-      <source type="image/webp" srcset="../images/slotted-panel-800.webp 800w, ../images/slotted-panel.webp 997w" sizes="(max-width: 600px) 100vw, 520px">
+      <source type="image/webp" srcset="../images/slotted-panel.webp 997w, ../images/slotted-panel-800.webp 800w" sizes="(max-width: 600px) 100vw, 520px">
       <img src="../images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="997">
     </picture>
   </div>
   <div class="ba-slider-before">
     <picture>
-      <source type="image/webp" srcset="../images/slotted-panel-on-sheet-800.webp 800w, ../images/slotted-panel-on-sheet.webp 1517w" sizes="(max-width: 600px) 100vw, 520px">
+      <source type="image/webp" srcset="../images/slotted-panel-on-sheet-930.webp 930w, ../images/slotted-panel-on-sheet-800.webp 800w, ../images/slotted-panel-on-sheet.webp 1517w" sizes="(max-width: 600px) 100vw, 520px">
       <img src="../images/slotted-panel-on-sheet.jpg" alt="The HRPO part still in the sheet on the laser, before the slot knockouts are removed" width="1517">
     </picture>
   </div>
@@ -44,7 +44,7 @@ image:
 <figure class="photo-tile" style="max-width: 520px; margin: 0 auto 1.5rem;">
   <a href="../images/slotted-panel-engraving.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="../images/slotted-panel-engraving-800.webp 800w, ../images/slotted-panel-engraving.webp 1536w" sizes="(max-width: 600px) 100vw, 520px">
+      <source type="image/webp" srcset="../images/slotted-panel-engraving-930.webp 930w, ../images/slotted-panel-engraving-800.webp 800w, ../images/slotted-panel-engraving.webp 1536w" sizes="(max-width: 600px) 100vw, 520px">
       <img src="../images/slotted-panel-engraving.jpg" alt="Close-up of the laser-engraved part number" width="1536" loading="lazy" decoding="async">
     </picture>
   </a>

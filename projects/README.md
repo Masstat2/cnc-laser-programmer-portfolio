@@ -32,7 +32,7 @@ image:
 
 <section class="part-spotlight" aria-labelledby="part-spotlight-title">
 <div class="part-spotlight-stage">
-<a href="images/slider-door-latch-12ga.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/slider-door-latch-12ga-480.webp 480w, images/slider-door-latch-12ga-800.webp 800w" sizes="(max-width: 700px) 80vw, 420px"><img src="images/slider-door-latch-12ga.jpg" alt="Slider door latch cut from 12 gauge HRPO steel" width="1448" decoding="async"></picture></a>
+<a href="images/slider-door-latch-12ga.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/slider-door-latch-12ga-930.webp 930w, images/slider-door-latch-12ga-480.webp 480w, images/slider-door-latch-12ga-800.webp 800w" sizes="(max-width: 700px) 80vw, 420px"><img src="images/slider-door-latch-12ga.jpg" alt="Slider door latch cut from 12 gauge HRPO steel" width="1448" decoding="async"></picture></a>
 </div>
 <div class="part-spotlight-info">
 <h2 id="part-spotlight-title">🔦 12 gauge HRPO slider door latch</h2>
@@ -122,7 +122,7 @@ Programmed and cut from 14 gauge galvanized steel on the Amada FOL 3015 AJ 4kW, 
 <figure class="photo-tile">
   <a href="images/galvanized-plate-14ga.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="images/galvanized-plate-14ga-480.webp 480w, images/galvanized-plate-14ga-800.webp 800w" sizes="(max-width: 700px) 100vw, 320px">
+      <source type="image/webp" srcset="images/galvanized-plate-14ga-930.webp 930w, images/galvanized-plate-14ga-480.webp 480w, images/galvanized-plate-14ga-800.webp 800w" sizes="(max-width: 700px) 100vw, 320px">
       <img src="images/galvanized-plate-14ga.jpg" alt="14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background" width="1237" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -184,7 +184,7 @@ Precision slotted panel programmed and laser cut from 11 gauge HRPO (hot-rolled,
 **Outcome:** Every slot maintained clean edge quality and uniform dimensional consistency from row to row, held within our .003-inch shop tolerance.
 
 <figure class="photo-tile photo-tile-single">
-  <a href="images/slotted-panel.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/slotted-panel-800.webp 800w, images/slotted-panel.webp 997w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="997"></picture></a>
+  <a href="images/slotted-panel.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/slotted-panel.webp 997w, images/slotted-panel-800.webp 800w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="997"></picture></a>
 </figure>
 
 <p align="center">
@@ -207,7 +207,7 @@ Custom company-logo Christmas ornament programmed and cut from 3/16-inch stainle
 **Outcome:** Crisp, uniform lettering paired with a clean bison silhouette and a smooth, display-ready textured finish.
 
 <figure class="photo-tile photo-tile-single">
-  <a href="images/into-the-storm-ornament.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/into-the-storm-ornament-800.webp 800w, images/into-the-storm-ornament.webp 1075w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="1075" loading="lazy" decoding="async"></picture></a>
+  <a href="images/into-the-storm-ornament.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/into-the-storm-ornament.webp 1075w, images/into-the-storm-ornament-800.webp 800w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="1075" loading="lazy" decoding="async"></picture></a>
 </figure>
 
 <p align="center">
@@ -225,7 +225,7 @@ Custom company-logo Christmas ornament programmed and cut from 3/16-inch stainle
 Precision laser-cut flat blanks with holes, slots, and bend notches prepared in 14 gauge HRPO steel prior to forming.
 
 <figure class="photo-tile photo-tile-single">
-  <a href="images/part-01.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-01-800.webp 800w, images/part-01.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-01.jpg" alt="Formed channels with laser-cut holes, slots, and notches — 14 ga HRPO" width="1600" loading="lazy" decoding="async"></picture></a>
+  <a href="images/part-01.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-01-930.webp 930w, images/part-01-800.webp 800w, images/part-01.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-01.jpg" alt="Formed channels with laser-cut holes, slots, and notches — 14 ga HRPO" width="1600" loading="lazy" decoding="async"></picture></a>
 </figure>
 
 <p align="center">
@@ -243,7 +243,7 @@ Precision laser-cut flat blanks with holes, slots, and bend notches prepared in 
 Structural channels cut from 14 gauge HRPO steel with aligned slot and cutout geometry.
 
 <figure class="photo-tile photo-tile-single">
-  <a href="images/part-02.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-02-800.webp 800w, images/part-02.webp 1200w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-02.jpg" alt="Formed channels with laser-cut slots and cutouts — 14 ga HRPO" width="1200" loading="lazy" decoding="async"></picture></a>
+  <a href="images/part-02.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-02-930.webp 930w, images/part-02-800.webp 800w, images/part-02.webp 1200w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-02.jpg" alt="Formed channels with laser-cut slots and cutouts — 14 ga HRPO" width="1200" loading="lazy" decoding="async"></picture></a>
 </figure>
 
 <p align="center">
@@ -261,7 +261,7 @@ Structural channels cut from 14 gauge HRPO steel with aligned slot and cutout ge
 Large-format curved sheet metal panels cut from 14 gauge HRPO steel.
 
 <figure class="photo-tile photo-tile-single">
-  <a href="images/part-03.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-03-800.webp 800w, images/part-03.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-03.jpg" alt="Large curved panels — 14 ga HRPO" width="1600" loading="lazy" decoding="async"></picture></a>
+  <a href="images/part-03.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-03-930.webp 930w, images/part-03-800.webp 800w, images/part-03.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-03.jpg" alt="Large curved panels — 14 ga HRPO" width="1600" loading="lazy" decoding="async"></picture></a>
 </figure>
 
 <p align="center">
@@ -279,7 +279,7 @@ Large-format curved sheet metal panels cut from 14 gauge HRPO steel.
 Custom stainless steel bottle opener featuring a detailed internal animal cutout, cut from 11 gauge stock.
 
 <figure class="photo-tile photo-tile-single">
-  <a href="images/part-04.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-04-800.webp 800w, images/part-04.webp 1031w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-04.jpg" alt="Laser-cut bottle opener — 11 ga stainless steel" width="1031" loading="lazy" decoding="async"></picture></a>
+  <a href="images/part-04.jpg" title="Open the full-size photo"><picture><source type="image/webp" srcset="images/part-04-930.webp 930w, images/part-04-800.webp 800w, images/part-04.webp 1031w" sizes="(max-width: 1000px) 100vw, 952px"><img src="images/part-04.jpg" alt="Laser-cut bottle opener — 11 ga stainless steel" width="1031" loading="lazy" decoding="async"></picture></a>
 </figure>
 
 <p align="center">

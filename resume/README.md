@@ -20,7 +20,7 @@ permalink: /resume/
 <figure class="resume-banner">
   <a href="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-800.webp 800w, ../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px">
+      <source type="image/webp" srcset="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-930.webp 930w, ../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-800.webp 800w, ../projects/images/amada-lcg-3015aj-6kw-panorama-dec2-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 952px">
       <img src="../projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting system with automated tower on the shop floor" width="1600" loading="eager" decoding="async">
     </picture>
   </a>
