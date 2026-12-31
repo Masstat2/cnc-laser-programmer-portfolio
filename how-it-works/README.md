@@ -67,7 +67,7 @@ image:
     <figure class="photo-tile is-new">
       <a href="../projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/drawing-hinge-guard-dec9-930.webp 930w, ../projects/images/drawing-hinge-guard-dec9-480.webp 480w, ../projects/images/drawing-hinge-guard-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
+          <source type="image/webp" srcset="../projects/images/drawing-hinge-guard-dec9-930.webp 930w, ../projects/images/drawing-hinge-guard-dec9-480.webp 480w, ../projects/images/drawing-hinge-guard-dec9-800.webp 800w" sizes="(max-width: 519px) calc(100vw - 102px), 418px">
           <img src="../projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -320,7 +320,7 @@ image:
     <figure class="photo-tile">
       <a href="../assets/machine-3015-4k.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../assets/machine-3015-4k-930.webp 930w, ../assets/machine-3015-4k-800.webp 800w, ../assets/machine-3015-4k.webp 1600w" sizes="(max-width: 600px) 50vw, 320px">
+          <source type="image/webp" srcset="../assets/machine-3015-4k-930.webp 930w, ../assets/machine-3015-4k-800.webp 800w, ../assets/machine-3015-4k.webp 1600w" sizes="(max-width: 600px) calc(62vw - 64px), (max-width: 700px) calc(62vw - 81px), (max-width: 717px) calc(50vw - 71px), (max-width: 1000px) calc(33.3vw - 51px), 283px">
           <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser cutting system with automated tower" width="1600" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -340,7 +340,7 @@ image:
     <figure class="photo-tile is-new">
       <a href="../projects/images/caliper-and-tape-check-dec9.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/caliper-and-tape-check-dec9-930.webp 930w, ../projects/images/caliper-and-tape-check-dec9-480.webp 480w, ../projects/images/caliper-and-tape-check-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
+          <source type="image/webp" srcset="../projects/images/caliper-and-tape-check-dec9-930.webp 930w, ../projects/images/caliper-and-tape-check-dec9-480.webp 480w, ../projects/images/caliper-and-tape-check-dec9-800.webp 800w" sizes="(max-width: 519px) calc(100vw - 102px), 418px">
           <img src="../projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -360,7 +360,7 @@ image:
     <figure class="photo-tile is-new">
       <a href="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-930.webp 930w, ../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, ../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
+          <source type="image/webp" srcset="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-930.webp 930w, ../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, ../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 519px) calc(100vw - 102px), 418px">
           <img src="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" loading="lazy" decoding="async">
         </picture>
       </a>
