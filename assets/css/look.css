@@ -297,7 +297,7 @@ html.search-lock { overflow: hidden; }
 
 /* ---------- 9. Wide photos (Dec 2): bars and panoramas get a full row so they stay readable, tap opens the full photo ---------- */
 .photo-grid > .photo-tile.is-wide { grid-column: 1 / -1; }
-.markdown-body .photo-tile.is-wide img { height: auto; aspect-ratio: auto; }
+.markdown-body .photo-tile.is-wide img { height: auto; aspect-ratio: var(--reserved-image-ratio, auto); }
 
 /* ---------- 10. How a Laser Job Runs strip with 7 steps (Dec 3): wraps and centers the last row, text tiles for steps without a photo ---------- */
 .job-strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
@@ -651,7 +651,7 @@ html.search-lock { overflow: hidden; }
 .markdown-body .machine-card .machine-photos .machine-photo img[src*="machine-3015-4k"],
 .markdown-body .machine-card .machine-photos .machine-photo img[src*="panorama-dec2"],
 .markdown-body .machine-card .machine-photos .machine-photo img[src*="cutting-area-dec2"] {
-  aspect-ratio: auto;
+  aspect-ratio: var(--reserved-image-ratio, auto);
   object-fit: contain;
 }
 
@@ -663,7 +663,7 @@ html.search-lock { overflow: hidden; }
 
 /* G. Single project photo (Projects page): the same card as the other photos, shown whole, centered. */
 .markdown-body figure.photo-tile.photo-tile-single { max-width: 520px; margin: 0 auto 1.5rem; }
-.markdown-body figure.photo-tile.photo-tile-single img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; }
+.markdown-body figure.photo-tile.photo-tile-single img { width: 100%; height: auto; aspect-ratio: var(--reserved-image-ratio, auto); object-fit: contain; }
 
 /* H. Phone swipe row: the wide banner photos (panoramas, long bars) fill the same square frame as the others.
    Tapping one opens the whole photo. On a computer they stay whole at full width. */
@@ -2524,4 +2524,242 @@ body:has(.btn-print) .markdown-body table img[src*="galvanized-knockouts-14ga-de
     grid-template-columns: minmax(0, 1fr);
     gap: 10px;
   }
+}
+
+/* Dec 31: reserve image space on the live site without fixed heights on GitHub. */
+:where(.markdown-body img[src$="/slotted-panel.jpg"][width="997"]:not([height])) { aspect-ratio: auto 997 / 1600; --reserved-image-ratio: auto 997 / 1600; }
+:where(.markdown-body img[src$="/into-the-storm-ornament.jpg"][width="1075"]:not([height])) { aspect-ratio: auto 1075 / 1440; --reserved-image-ratio: auto 1075 / 1440; }
+:where(.markdown-body img[src$="/slider-door-latch-12ga.jpg"][width="1448"]:not([height])) { aspect-ratio: auto 1448 / 1600; --reserved-image-ratio: auto 1448 / 1600; }
+:where(.markdown-body img[src$="/drawing-hinge-guard-dec9.jpg"][width="1482"]:not([height])) { aspect-ratio: auto 1482 / 1600; --reserved-image-ratio: auto 1482 / 1600; }
+:where(.markdown-body img[src$="/nest-printout.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1236; --reserved-image-ratio: auto 1600 / 1236; }
+:where(.markdown-body img[src$="/amada-4020-laser-head.jpg"][width="1231"]:not([height])) { aspect-ratio: auto 1231 / 1600; --reserved-image-ratio: auto 1231 / 1600; }
+:where(.markdown-body img[src$="/skeleton-12ga-hrpo.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1054; --reserved-image-ratio: auto 1600 / 1054; }
+:where(.markdown-body img[src$="/amada-as-lul-3015-table-clearing.jpg"][width="1200"]:not([height])) { aspect-ratio: auto 1200 / 1600; --reserved-image-ratio: auto 1200 / 1600; }
+:where(.markdown-body img[src$="/caliper-and-tape-check-dec9.jpg"][width="1080"]:not([height])) { aspect-ratio: auto 1080 / 1136; --reserved-image-ratio: auto 1080 / 1136; }
+:where(.markdown-body img[src$="/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg"][width="1494"]:not([height])) { aspect-ratio: auto 1494 / 1600; --reserved-image-ratio: auto 1494 / 1600; }
+:where(.markdown-body img[src$="/galvanized-part-14ga-dec2.jpg"][width="1452"]:not([height])) { aspect-ratio: auto 1452 / 1600; --reserved-image-ratio: auto 1452 / 1600; }
+:where(.markdown-body img[src$="/mws-shop-sign-front-dec3.jpg"][width="1333"]:not([height])) { aspect-ratio: auto 1333 / 1600; --reserved-image-ratio: auto 1333 / 1600; }
+:where(.markdown-body img[src$="/amada-fo-4020nt-full-machine.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1200; --reserved-image-ratio: auto 1600 / 1200; }
+:where(.markdown-body img[src$="/tower-as-lul.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1200; --reserved-image-ratio: auto 1600 / 1200; }
+:where(.markdown-body img[src$="/hrpo-bar-three-quarter-inch-top-dec2.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 573; --reserved-image-ratio: auto 1600 / 573; }
+:where(.markdown-body img[src$="/hrpo-bar-three-quarter-inch-edge-dec2.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 389; --reserved-image-ratio: auto 1600 / 389; }
+:where(.markdown-body img[src$="/part-01.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 666; --reserved-image-ratio: auto 1600 / 666; }
+:where(.markdown-body img[src$="/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg"][width="1293"]:not([height])) { aspect-ratio: auto 1293 / 1600; --reserved-image-ratio: auto 1293 / 1600; }
+:where(.markdown-body img[src$="/stainless-304-washer-eighth-inch-dec2.jpg"][width="1536"]:not([height])) { aspect-ratio: auto 1536 / 1440; --reserved-image-ratio: auto 1536 / 1440; }
+:where(.markdown-body img[src$="/stainless-304-washer-sheet-eighth-inch-dec2.jpg"][width="1463"]:not([height])) { aspect-ratio: auto 1463 / 1600; --reserved-image-ratio: auto 1463 / 1600; }
+:where(.markdown-body img[src$="/slotted-panel-on-sheet.jpg"][width="1517"]:not([height])) { aspect-ratio: auto 1517 / 1600; --reserved-image-ratio: auto 1517 / 1600; }
+:where(.markdown-body img[src$="/slotted-panel-engraving.jpg"][width="1536"]:not([height])) { aspect-ratio: auto 1536 / 1240; --reserved-image-ratio: auto 1536 / 1240; }
+:where(.markdown-body img[src$="/part-02.jpg"][width="1200"]:not([height])) { aspect-ratio: auto 1200 / 1600; --reserved-image-ratio: auto 1200 / 1600; }
+:where(.markdown-body img[src$="/part-03.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1200; --reserved-image-ratio: auto 1600 / 1200; }
+:where(.markdown-body img[src$="/part-04.jpg"][width="1031"]:not([height])) { aspect-ratio: auto 1031 / 1600; --reserved-image-ratio: auto 1031 / 1600; }
+:where(.markdown-body img[src$="/galvanized-plate-14ga.jpg"][width="1237"]:not([height])) { aspect-ratio: auto 1237 / 1600; --reserved-image-ratio: auto 1237 / 1600; }
+:where(.markdown-body img[src$="/galvanized-part-in-sheet-14ga-dec2.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1064; --reserved-image-ratio: auto 1600 / 1064; }
+:where(.markdown-body img[src$="/galvanized-knockouts-14ga-dec2.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1200; --reserved-image-ratio: auto 1600 / 1200; }
+:where(.markdown-body img[src$="/galvanized-plate-holes-14ga-dec2.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1227; --reserved-image-ratio: auto 1600 / 1227; }
+:where(.markdown-body img[src$="/galvanized-etch-closeup-14ga-dec2.jpg"][width="1143"]:not([height])) { aspect-ratio: auto 1143 / 1440; --reserved-image-ratio: auto 1143 / 1440; }
+:where(.markdown-body img[src$="/amada-lcg-3015aj-6kw-panorama-dec2.jpg"][width="2400"]:not([height])) { aspect-ratio: auto 2400 / 850; --reserved-image-ratio: auto 2400 / 850; }
+:where(.markdown-body img[src$="/amada-lcg-3015aj-6kw-cutting-area-dec2.jpg"][width="2400"]:not([height])) { aspect-ratio: auto 2400 / 576; --reserved-image-ratio: auto 2400 / 576; }
+:where(.markdown-body img[src$="/machine-3015-4k.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 688; --reserved-image-ratio: auto 1600 / 688; }
+:where(.markdown-body img[src$="/fol-3015-aj-4kw.jpg"][width="1330"]:not([height])) { aspect-ratio: auto 1330 / 1600; --reserved-image-ratio: auto 1330 / 1600; }
+:where(.markdown-body img[src$="/amada-lcg-3015aj-6kw-full-machine.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1186; --reserved-image-ratio: auto 1600 / 1186; }
+:where(.markdown-body img[src$="/lcg-3015-aj-console.jpg"][width="1298"]:not([height])) { aspect-ratio: auto 1298 / 1600; --reserved-image-ratio: auto 1298 / 1600; }
+:where(.markdown-body img[src$="/x-direction-conveyor.jpg"][width="1048"]:not([height])) { aspect-ratio: auto 1048 / 1600; --reserved-image-ratio: auto 1048 / 1600; }
+:where(.markdown-body img[src$="/camfil-dust-collector-lcg-3015-aj.jpg"][width="1076"]:not([height])) { aspect-ratio: auto 1076 / 1600; --reserved-image-ratio: auto 1076 / 1600; }
+:where(.markdown-body img[src$="/ensis-3015-aj.jpg"][width="1250"]:not([height])) { aspect-ratio: auto 1250 / 1600; --reserved-image-ratio: auto 1250 / 1600; }
+:where(.markdown-body img[src$="/lc-3015-f1-nt.jpg"][width="1200"]:not([height])) { aspect-ratio: auto 1200 / 1600; --reserved-image-ratio: auto 1200 / 1600; }
+:where(.markdown-body img[src$="/as-lul-3015-controller.jpg"][width="1529"]:not([height])) { aspect-ratio: auto 1529 / 1600; --reserved-image-ratio: auto 1529 / 1600; }
+:where(.markdown-body img[src$="/as-lul-3015-console.jpg"][width="1030"]:not([height])) { aspect-ratio: auto 1030 / 1600; --reserved-image-ratio: auto 1030 / 1600; }
+:where(.markdown-body img[src$="/amada-4020-operator-console.jpg"][width="1160"]:not([height])) { aspect-ratio: auto 1160 / 1600; --reserved-image-ratio: auto 1160 / 1600; }
+:where(.markdown-body img[src$="/amada-4020-output-side.jpg"][width="1253"]:not([height])) { aspect-ratio: auto 1253 / 1600; --reserved-image-ratio: auto 1253 / 1600; }
+:where(.markdown-body img[src$="/fo-4020nt-nozzle.jpg"][width="1325"]:not([height])) { aspect-ratio: auto 1325 / 1600; --reserved-image-ratio: auto 1325 / 1600; }
+:where(.markdown-body img[src$="/fo-4020nt-ros-table.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1012; --reserved-image-ratio: auto 1600 / 1012; }
+:where(.markdown-body img[src$="/ams-4020-cl.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1595; --reserved-image-ratio: auto 1600 / 1595; }
+:where(.markdown-body img[src$="/ams-4020-cl-ros-table.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1003; --reserved-image-ratio: auto 1600 / 1003; }
+:where(.markdown-body img[src$="/liberty-systems-nitrogen-generator.jpg"][width="1389"]:not([height])) { aspect-ratio: auto 1389 / 1600; --reserved-image-ratio: auto 1389 / 1600; }
+:where(.markdown-body img[src$="/liberty-systems-nitrogen-generator-unit.jpg"][width="1013"]:not([height])) { aspect-ratio: auto 1013 / 1600; --reserved-image-ratio: auto 1013 / 1600; }
+:where(.markdown-body img[src$="/amada-esd-unit.jpg"][width="1212"]:not([height])) { aspect-ratio: auto 1212 / 1600; --reserved-image-ratio: auto 1212 / 1600; }
+:where(.markdown-body img[src$="/nest-control-screen.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 1600 / 1124; --reserved-image-ratio: auto 1600 / 1124; }
+:where(.markdown-body img[src$="/amada-lcg-3015aj-6kw-panorama-dec2.jpg"][width="1600"]:not([height])) { aspect-ratio: auto 2400 / 850; --reserved-image-ratio: auto 2400 / 850; }
+:where(.markdown-body img[src$="/galvanized-strips-16ga.jpg"][width="968"]:not([height])) { aspect-ratio: auto 968 / 1600; --reserved-image-ratio: auto 968 / 1600; }
+:where(.markdown-body img[src$="/nozzle-change-tools.jpg"][width="985"]:not([height])) { aspect-ratio: auto 985 / 1600; --reserved-image-ratio: auto 985 / 1600; }
+
+/* Featured parts: share the photo, title, and case-study rows across all three cards. */
+@media (min-width: 701px) {
+  @supports (grid-template-rows: subgrid) {
+    .markdown-body .photo-grid.featured-parts:not([hidden]) {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-rows: auto auto 1fr;
+      column-gap: 14px;
+      row-gap: 0;
+      align-items: stretch;
+    }
+    .markdown-body .photo-grid.featured-parts:not([hidden]) > .photo-tile {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: subgrid;
+      grid-row: span 3;
+      row-gap: 0;
+    }
+    .markdown-body .photo-grid.featured-parts.featured-parts:has(> .photo-tile) > .photo-tile > .photo-caption {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: subgrid;
+      grid-row: span 2;
+      row-gap: 0;
+    }
+    .markdown-body .featured-parts .photo-caption > em {
+      display: block;
+      align-self: start;
+    }
+  }
+  @supports not (grid-template-rows: subgrid) {
+    .markdown-body .featured-parts .photo-caption > em {
+      display: block;
+      min-height: 3em;
+    }
+  }
+}
+
+/* Lasers: balanced pairs, with photos filling the height of each card. */
+@media screen and (min-width: 701px) {
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: stretch;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: stretch;
+    align-items: stretch;
+    gap: 8px;
+    padding: 0 12px 12px;
+    min-width: 0;
+    align-self: stretch;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card > .machine-name {
+    grid-column: 1 / -1;
+    padding: 12px 4px 2px;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card > .machine-photos {
+    display: contents;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photos > * {
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    grid-column: auto;
+    justify-self: stretch;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card > .machine-text {
+    grid-column: 1 / -1;
+    padding: 2px 4px 0;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photo > a,
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photo > a > picture,
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photos a.video-link {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photos .machine-photo img,
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photos video {
+    width: 100%;
+    height: 100%;
+    flex: 1 1 auto;
+    object-fit: cover;
+  }
+
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fol-3015-aj-4kw {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-rows: auto 1fr 1fr auto auto;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw .machine-photos > * {
+    grid-column: span 2;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(n+4),
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos-natural > * {
+    grid-column: span 3;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fo-4020nt {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: auto 1fr 1fr;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ams-4020-cl {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr 1fr;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ensis-3015-aj,
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lc-3015-f1-nt {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+  }
+
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(n+4) img {
+    aspect-ratio: 16 / 10;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ams-4020-cl .machine-photos img {
+    aspect-ratio: 16 / 10;
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ams-4020-cl .machine-photos > :first-child img {
+    aspect-ratio: 16 / 12;
+  }
+}
+
+@media screen and (min-width: 1100px) {
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fol-3015-aj-4kw { flex: 0 0 calc(44% - 6.16px); }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw { flex: 0 0 calc(56% - 7.84px); }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fo-4020nt { flex: 0 0 calc(64% - 8.96px); }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ams-4020-cl { flex: 0 0 calc(36% - 5.04px); }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ensis-3015-aj { flex: 0 0 calc(50% - 7.00px); }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lc-3015-f1-nt { flex: 0 0 calc(50% - 7.00px); }
+}
+@media screen and (min-width: 701px) and (max-width: 1099px) {
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fol-3015-aj-4kw { flex: 0 0 calc(47% - 6.58px); }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw { flex: 0 0 calc(53% - 7.42px); }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fo-4020nt { flex: 0 0 calc(64% - 8.96px); }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ams-4020-cl { flex: 0 0 calc(36% - 5.04px); }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ensis-3015-aj { flex: 0 0 calc(50% - 7.00px); }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lc-3015-f1-nt { flex: 0 0 calc(50% - 7.00px); }
+}
+
+@media screen and (min-width: 701px) {
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) .machine-photos .machine-photo img[src*="machine-3015-4k"],
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) .machine-photos .machine-photo img[src*="panorama-dec2"],
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) .machine-photos .machine-photo img[src*="cutting-area-dec2"] {
+    width: 100%;
+    height: auto;
+    flex: 0 0 auto;
+    aspect-ratio: var(--reserved-image-ratio, auto);
+    object-fit: contain;
+  }
+}
+
+@media screen and (min-width: 701px) {
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(1) { grid-column: span 5; }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(2) { grid-column: span 3; }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(3) { grid-column: span 4; }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(n+4) { grid-column: span 6; }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos-natural > :first-child { grid-column: span 7; }
+  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos-natural > :last-child { grid-column: span 5; }
+}
+
+/* The ornament's existing inline style must not discard its reserved image space. */
+.markdown-body figure.photo-tile img[src="../images/into-the-storm-ornament.jpg"][width="1075"]:not([height]) {
+  aspect-ratio: var(--reserved-image-ratio, auto) !important;
+}
+
+/* Phones: reserve the same finished header height before the Search button is added. */
+@media screen and (max-width: 700px) {
+  html.menu-js .markdown-body .site-header-bar { min-height: 59px; box-sizing: border-box; }
 }

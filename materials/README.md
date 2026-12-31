@@ -149,11 +149,11 @@ Slider door latch cut from 12 gauge HRPO steel on the Amada FO 4020NT. Also on t
 <div class="photo-grid">
 
 <figure class="photo-tile is-wide">
-  <a href="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg"><img src="../projects/images/hrpo-bar-three-quarter-inch-top-dec2-800.webp" alt="A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser." width="800" height="286" loading="lazy" decoding="async"></a>
+  <a href="../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg"><img src="../projects/images/hrpo-bar-three-quarter-inch-top-dec2-800.webp" srcset="../projects/images/hrpo-bar-three-quarter-inch-top-dec2-480.webp 480w, ../projects/images/hrpo-bar-three-quarter-inch-top-dec2-800.webp 800w, ../projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg 1600w" sizes="(max-width: 1000px) 100vw, 952px" alt="A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser." width="800" height="286" loading="lazy" decoding="async"></a>
 </figure>
 
 <figure class="photo-tile is-wide">
-  <a href="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg"><img src="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-800.webp" alt="Side view of the same 3/4 inch HRPO part, showing the laser-cut edge." width="800" height="194" loading="lazy" decoding="async"></a>
+  <a href="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg"><img src="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-800.webp" srcset="../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-480.webp 480w, ../projects/images/hrpo-bar-three-quarter-inch-edge-dec2-800.webp 800w, ../projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg 1600w" sizes="(max-width: 1000px) 100vw, 952px" alt="Side view of the same 3/4 inch HRPO part, showing the laser-cut edge." width="800" height="194" loading="lazy" decoding="async"></a>
 </figure>
 
 </div>
