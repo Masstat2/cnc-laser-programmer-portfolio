@@ -122,7 +122,7 @@ Programmed and cut from 14 gauge galvanized steel on the Amada FOL 3015 AJ 4kW, 
 <figure class="photo-tile">
   <a href="images/galvanized-plate-14ga.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="images/galvanized-plate-14ga-930.webp 930w, images/galvanized-plate-14ga-480.webp 480w, images/galvanized-plate-14ga-800.webp 800w" sizes="(max-width: 700px) 100vw, 320px">
+      <source type="image/webp" srcset="images/galvanized-plate-14ga-930.webp 930w, images/galvanized-plate-14ga-480.webp 480w, images/galvanized-plate-14ga-800.webp 800w" sizes="(max-width: 477px) calc(100vw - 62px), (max-width: 899px) 416px, (max-width: 1000px) calc(41.7vw - 52px), (max-width: 1023px) 366px, 253px">
       <img src="images/galvanized-plate-14ga.jpg" alt="14 gauge galvanized plate cut on the laser, with the Amada AMS 3015 ROS table in the background" width="1237" loading="lazy" decoding="async">
     </picture>
   </a>

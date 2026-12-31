@@ -2583,6 +2583,30 @@ body:has(.btn-print) .markdown-body table img[src*="galvanized-knockouts-14ga-de
 :where(.markdown-body img[src$="/galvanized-strips-16ga.jpg"][width="968"]:not([height])) { aspect-ratio: auto 968 / 1600; --reserved-image-ratio: auto 968 / 1600; }
 :where(.markdown-body img[src$="/nozzle-change-tools.jpg"][width="985"]:not([height])) { aspect-ratio: auto 985 / 1600; --reserved-image-ratio: auto 985 / 1600; }
 
+/* Materials: reserve photo space on the live site; GitHub uses width-only images. */
+:where(.markdown-body .photo-tile img[src$="/skeleton-12ga-hrpo-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 527; --reserved-image-ratio: auto 800 / 527; }
+:where(.markdown-body .photo-tile img[src$="/slotted-panel-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 1284; --reserved-image-ratio: auto 800 / 1284; }
+:where(.markdown-body .photo-tile img[src$="/slotted-panel-on-sheet-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 844; --reserved-image-ratio: auto 800 / 844; }
+:where(.markdown-body .photo-tile img[src$="/part-01-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 333; --reserved-image-ratio: auto 800 / 333; }
+:where(.markdown-body .photo-tile img[src$="/part-02-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 1067; --reserved-image-ratio: auto 800 / 1067; }
+:where(.markdown-body .photo-tile img[src$="/part-03-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 600; --reserved-image-ratio: auto 800 / 600; }
+:where(.markdown-body .photo-tile img[src$="/slider-door-latch-12ga-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 884; --reserved-image-ratio: auto 800 / 884; }
+:where(.markdown-body .photo-tile img[src$="/hrpo-bar-three-quarter-inch-top-dec2-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 286; --reserved-image-ratio: auto 800 / 286; }
+:where(.markdown-body .photo-tile img[src$="/hrpo-bar-three-quarter-inch-edge-dec2-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 194; --reserved-image-ratio: auto 800 / 194; }
+:where(.markdown-body .photo-tile img[src$="/part-04-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 1242; --reserved-image-ratio: auto 800 / 1242; }
+:where(.markdown-body .photo-tile img[src$="/into-the-storm-ornament-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 1072; --reserved-image-ratio: auto 800 / 1072; }
+:where(.markdown-body .photo-tile img[src$="/stainless-304-washer-eighth-inch-dec2-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 750; --reserved-image-ratio: auto 800 / 750; }
+:where(.markdown-body .photo-tile img[src$="/stainless-304-washer-sheet-eighth-inch-dec2-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 875; --reserved-image-ratio: auto 800 / 875; }
+:where(.markdown-body .photo-tile img[src$="/galvanized-strips-16ga-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 1322; --reserved-image-ratio: auto 800 / 1322; }
+:where(.markdown-body .photo-tile img[src$="/galvanized-plate-14ga-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 1035; --reserved-image-ratio: auto 800 / 1035; }
+:where(.markdown-body .photo-tile img[src$="/galvanized-part-14ga-dec2-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 882; --reserved-image-ratio: auto 800 / 882; }
+:where(.markdown-body .photo-tile img[src$="/galvanized-part-in-sheet-14ga-dec2-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 532; --reserved-image-ratio: auto 800 / 532; }
+:where(.markdown-body .photo-tile img[src$="/galvanized-knockouts-14ga-dec2-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 600; --reserved-image-ratio: auto 800 / 600; }
+:where(.markdown-body .photo-tile img[src$="/galvanized-plate-holes-14ga-dec2-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 614; --reserved-image-ratio: auto 800 / 614; }
+:where(.markdown-body .photo-tile img[src$="/galvanized-etch-closeup-14ga-dec2-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 1008; --reserved-image-ratio: auto 800 / 1008; }
+:where(.markdown-body .photo-tile img[src$="/cold-rolled-slotted-plates-quarter-inch-dec2-a-800.webp"][width="930"]:not([height])) { aspect-ratio: auto 800 / 990; --reserved-image-ratio: auto 800 / 990; }
+:where(.markdown-body .photo-tile img[src$="/cold-rolled-slotted-plates-quarter-inch-dec2-b-800.webp"][width="932"]:not([height])) { aspect-ratio: auto 800 / 1373; --reserved-image-ratio: auto 800 / 1373; }
+
 /* Featured parts: share the photo, title, and case-study rows across all three cards. */
 @media (min-width: 701px) {
   @supports (grid-template-rows: subgrid) {
