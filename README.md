@@ -598,7 +598,7 @@ More about my work and education is on my [Resume](./resume/).
   <li><strong>Dec 11, 2026</strong> — New: Gauge Thickness Side View on <a href="./materials/#gauge-side-view">Materials</a>, where you can see sheets from 22 gauge up to 10 gauge side by side</li>
   <li><strong>Dec 11, 2026</strong> — New: "Cut It Yourself" scroll replay on <a href="./how-it-works/#cut-it-yourself">How a Laser Job Runs</a>, where you watch a laser cut a sample bracket as you scroll down</li>
   <li><strong>Dec 11, 2026</strong> — New: Spin-a-Part 3D viewer of my 12 gauge HRPO door latch on <a href="./projects/#spin-a-part-3d">Projects</a>. Drag to spin a 3D display model made from a photo of my part, not a CAD file</li>
-  <li><strong>Dec 10, 2026</strong> — Added a QR code that opens my website to the top of my <a href="./resume/Jason_Vines_Resume.pdf">resume PDF</a></li>
+  <li><strong>Dec 10, 2026</strong> — Added a QR code that opens my website to the top of my <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf">resume PDF</a></li>
   <li><strong>Dec 10, 2026</strong> — Added a <a href="./assets/jason-vines.vcf">Save my contact</a> card to <a href="#contact">Contact</a>, so visitors can save my contact info to their phone or computer</li>
   <li><strong>Dec 10, 2026</strong> — On phones, visitors can now swipe sideways through the photos in the <a href="#project-showcase">Project Showcase</a> and the <a href="./gallery/">Gallery</a></li>
   <li><strong>Dec 10, 2026</strong> — Added a thin line at the top of every page that fills as you scroll, to show how far down the page you are</li>

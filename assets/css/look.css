@@ -2621,139 +2621,6 @@ body:has(.btn-print) .markdown-body table img[src*="galvanized-knockouts-14ga-de
   }
 }
 
-/* Lasers: balanced pairs, with photos filling the height of each card. */
-@media screen and (min-width: 701px) {
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-    align-items: stretch;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-content: stretch;
-    align-items: stretch;
-    gap: 8px;
-    padding: 0 12px 12px;
-    min-width: 0;
-    align-self: stretch;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card > .machine-name {
-    grid-column: 1 / -1;
-    padding: 12px 4px 2px;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card > .machine-photos {
-    display: contents;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photos > * {
-    width: auto;
-    min-width: 0;
-    margin: 0;
-    grid-column: auto;
-    justify-self: stretch;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card > .machine-text {
-    grid-column: 1 / -1;
-    padding: 2px 4px 0;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photo > a,
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photo > a > picture,
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photos a.video-link {
-    display: flex;
-    flex-direction: column;
-    flex: 1 1 auto;
-    min-height: 0;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photos .machine-photo img,
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > .machine-card .machine-photos video {
-    width: 100%;
-    height: 100%;
-    flex: 1 1 auto;
-    object-fit: cover;
-  }
-
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fol-3015-aj-4kw {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto auto 1fr;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    grid-template-rows: auto 1fr 1fr auto auto;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw .machine-photos > * {
-    grid-column: span 2;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(n+4),
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos-natural > * {
-    grid-column: span 3;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fo-4020nt {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: auto 1fr 1fr;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ams-4020-cl {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto 1fr 1fr;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ensis-3015-aj,
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lc-3015-f1-nt {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto 1fr auto;
-  }
-
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(n+4) img {
-    aspect-ratio: 16 / 10;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ams-4020-cl .machine-photos img {
-    aspect-ratio: 16 / 10;
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ams-4020-cl .machine-photos > :first-child img {
-    aspect-ratio: 16 / 12;
-  }
-}
-
-@media screen and (min-width: 1100px) {
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fol-3015-aj-4kw { flex: 0 0 calc(44% - 6.16px); }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw { flex: 0 0 calc(56% - 7.84px); }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fo-4020nt { flex: 0 0 calc(64% - 8.96px); }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ams-4020-cl { flex: 0 0 calc(36% - 5.04px); }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ensis-3015-aj { flex: 0 0 calc(50% - 7.00px); }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lc-3015-f1-nt { flex: 0 0 calc(50% - 7.00px); }
-}
-@media screen and (min-width: 701px) and (max-width: 1099px) {
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fol-3015-aj-4kw { flex: 0 0 calc(47% - 6.58px); }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw { flex: 0 0 calc(53% - 7.42px); }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-fo-4020nt { flex: 0 0 calc(64% - 8.96px); }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ams-4020-cl { flex: 0 0 calc(36% - 5.04px); }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-ensis-3015-aj { flex: 0 0 calc(50% - 7.00px); }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lc-3015-f1-nt { flex: 0 0 calc(50% - 7.00px); }
-}
-
-@media screen and (min-width: 701px) {
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) .machine-photos .machine-photo img[src*="machine-3015-4k"],
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) .machine-photos .machine-photo img[src*="panorama-dec2"],
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) .machine-photos .machine-photo img[src*="cutting-area-dec2"] {
-    width: 100%;
-    height: auto;
-    flex: 0 0 auto;
-    aspect-ratio: var(--reserved-image-ratio, auto);
-    object-fit: contain;
-  }
-}
-
-@media screen and (min-width: 701px) {
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw {
-    grid-template-columns: repeat(12, minmax(0, 1fr));
-  }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(1) { grid-column: span 5; }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(2) { grid-column: span 3; }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(3) { grid-column: span 4; }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(n+4) { grid-column: span 6; }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos-natural > :first-child { grid-column: span 7; }
-  .markdown-body .machine-grid:has(> #machine-fol-3015-aj-4kw) > #machine-lcg-3015-aj-6kw > .machine-photos-natural > :last-child { grid-column: span 5; }
-}
-
 /* The ornament's existing inline style must not discard its reserved image space. */
 .markdown-body figure.photo-tile img[src="../images/into-the-storm-ornament.jpg"][width="1075"]:not([height]) {
   aspect-ratio: var(--reserved-image-ratio, auto) !important;
@@ -2762,4 +2629,252 @@ body:has(.btn-print) .markdown-body table img[src*="galvanized-knockouts-14ga-de
 /* Phones: reserve the same finished header height before the Search button is added. */
 @media screen and (max-width: 700px) {
   html.menu-js .markdown-body .site-header-bar { min-height: 59px; box-sizing: border-box; }
+}
+
+/* Machines on desktop (Dec 31): equal-height cards; whole photos on charcoal tiles that fill each card. */
+@media screen and (min-width: 701px) {
+  .markdown-body .machine-grid.machine-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: stretch;
+  }
+  .markdown-body .machine-grid :is(#machine-fol-3015-aj-4kw, #machine-lcg-3015-aj-6kw, #machine-fo-4020nt, #machine-ams-4020-cl, #machine-ensis-3015-aj, #machine-lc-3015-f1-nt, #machine-as-lul-3015, #machine-ams-3015-ros, #machine-ams-3015-ros + .machine-card, .machine-grid.machine-grid-2 > .machine-card:nth-child(1), .machine-grid.machine-grid-2 > .machine-card:nth-child(2), .machine-grid.machine-grid-2 > .machine-card:nth-child(3), .machine-grid.machine-grid-2 > .machine-card:nth-child(4)) {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch;
+    align-content: stretch;
+    align-self: stretch;
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 12px;
+    min-width: 0;
+    height: auto;
+  }
+  .markdown-body .machine-grid :is(#machine-fol-3015-aj-4kw, #machine-lcg-3015-aj-6kw, #machine-fo-4020nt, #machine-ams-4020-cl, #machine-ensis-3015-aj, #machine-lc-3015-f1-nt, #machine-as-lul-3015, #machine-ams-3015-ros, #machine-ams-3015-ros + .machine-card, .machine-grid.machine-grid-2 > .machine-card:nth-child(1), .machine-grid.machine-grid-2 > .machine-card:nth-child(2), .machine-grid.machine-grid-2 > .machine-card:nth-child(3), .machine-grid.machine-grid-2 > .machine-card:nth-child(4)) > .machine-name {
+    flex: 0 0 100%;
+    width: auto;
+    margin: 0;
+    padding: 0 4px 2px;
+  }
+  .markdown-body .machine-grid :is(#machine-fol-3015-aj-4kw, #machine-lcg-3015-aj-6kw, #machine-fo-4020nt, #machine-ams-4020-cl, #machine-ensis-3015-aj, #machine-lc-3015-f1-nt, #machine-as-lul-3015, #machine-ams-3015-ros, #machine-ams-3015-ros + .machine-card, .machine-grid.machine-grid-2 > .machine-card:nth-child(1), .machine-grid.machine-grid-2 > .machine-card:nth-child(2), .machine-grid.machine-grid-2 > .machine-card:nth-child(3), .machine-grid.machine-grid-2 > .machine-card:nth-child(4)) > .machine-photos {
+    display: contents;
+  }
+  .markdown-body .machine-grid :is(#machine-fol-3015-aj-4kw, #machine-lcg-3015-aj-6kw, #machine-fo-4020nt, #machine-ams-4020-cl, #machine-ensis-3015-aj, #machine-lc-3015-f1-nt, #machine-as-lul-3015, #machine-ams-3015-ros, #machine-ams-3015-ros + .machine-card, .machine-grid.machine-grid-2 > .machine-card:nth-child(1), .machine-grid.machine-grid-2 > .machine-card:nth-child(2), .machine-grid.machine-grid-2 > .machine-card:nth-child(3), .machine-grid.machine-grid-2 > .machine-card:nth-child(4)) > .machine-text {
+    flex: 0 0 100%;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 2px 4px 0;
+    box-sizing: border-box;
+  }
+  .markdown-body .machine-grid :is(#machine-fol-3015-aj-4kw, #machine-lcg-3015-aj-6kw, #machine-fo-4020nt, #machine-ams-4020-cl, #machine-ensis-3015-aj, #machine-lc-3015-f1-nt, #machine-as-lul-3015, #machine-ams-3015-ros, #machine-ams-3015-ros + .machine-card, .machine-grid.machine-grid-2 > .machine-card:nth-child(1), .machine-grid.machine-grid-2 > .machine-card:nth-child(2), .machine-grid.machine-grid-2 > .machine-card:nth-child(3), .machine-grid.machine-grid-2 > .machine-card:nth-child(4)) > .machine-photos > * {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+    align-self: stretch;
+    background: #171a1f;
+  }
+  .markdown-body .machine-grid :is(#machine-fol-3015-aj-4kw, #machine-lcg-3015-aj-6kw, #machine-fo-4020nt, #machine-ams-4020-cl, #machine-ensis-3015-aj, #machine-lc-3015-f1-nt, #machine-as-lul-3015, #machine-ams-3015-ros, #machine-ams-3015-ros + .machine-card, .machine-grid.machine-grid-2 > .machine-card:nth-child(1), .machine-grid.machine-grid-2 > .machine-card:nth-child(2), .machine-grid.machine-grid-2 > .machine-card:nth-child(3), .machine-grid.machine-grid-2 > .machine-card:nth-child(4)) .machine-photo > a,
+  .markdown-body .machine-grid :is(#machine-fol-3015-aj-4kw, #machine-lcg-3015-aj-6kw, #machine-fo-4020nt, #machine-ams-4020-cl, #machine-ensis-3015-aj, #machine-lc-3015-f1-nt, #machine-as-lul-3015, #machine-ams-3015-ros, #machine-ams-3015-ros + .machine-card, .machine-grid.machine-grid-2 > .machine-card:nth-child(1), .machine-grid.machine-grid-2 > .machine-card:nth-child(2), .machine-grid.machine-grid-2 > .machine-card:nth-child(3), .machine-grid.machine-grid-2 > .machine-card:nth-child(4)) .machine-photo > a > picture {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 auto;
+    width: 100%;
+    min-height: 0;
+  }
+  .markdown-body .machine-grid :is(#machine-fol-3015-aj-4kw, #machine-lcg-3015-aj-6kw, #machine-fo-4020nt, #machine-ams-4020-cl, #machine-ensis-3015-aj, #machine-lc-3015-f1-nt, #machine-as-lul-3015, #machine-ams-3015-ros, #machine-ams-3015-ros + .machine-card, .machine-grid.machine-grid-2 > .machine-card:nth-child(1), .machine-grid.machine-grid-2 > .machine-card:nth-child(2), .machine-grid.machine-grid-2 > .machine-card:nth-child(3), .machine-grid.machine-grid-2 > .machine-card:nth-child(4)) .machine-photos > * > a > picture > img,
+  .markdown-body .machine-grid :is(#machine-fol-3015-aj-4kw, #machine-lcg-3015-aj-6kw, #machine-fo-4020nt, #machine-ams-4020-cl, #machine-ensis-3015-aj, #machine-lc-3015-f1-nt, #machine-as-lul-3015, #machine-ams-3015-ros, #machine-ams-3015-ros + .machine-card, .machine-grid.machine-grid-2 > .machine-card:nth-child(1), .machine-grid.machine-grid-2 > .machine-card:nth-child(2), .machine-grid.machine-grid-2 > .machine-card:nth-child(3), .machine-grid.machine-grid-2 > .machine-card:nth-child(4)) .machine-photos > a.video-link > video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: none;
+    max-height: none;
+    flex: 1 0 auto;
+    object-fit: contain;
+    object-position: 50% 50%;
+    background: #171a1f;
+    aspect-ratio: var(--reserved-image-ratio, auto);
+  }
+  .markdown-body .machine-grid :is(#machine-fol-3015-aj-4kw, #machine-lcg-3015-aj-6kw, #machine-fo-4020nt, #machine-ams-4020-cl, #machine-ensis-3015-aj, #machine-lc-3015-f1-nt, #machine-as-lul-3015, #machine-ams-3015-ros, #machine-ams-3015-ros + .machine-card, .machine-grid.machine-grid-2 > .machine-card:nth-child(1), .machine-grid.machine-grid-2 > .machine-card:nth-child(2), .machine-grid.machine-grid-2 > .machine-card:nth-child(3), .machine-grid.machine-grid-2 > .machine-card:nth-child(4)) .machine-photos .machine-label {
+    flex: 0 0 auto;
+    margin-top: auto;
+  }
+  .markdown-body .machine-grid > .machine-card#machine-fol-3015-aj-4kw > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 1 0 100%;
+  }
+  .markdown-body .machine-grid > .machine-card#machine-fol-3015-aj-4kw > .machine-photos:first-of-type > :nth-child(2) {
+    flex: 1 0 100%;
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 134.91 1 calc(67.212% - 5.78px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(2) {
+    flex: 65.81 1 calc(32.788% - 3.02px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(2) > video {
+    aspect-ratio: 720 / 1280;
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(3) {
+    flex: 81.12 1 calc(37.931% - 6.47px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(4) {
+    flex: 65.50 1 calc(30.625% - 5.30px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lcg-3015-aj-6kw > .machine-photos:first-of-type > :nth-child(5) {
+    flex: 67.25 1 calc(31.444% - 5.43px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lcg-3015-aj-6kw > .machine-photos.machine-photos-natural > :nth-child(1) {
+    flex: 282.35 1 calc(40.393% - 3.63px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lcg-3015-aj-6kw > .machine-photos.machine-photos-natural > :nth-child(2) {
+    flex: 416.67 1 calc(59.607% - 5.17px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-fo-4020nt > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 133.33 1 calc(47.152% - 7.94px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-fo-4020nt > .machine-photos:first-of-type > :nth-child(2) {
+    flex: 76.94 1 calc(27.208% - 4.75px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-fo-4020nt > .machine-photos:first-of-type > :nth-child(3) {
+    flex: 72.50 1 calc(25.639% - 4.50px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-fo-4020nt > .machine-photos:first-of-type > :nth-child(4) {
+    flex: 78.31 1 calc(24.532% - 4.33px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-fo-4020nt > .machine-photos:first-of-type > :nth-child(5) {
+    flex: 82.81 1 calc(25.942% - 4.55px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-fo-4020nt > .machine-photos:first-of-type > :nth-child(6) {
+    flex: 158.10 1 calc(49.527% - 8.32px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-ams-4020-cl > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 1 0 100%;
+  }
+  .markdown-body .machine-grid > .machine-card#machine-ams-4020-cl > .machine-photos:first-of-type > :nth-child(2) {
+    flex: 1 0 100%;
+  }
+  .markdown-body .machine-grid > .machine-card#machine-ensis-3015-aj > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 1 0 100%;
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lc-3015-f1-nt > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 1 0 100%;
+  }
+  .markdown-body .machine-grid > .machine-card#machine-as-lul-3015 > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 133.33 1 calc(36.205% - 9.09px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-as-lul-3015 > .machine-photos:first-of-type > :nth-child(2) {
+    flex: 75.00 1 calc(20.365% - 5.29px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-as-lul-3015 > .machine-photos:first-of-type > :nth-child(3) {
+    flex: 95.56 1 calc(25.949% - 6.63px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-as-lul-3015 > .machine-photos:first-of-type > :nth-child(4) {
+    flex: 64.38 1 calc(17.480% - 4.60px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-ams-3015-ros > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 1 0 100%;
+  }
+  .markdown-body .machine-grid > #machine-ams-3015-ros + .machine-card > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 1 0 100%;
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(1) > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 1 0 100%;
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(2) > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 1 0 100%;
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(3) > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 1 0 100%;
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(4) > .machine-photos:first-of-type > :nth-child(1) {
+    flex: 1 0 100%;
+  }
+}
+@media screen and (min-width: 1100px) {
+  .markdown-body .machine-grid > .machine-card#machine-fol-3015-aj-4kw {
+    flex: 44.50 1 calc(44.50% - 6.33px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lcg-3015-aj-6kw {
+    flex: 55.50 1 calc(55.50% - 7.87px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-fo-4020nt {
+    flex: 70.00 1 calc(70.00% - 9.90px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-ams-4020-cl {
+    flex: 30.00 1 calc(30.00% - 4.30px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-ensis-3015-aj {
+    flex: 52.00 1 calc(52.00% - 7.38px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lc-3015-f1-nt {
+    flex: 48.00 1 calc(48.00% - 6.82px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-as-lul-3015 {
+    flex: 100.00 1 100%;
+  }
+  .markdown-body .machine-grid > .machine-card#machine-ams-3015-ros {
+    flex: 36.50 1 calc(36.50% - 5.21px);
+  }
+  .markdown-body .machine-grid > #machine-ams-3015-ros + .machine-card {
+    flex: 63.50 1 calc(63.50% - 8.99px);
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(1) {
+    flex: 41.50 1 calc(41.50% - 5.91px);
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(2) {
+    flex: 58.50 1 calc(58.50% - 8.29px);
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(3) {
+    flex: 45.50 1 calc(45.50% - 6.47px);
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(4) {
+    flex: 54.50 1 calc(54.50% - 7.73px);
+  }
+}
+@media screen and (min-width: 701px) and (max-width: 1099px) {
+  .markdown-body .machine-grid > .machine-card#machine-fol-3015-aj-4kw {
+    flex: 44.50 1 calc(44.50% - 6.33px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lcg-3015-aj-6kw {
+    flex: 55.50 1 calc(55.50% - 7.87px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-fo-4020nt {
+    flex: 70.00 1 calc(70.00% - 9.90px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-ams-4020-cl {
+    flex: 30.00 1 calc(30.00% - 4.30px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-ensis-3015-aj {
+    flex: 52.00 1 calc(52.00% - 7.38px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-lc-3015-f1-nt {
+    flex: 48.00 1 calc(48.00% - 6.82px);
+  }
+  .markdown-body .machine-grid > .machine-card#machine-as-lul-3015 {
+    flex: 100.00 1 100%;
+  }
+  .markdown-body .machine-grid > .machine-card#machine-ams-3015-ros {
+    flex: 36.50 1 calc(36.50% - 5.21px);
+  }
+  .markdown-body .machine-grid > #machine-ams-3015-ros + .machine-card {
+    flex: 63.50 1 calc(63.50% - 8.99px);
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(1) {
+    flex: 41.50 1 calc(41.50% - 5.91px);
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(2) {
+    flex: 58.50 1 calc(58.50% - 8.29px);
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(3) {
+    flex: 45.50 1 calc(45.50% - 6.47px);
+  }
+  .markdown-body .machine-grid.machine-grid-2 > .machine-card:nth-child(4) {
+    flex: 54.50 1 calc(54.50% - 7.73px);
+  }
 }

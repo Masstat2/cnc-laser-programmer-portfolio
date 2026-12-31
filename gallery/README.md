@@ -113,7 +113,7 @@ image:
   <a href="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" title="Open the full-size photo">
     <picture>
       <source type="image/webp" srcset="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-480.webp 480w, ../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b-800.webp 800w" sizes="(max-width: 700px) 78vw, 320px">
-      <img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" alt="1/4&quot; cold-rolled steel slotted plates — alternate view" width="932" height="1600" loading="lazy" decoding="async">
+      <img src="../projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" alt="1/4&quot; cold-rolled steel slotted plates — alternate view" width="932" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption class="photo-caption"><em>1/4" cold-rolled steel slotted plates — alternate view</em></figcaption>
