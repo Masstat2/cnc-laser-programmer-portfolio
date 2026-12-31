@@ -98,4 +98,18 @@
     width: auto;
     height: auto;
   }
+
+  /* ---------- Projects: reserve the door latch photo's final space before it loads ---------- */
+  @media screen {
+    .markdown-body .part-spotlight-stage a:has(> picture > img[src$="slider-door-latch-12ga.jpg"]) {
+      width: min(100%, calc(320px * 1448 / 1600));
+      flex: 0 0 auto;
+      max-width: 100%;
+    }
+    .markdown-body .part-spotlight-stage a > picture > img[src$="slider-door-latch-12ga.jpg"] {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1448 / 1600;
+    }
+  }
 }

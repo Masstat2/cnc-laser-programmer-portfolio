@@ -2252,3 +2252,17 @@ main.markdown-body {
 .markdown-body a:has(> .chip) { text-decoration: none; }
 .markdown-body a:hover > .chip,
 .markdown-body a:focus-visible > .chip { border-color: var(--ember); color: var(--ember-hot); }
+
+/* Projects: reserve the door latch photo's final space before it loads on wider screens. */
+@media screen and (min-width: 701px) {
+  .markdown-body .part-spotlight .part-spotlight-stage a:has(> picture > img[src$="slider-door-latch-12ga.jpg"]) {
+    width: min(100%, 380.1px);
+    flex: 0 0 auto;
+    max-width: 100%;
+  }
+  .markdown-body .part-spotlight .part-spotlight-stage a > picture > img[src$="slider-door-latch-12ga.jpg"] {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1448 / 1600;
+  }
+}
