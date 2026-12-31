@@ -67,7 +67,7 @@ image:
     <figure class="photo-tile is-new">
       <a href="../projects/images/drawing-hinge-guard-dec9.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/drawing-hinge-guard-dec9-480.webp 480w, ../projects/images/drawing-hinge-guard-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
+          <source type="image/webp" srcset="../projects/images/drawing-hinge-guard-dec9-930.webp 930w, ../projects/images/drawing-hinge-guard-dec9-480.webp 480w, ../projects/images/drawing-hinge-guard-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
           <img src="../projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="1482" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -110,7 +110,7 @@ image:
     <figure class="photo-tile">
       <a href="../projects/images/nest-control-screen.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/nest-control-screen-800.webp">
+          <source type="image/webp" srcset="../projects/images/nest-control-screen-930.webp 930w, ../projects/images/nest-control-screen-800.webp 800w" sizes="(max-width: 600px) calc(100vw - 102px), (max-width: 700px) calc(100vw - 130px), (max-width: 1000px) calc(50vw - 71px), 429px">
           <img src="../projects/images/nest-control-screen.jpg" alt="The laser&#x27;s control screen showing the cutting program next to the nest layout, with the program name blurred" width="1600" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -130,7 +130,7 @@ image:
     <figure class="photo-tile">
       <a href="../projects/images/amada-4020-laser-head.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/amada-4020-laser-head-800.webp">
+          <source type="image/webp" srcset="../projects/images/amada-4020-laser-head-930.webp 930w, ../projects/images/amada-4020-laser-head-800.webp 800w" sizes="(max-width: 600px) calc(50vw - 57px), (max-width: 717px) calc(50vw - 70px), (max-width: 917px) calc(33.4vw - 51px), (max-width: 1000px) calc(25vw - 41px), 209px">
           <img src="../projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="1231" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -148,7 +148,7 @@ image:
     <figure class="photo-tile">
       <a href="../projects/images/amada-4020-output-side.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/amada-4020-output-side-800.webp">
+          <source type="image/webp" srcset="../projects/images/amada-4020-output-side-930.webp 930w, ../projects/images/amada-4020-output-side-800.webp 800w" sizes="(max-width: 600px) calc(50vw - 57px), (max-width: 717px) calc(50vw - 70px), (max-width: 917px) calc(33.4vw - 51px), (max-width: 1000px) calc(25vw - 41px), 209px">
           <img src="../projects/images/amada-4020-output-side.jpg" alt="Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table" width="1253" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -157,7 +157,7 @@ image:
     <figure class="photo-tile">
       <a href="../projects/images/amada-4020-operator-console.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/amada-4020-operator-console-800.webp">
+          <source type="image/webp" srcset="../projects/images/amada-4020-operator-console-930.webp 930w, ../projects/images/amada-4020-operator-console-800.webp 800w" sizes="(max-width: 600px) calc(50vw - 57px), (max-width: 717px) calc(50vw - 70px), (max-width: 917px) calc(33.4vw - 51px), (max-width: 1000px) calc(25vw - 41px), 209px">
           <img src="../projects/images/amada-4020-operator-console.jpg" alt="Amada operator console on the FO 4020NT, with its touch screen, control buttons, and keyboard" width="1160" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -255,7 +255,7 @@ image:
     <figure class="photo-tile">
       <a href="../projects/images/skeleton-12ga-hrpo.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/skeleton-12ga-hrpo-800.webp">
+          <source type="image/webp" srcset="../projects/images/skeleton-12ga-hrpo-930.webp 930w, ../projects/images/skeleton-12ga-hrpo-800.webp 800w" sizes="(max-width: 600px) calc(62vw - 64px), (max-width: 700px) calc(62vw - 81px), (max-width: 717px) calc(50vw - 70px), (max-width: 1000px) calc(33.4vw - 51px), 282px">
           <img src="../projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="1600" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -264,7 +264,7 @@ image:
     <figure class="photo-tile">
       <a href="../projects/images/slider-door-latch-12ga.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/slider-door-latch-12ga-800.webp">
+          <source type="image/webp" srcset="../projects/images/slider-door-latch-12ga-930.webp 930w, ../projects/images/slider-door-latch-12ga-800.webp 800w" sizes="(max-width: 600px) calc(62vw - 64px), (max-width: 700px) calc(62vw - 81px), (max-width: 717px) calc(50vw - 70px), (max-width: 1000px) calc(33.4vw - 51px), 282px">
           <img src="../projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="1448" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -273,7 +273,7 @@ image:
     <figure class="photo-tile">
       <a href="../projects/images/galvanized-strips-16ga.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/galvanized-strips-16ga-800.webp">
+          <source type="image/webp" srcset="../projects/images/galvanized-strips-16ga-930.webp 930w, ../projects/images/galvanized-strips-16ga-800.webp 800w" sizes="(max-width: 600px) calc(62vw - 64px), (max-width: 700px) calc(62vw - 81px), (max-width: 717px) calc(50vw - 70px), (max-width: 1000px) calc(33.4vw - 51px), 282px">
           <img src="../projects/images/galvanized-strips-16ga.jpg" alt="Strips of 16 gauge galvanized sheet metal cut on the laser" width="968" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -302,7 +302,7 @@ image:
     <figure class="photo-tile">
       <a href="../assets/tower-as-lul.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../assets/tower-as-lul-800.webp">
+          <source type="image/webp" srcset="../assets/tower-as-lul-930.webp 930w, ../assets/tower-as-lul-800.webp 800w" sizes="(max-width: 600px) calc(62vw - 64px), (max-width: 700px) calc(62vw - 81px), (max-width: 717px) calc(50vw - 70px), (max-width: 1000px) calc(33.4vw - 51px), 282px">
           <img src="../assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 automated load/unload tower" width="1600" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -311,7 +311,7 @@ image:
     <figure class="photo-tile">
       <a href="../projects/images/amada-as-lul-3015-table-clearing.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/amada-as-lul-3015-table-clearing-800.webp">
+          <source type="image/webp" srcset="../projects/images/amada-as-lul-3015-table-clearing-930.webp 930w, ../projects/images/amada-as-lul-3015-table-clearing-800.webp 800w" sizes="(max-width: 600px) calc(62vw - 64px), (max-width: 700px) calc(62vw - 81px), (max-width: 717px) calc(50vw - 70px), (max-width: 1000px) calc(33.4vw - 51px), 282px">
           <img src="../projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="1200" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -320,7 +320,7 @@ image:
     <figure class="photo-tile">
       <a href="../assets/machine-3015-4k.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../assets/machine-3015-4k-800.webp 800w, ../assets/machine-3015-4k.webp 1600w" sizes="(max-width: 600px) 50vw, 320px">
+          <source type="image/webp" srcset="../assets/machine-3015-4k-930.webp 930w, ../assets/machine-3015-4k-800.webp 800w, ../assets/machine-3015-4k.webp 1600w" sizes="(max-width: 600px) 50vw, 320px">
           <img src="../assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser cutting system with automated tower" width="1600" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -340,7 +340,7 @@ image:
     <figure class="photo-tile is-new">
       <a href="../projects/images/caliper-and-tape-check-dec9.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/caliper-and-tape-check-dec9-480.webp 480w, ../projects/images/caliper-and-tape-check-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
+          <source type="image/webp" srcset="../projects/images/caliper-and-tape-check-dec9-930.webp 930w, ../projects/images/caliper-and-tape-check-dec9-480.webp 480w, ../projects/images/caliper-and-tape-check-dec9-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
           <img src="../projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="1080" loading="lazy" decoding="async">
         </picture>
       </a>
@@ -360,7 +360,7 @@ image:
     <figure class="photo-tile is-new">
       <a href="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" title="Open the full-size photo">
         <picture>
-          <source type="image/webp" srcset="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, ../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
+          <source type="image/webp" srcset="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-930.webp 930w, ../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-480.webp 480w, ../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3-800.webp 800w" sizes="(max-width: 600px) 50vw, 420px">
           <img src="../projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="1494" loading="lazy" decoding="async">
         </picture>
       </a>
