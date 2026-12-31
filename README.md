@@ -110,7 +110,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="photo-tile">
   <a href="projects/images/slotted-panel.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/slotted-panel.webp 997w, projects/images/slotted-panel-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <source type="image/webp" srcset="projects/images/slotted-panel.webp 997w, projects/images/slotted-panel-800.webp 800w" sizes="(max-width: 600px) calc(78vw - 24px), (max-width: 700px) calc(78vw - 39px), (max-width: 1000px) calc(33.3vw - 27px), 306px">
       <img src="projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="997" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -129,7 +129,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="photo-tile">
   <a href="projects/images/into-the-storm-ornament.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/into-the-storm-ornament.webp 1075w, projects/images/into-the-storm-ornament-800.webp 800w" sizes="(max-width: 600px) 50vw, 320px">
+      <source type="image/webp" srcset="projects/images/into-the-storm-ornament.webp 1075w, projects/images/into-the-storm-ornament-800.webp 800w" sizes="(max-width: 600px) calc(78vw - 24px), (max-width: 700px) calc(78vw - 39px), (max-width: 1000px) calc(33.3vw - 27px), 306px">
       <img src="projects/images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="1075" loading="lazy" decoding="async">
     </picture>
   </a>
@@ -261,7 +261,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <figure class="laser-line-wrap">
 <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/laser-line-decoration-static.svg">
-    <img class="laser-line-drawing" src="assets/laser-line-decoration.svg" alt="Decorative drawing" width="400" height="240">
+    <img class="laser-line-drawing" src="assets/laser-line-decoration.svg" alt="Decorative drawing" width="400">
   </picture>
   <figcaption class="photo-caption">Decorative drawing</figcaption>
 </figure>
@@ -298,7 +298,7 @@ At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I handle CN
 <figure class="photo-tile is-new">
   <a href="projects/images/mws-shop-sign-front-dec3.jpg" title="Open the full-size photo">
     <picture>
-      <source type="image/webp" srcset="projects/images/mws-shop-sign-front-dec3-930.webp 930w, projects/images/mws-shop-sign-front-dec3-480.webp 480w, projects/images/mws-shop-sign-front-dec3-800.webp 800w" sizes="(max-width: 600px) 80vw, 300px">
+      <source type="image/webp" srcset="projects/images/mws-shop-sign-front-dec3-930.webp 930w, projects/images/mws-shop-sign-front-dec3-480.webp 480w, projects/images/mws-shop-sign-front-dec3-800.webp 800w" sizes="(max-width: 600px) calc(78vw - 24px), (max-width: 700px) calc(78vw - 39px), (max-width: 1000px) calc(33.3vw - 27px), 306px">
       <img src="projects/images/mws-shop-sign-front-dec3.jpg" alt="The Metalworking Solutions sign on the front of the shop where I work." width="1333" loading="lazy" decoding="async">
     </picture>
   </a>
