@@ -1,6 +1,6 @@
 ---
-title: "How a Laser Job Runs"
-description: "A simple walk-through of how a CNC laser job runs, from drawing to nest, cut, check and ready to ship, for shop bosses and recruiters."
+title: "How a CNC Laser Job Runs — Drawing to Ship-Ready Part"
+description: "Step-by-step walk-through of how a precision CNC laser job runs on automated Amada systems — from drawing and PEP nest to laser cut, dimensional inspection, and ship-ready parts."
 permalink: /how-it-works/
 image:
   path: /assets/share/how-it-works.jpg
@@ -16,7 +16,7 @@ image:
 
 <h1 align="center">⚙️ How a Laser Job Runs</h1>
 
-<p align="center"><strong>A clear, step-by-step overview of the CNC laser fabrication workflow — written for hiring managers, recruiters, and visitors who want to see how raw sheet metal becomes an inspected, ship-ready part.</strong></p>
+<p align="center"><strong>A clear, step-by-step overview of the CNC laser fabrication workflow — written for shop floor peers, fellow machinists, and anyone who wants to see how raw sheet metal becomes an inspected, ship-ready part.</strong></p>
 
 <p align="center">
   <a href="#how-a-laser-cutter-works"><span class="chip" style="--chip-accent:#d2b48c" title="How a laser cutter works"><span class="chip-v">How a laser cutter works</span></span></a>
