@@ -1,6 +1,6 @@
 ---
-title: "Photo Gallery"
-description: "Photos of parts I programmed and cut on Amada CNC lasers in HRPO, galvanized, 304 stainless and cold-rolled steel, plus the machines I run at work."
+title: "Photo Gallery — Laser-Cut Parts & Amada Shop Floor"
+description: "High-resolution shop photography of precision parts cut in HRPO, galvanized, 304 stainless, and cold-rolled steel alongside automated Amada CNC laser systems."
 permalink: /gallery/
 image:
   path: /assets/share/gallery.jpg
