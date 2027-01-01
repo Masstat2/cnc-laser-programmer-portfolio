@@ -1,8 +1,13 @@
 ---
 layout: default
-title: "Code Reference (general)"
-description: "This is a general reference compiled from the sources listed at the bottom of the page. It is not a machine manual, and it is not tied to any one brand of control."
+title: "Code Reference (General) — Common CNC G & M Codes"
+description: "General reference of common CNC G and M codes compiled from public NIST and LinuxCNC documentation. Not a machine manual or tied to a single control brand."
 body_class: gcode-sheet-page
+image:
+  path: /assets/share/how-it-works.jpg
+  width: 1200
+  height: 630
+  alt: "Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table"
 ---
 <a id="top"></a>
 <p align="center">
