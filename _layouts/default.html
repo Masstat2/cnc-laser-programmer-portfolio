@@ -208,11 +208,36 @@
         This site is open source. {% github_edit_link "Improve this page" %}.
       </div>
       {% endif %}
+      {%- unless page.url == '/404.html' %}
+      <section class="page-cta" aria-label="Explore the portfolio">
+        <div class="page-cta-copy">
+          <p class="page-cta-kicker">Jason Vines · CNC Laser Programmer &amp; Operator</p>
+          <p class="page-cta-title">Explore the shop floor work</p>
+        </div>
+        <div class="page-cta-actions">
+          <a class="page-cta-btn page-cta-btn-primary" href="{{ "/projects/" | relative_url }}">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+            View my work
+          </a>
+          <a class="page-cta-btn" href="{{ "/gallery/" | relative_url }}">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg>
+            Photo gallery
+          </a>
+        </div>
+        <p class="page-cta-quiet">
+          <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf">Resume (PDF)</a> · <a href="mailto:masstat.jv@gmail.com">masstat.jv@gmail.com</a>
+        </p>
+      </section>
+      {%- endunless %}
     </main>
     <footer class="site-footer">
-        <p><a href="{{ "/" | relative_url }}">Jason Vines</a> · CNC Laser Programmer &amp; Operator</p>
-        <p><a href="{{ "/resume/" | relative_url }}">Resume</a> · <a href="{{ "/projects/" | relative_url }}">Projects</a> · <a href="{{ "/#contact" | relative_url }}">Contact</a> · <a href="{{ "/capability-sheet/" | relative_url }}">Capability Sheet</a> · <a href="https://github.com/Masstat2">GitHub</a></p>
-      </footer>
+      <div class="site-footer-inner">
+        <p class="site-footer-brand"><a href="{{ "/" | relative_url }}">Jason Vines</a> · CNC Laser Programmer &amp; Operator</p>
+        <p class="site-footer-meta">Fairview, Georgia · Metalworking Solutions, Chattanooga, TN</p>
+        <p class="site-footer-quip">Precision steel, clean edges, and zero patience for sloppy nests.</p>
+        <p class="site-footer-links"><a href="{{ "/resume/" | relative_url }}">Resume</a> · <a href="{{ "/projects/" | relative_url }}">Projects</a> · <a href="{{ "/#contact" | relative_url }}">Contact</a> · <a href="{{ "/capability-sheet/" | relative_url }}">Capability Sheet</a> · <a href="https://github.com/Masstat2">GitHub</a></p>
+      </div>
+    </footer>
 
     <!-- Scripts below use "defer" (Dec 15): they download while the page draws and run in this same order once it is ready. -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous" defer></script>

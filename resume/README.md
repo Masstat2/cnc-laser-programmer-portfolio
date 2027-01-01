@@ -1,7 +1,12 @@
 ---
-title: "Resume"
-description: "Resume of Jason Vines, CNC Laser Programmer & Operator at Metalworking Solutions with 3+ years of CNC experience on Amada lasers. PDF download."
+title: "Resume — CNC Laser Programmer & Operator"
+description: "Background and shop-floor track record for Jason Vines, CNC Laser Programmer & Operator at Metalworking Solutions: PEP nesting, automated Amada lasers, 30 to 70 full sheets per 10-hour shift, and .003-inch precision."
 permalink: /resume/
+image:
+  path: /assets/share/machines.jpg
+  width: 1200
+  height: 630
+  alt: "Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left"
 ---
 
 <a id="top"></a>
@@ -41,7 +46,7 @@ permalink: /resume/
 ## 👤 Professional Summary
 
 <div class="resume-block">
-  <p>Detail-driven <strong>CNC Laser Programmer &amp; Operator</strong> with 3+ years of CNC manufacturing experience across precision sheet metal fabrication and machining. Currently responsible for CNC laser programming and automated Amada laser operation at Metalworking Solutions, holding parts within a .003-inch shop tolerance across 304 stainless, 5052 aluminum, HRPO, galvanized, and cold-rolled steel (usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch). Previously led CAD/CAM programming and machine setup at Victory Sign Industries, reducing production time by 20% through optimized setups and improving part accuracy by 15%. Proven strengths in manual machining, dimensional quality control, equipment maintenance, operator training, and production leadership.</p>
+  <p>Detail-driven <strong>CNC Laser Programmer &amp; Operator</strong> with 3+ years of CNC manufacturing experience across precision sheet metal fabrication and machining. Currently responsible for CNC laser programming in <strong>PEP</strong> and automated Amada laser operation on 2nd shift at Metalworking Solutions, running <strong>30 to 70 full sheets (60 × 120 in. or 72 × 120 in.) per 10-hour shift</strong> and holding parts within a .003-inch shop tolerance across 304 stainless, 5052 aluminum, HRPO, galvanized, and cold-rolled steel (usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch). Previously led CAD/CAM programming in <strong>Vectric Aspire</strong> and machine setup at Victory Sign Industries, reducing production time by 20% through optimized setups and improving part accuracy by 15%. Proven strengths in manual machining, dimensional quality control, equipment maintenance, operator training, and production leadership.</p>
 </div>
 
 <a id="skills"></a>
@@ -51,7 +56,7 @@ permalink: /resume/
   <tr>
     <td width="50%" valign="top">
       <span class="skill-label">⚙️ CNC Programming</span>
-      <p>CNC laser programming at Metalworking Solutions (current); CAD/CAM programming at Victory Sign Industries</p>
+      <p>CNC laser programming and nesting in PEP at Metalworking Solutions (current); CAD/CAM programming in Vectric Aspire at Victory Sign Industries</p>
     </td>
     <td width="50%" valign="top">
       <span class="skill-label">🛠️ Lasers &amp; Equipment</span>
@@ -96,8 +101,8 @@ permalink: /resume/
     <p><strong>Metalworking Solutions (MWS)</strong> — Chattanooga, TN</p>
     <p class="timeline-dates"><em>June 2026 – Present</em></p>
     <ul>
-      <li>Perform CNC laser programming and nest preparation for precision metal fabrication jobs.</li>
-      <li>Operate automated Amada laser systems (3015 and 4020 beds; 4kW, 6kW, and 15kW; F1; with full load/unload automation) on 2nd shift.</li>
+      <li>Perform CNC laser programming and nest preparation in PEP for precision metal fabrication jobs.</li>
+      <li>Operate automated Amada laser systems (3015 and 4020 beds; 4kW, 6kW, and 15kW; F1; with full load/unload automation) on 2nd shift, running 30 to 70 full sheets (60 × 120 in. or 72 × 120 in.) per 10-hour shift.</li>
       <li>Program and process 304 stainless steel, 5052 aluminum, HRPO, galvanized, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, plus plate from 1/8 inch to 1 1/4 inch — within a .003-inch shop tolerance.</li>
       <li>Apply disciplined setup, dimensional inspection, and routine equipment maintenance to protect part accuracy and keep production schedules on track.</li>
     </ul>
@@ -137,7 +142,7 @@ permalink: /resume/
     <p><strong>Victory Sign Industries</strong> — Fort Oglethorpe, GA</p>
     <p class="timeline-dates"><em>February 2023 – May 2025</em></p>
     <ul>
-      <li>Developed CNC machining programs using CAD/CAM software, translating customer designs into accurate, shop-ready toolpaths.</li>
+      <li>Developed CNC machining programs using Vectric Aspire, translating customer designs into accurate, shop-ready toolpaths.</li>
       <li>Managed machine setups for production runs, reducing total production time by 20% through more efficient setup practices.</li>
       <li>Strengthened quality-control verification procedures, improving finished part accuracy by 15%.</li>
       <li>Operated and maintained CNC machinery to deliver consistent precision with minimal downtime.</li>

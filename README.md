@@ -1,20 +1,23 @@
 <a id="top"></a>
 <div class="hero-split">
 <section class="hero-x" aria-label="Jason Vines, CNC Laser Programmer &amp; Operator">
+  <p class="hero-x-eyebrow">CNC Laser Programmer &amp; Operator · Metalworking Solutions</p>
   <h1 class="hero-x-name">Jason Vines</h1>
-  <p class="hero-x-role"><strong>CNC Laser Programmer &amp; Operator</strong> at Metalworking Solutions in the Chattanooga, Tennessee area. I program and operate automated Amada laser cutting systems, producing precision parts in 304 stainless steel, 5052 aluminum, HRPO, galvanized, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, plus plate from 1/8 inch to 1 1/4 inch — held within a .003-inch shop tolerance.</p>
+  <p class="hero-x-role">Precision Amada CNC laser programming in <strong>PEP</strong> and automated 2nd-shift production — running <strong>30 to 70 full sheets (60 × 120 in. or 72 × 120 in.) per 10-hour shift</strong> within a <strong>.003-inch</strong> shop tolerance.</p>
+  <p class="hero-x-quip">Calipers don't lie, and neither does a .003-inch tolerance.</p>
   <!-- Fact chips: one place to change the wording. -->
   <ul class="hero-x-chips" aria-label="Quick facts">
+    <li class="hero-x-chip">Programs in PEP</li>
+    <li class="hero-x-chip">30–70 full sheets per 10-hour shift</li>
     <li class="hero-x-chip">.003" Shop Tolerance</li>
-    <li class="hero-x-chip">Usually 22–10 Gauge Sheet</li>
-    <li class="hero-x-chip">Amada 3015 · FO 4020NT · F1</li>
   </ul>
   <div class="hero-x-buttons">
     <a class="hero-x-btn hero-x-btn-primary" href="./projects/">View my work</a>
-    <a class="hero-x-btn" href="mailto:masstat.jv@gmail.com">Email me</a>
-    <a class="hero-x-btn" href="./resume/">View my resume</a>
-    <a class="hero-x-btn" href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf">Download my resume (PDF)</a>
+    <a class="hero-x-btn" href="#featured-parts">Part photos</a>
   </div>
+  <p class="hero-x-quiet-links">
+    <a href="./resume/">Resume</a> · <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf">Resume (PDF)</a> · <a href="mailto:masstat.jv@gmail.com">masstat.jv@gmail.com</a>
+  </p>
 </section>
 
 <p align="center" class="hero-clip-wrap">
@@ -28,11 +31,34 @@
 </p>
 </div>
 
-<p class="proof-strip">.003" Shop Tolerance · Usually 22–10 Gauge Sheet · 1/8"–1 1/4" Plate · Amada 3015 &amp; 4020 Systems · 3+ Years CNC Experience</p>
+<p class="proof-strip">Programs in PEP · .003" Shop Tolerance · Usually 22 gauge sheet up to 10 gauge · 1/8"–1 1/4" Plate · 30 to 70 full sheets (60 × 120 in. or 72 × 120 in.) per 10-hour shift</p>
 
-<p align="center">
-  <a class="btn-resume" href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf">Download Resume (PDF)</a>
-</p>
+<section class="craft-strip" aria-labelledby="craft-strip-title">
+<h2 id="craft-strip-title" class="craft-strip-heading">What Sets My Work Apart</h2>
+<p class="craft-strip-sub">Most people solve puzzles on paper. I nest 60 × 120 steel sheets on 2nd shift.</p>
+<div class="craft-strip-grid">
+  <div class="craft-card">
+  <div class="craft-card-kicker">01 · High-Output Automation</div>
+  <h3 class="craft-card-title">30–70 Full Sheets per 10-Hour Shift</h3>
+  <p>Runs <strong>30 to 70 full sheets (60 × 120 in. or 72 × 120 in.) per 10-hour shift</strong> on 2nd shift across Amada 3015 and 4020 beds (4kW, 6kW, and 15kW, F1) with AS LUL 3015 and AMS 4020 CL load/unload automation.</p>
+  </div>
+  <div class="craft-card">
+  <div class="craft-card-kicker">02 · Programming &amp; Precision</div>
+  <h3 class="craft-card-title">PEP Nesting &amp; .003" Tolerance</h3>
+  <p>Programs production nests in <strong>PEP</strong> at Metalworking Solutions — building on CAD/CAM experience in <strong>Vectric Aspire</strong> at Victory Sign Industries — holding finished parts within a <strong>.003-inch shop tolerance</strong>.</p>
+  </div>
+  <div class="craft-card">
+  <div class="craft-card-kicker">03 · Material Range</div>
+  <h3 class="craft-card-title">Thin Sheet to Heavy Plate</h3>
+  <p>Cuts <strong>304 stainless steel, 5052 aluminum, HRPO, galvanized, and cold-rolled steel</strong> — usually 22 gauge sheet up to 10 gauge, plus plate from 1/8 inch to 1 1/4 inch.</p>
+  </div>
+  <div class="craft-card">
+  <div class="craft-card-kicker">04 · Shop Floor Craft</div>
+  <h3 class="craft-card-title">Operator Training &amp; Setup Discipline</h3>
+  <p>Brings 3+ years of CNC manufacturing experience, training new operators on machine operation and shop standards alongside disciplined setup, dimensional inspection, and routine maintenance.</p>
+  </div>
+</div>
+</section>
 
 <div align="center" class="home-nav" id="home-menu-list">
 <button type="button" class="menu-toggle home-menu-toggle" aria-expanded="false" aria-controls="home-menu-list"><span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>Menu</button>
@@ -94,6 +120,10 @@
   <div class="stat-tile">
     <div class="stat-value">1/8 – 1 1/4 in</div>
     <div class="stat-label">Plate</div>
+  </div>
+  <div class="stat-tile">
+  <div class="stat-value">30–70 sheets</div>
+  <div class="stat-label">Per 10-hour shift</div>
   </div>
 </div>
 
@@ -291,7 +321,7 @@ Three representative parts I programmed and cut in production. Additional parts 
 <a id="what-i-do"></a>
 ## 🔧 What I Do
 
-At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I handle CNC laser programming and operate automated Amada laser cutting systems in a precision metal fabrication environment. My daily work spans 304 stainless steel, 5052 aluminum, HRPO (hot-rolled, pickled and oiled) steel, galvanized steel, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, as well as plate from 1/8 inch to 1 1/4 inch.
+At [Metalworking Solutions](https://www.metalworkingsolutions.com/), I handle CNC laser programming in **PEP** and operate automated Amada laser cutting systems on 2nd shift — running **30 to 70 full sheets (60 × 120 in. or 72 × 120 in.) per 10-hour shift** in a precision metal fabrication environment. My daily work spans 304 stainless steel, 5052 aluminum, HRPO (hot-rolled, pickled and oiled) steel, galvanized steel, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, as well as plate from 1/8 inch to 1 1/4 inch.
 
 <div class="photo-grid" style="grid-template-columns: minmax(0, 300px);">
 
@@ -381,11 +411,11 @@ The reference cards below link directly to official Amada product documentation 
   <div class="timeline-dot" aria-hidden="true"></div>
   <div class="timeline-card">
     <h3>⚡ CNC Laser Programmer &amp; Operator</h3>
-    <p><strong><a href="https://www.metalworkingsolutions.com/">Metalworking Solutions (MWS)</a></strong> — Chattanooga, TN</p>
+  <p><strong><a href="https://www.metalworkingsolutions.com/">Metalworking Solutions (MWS)</a></strong> — Chattanooga, TN</p>
     <p class="timeline-dates"><em>June 2026 – Present</em></p>
     <ul>
-      <li>Perform CNC laser programming and nest preparation for precision metal fabrication jobs.</li>
-      <li>Operate automated Amada laser systems (3015 and 4020 beds; 4kW, 6kW, and 15kW; F1; with full load/unload automation) on 2nd shift.</li>
+      <li>Perform CNC laser programming and nest preparation in PEP for precision metal fabrication jobs.</li>
+      <li>Operate automated Amada laser systems (3015 and 4020 beds; 4kW, 6kW, and 15kW; F1; with full load/unload automation) on 2nd shift, running 30 to 70 full sheets (60 × 120 in. or 72 × 120 in.) per 10-hour shift.</li>
       <li>Program and process 304 stainless steel, 5052 aluminum, HRPO, galvanized, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, plus plate from 1/8 inch to 1 1/4 inch — within a .003-inch shop tolerance.</li>
       <li>Apply disciplined setup, dimensional inspection, and routine equipment maintenance to protect part accuracy and keep production schedules on track.</li>
     </ul>
@@ -396,7 +426,7 @@ The reference cards below link directly to official Amada product documentation 
   <div class="timeline-dot" aria-hidden="true"></div>
   <div class="timeline-card">
     <h3>🔩 Manual Machinist</h3>
-    <p><strong>LaBrie Group</strong></p>
+  <p><strong>LaBrie Group</strong></p>
     <p class="timeline-dates"><em>November 2025 – June 2026</em></p>
     <ul>
       <li>Executed precision manual machining operations on heavy-duty components, maintaining tight dimensional control and safe shop practices.</li>
@@ -408,7 +438,7 @@ The reference cards below link directly to official Amada product documentation 
   <div class="timeline-dot" aria-hidden="true"></div>
   <div class="timeline-card">
     <h3>🏭 CNC Laser Machine Operator</h3>
-    <p><strong>Alloway Stamping &amp; Machine / Wise Staffing</strong></p>
+  <p><strong>Alloway Stamping &amp; Machine / Wise Staffing</strong></p>
     <p class="timeline-dates"><em>June 2025 – November 2025</em></p>
     <ul>
       <li>Operated CNC laser equipment to produce precision-cut components meeting customer specifications.</li>
@@ -422,10 +452,10 @@ The reference cards below link directly to official Amada product documentation 
   <div class="timeline-dot" aria-hidden="true"></div>
   <div class="timeline-card">
     <h3>⚙️ CNC Operator / Machinist</h3>
-    <p><strong>Victory Sign Industries</strong> — Fort Oglethorpe, GA</p>
+  <p><strong>Victory Sign Industries</strong> — Fort Oglethorpe, GA</p>
     <p class="timeline-dates"><em>February 2023 – May 2025</em></p>
     <ul>
-      <li>Developed CNC machining programs using CAD/CAM software, translating customer designs into accurate, shop-ready toolpaths.</li>
+      <li>Developed CNC machining programs using Vectric Aspire, translating customer designs into accurate, shop-ready toolpaths.</li>
       <li>Managed machine setups for production runs, reducing total production time by 20% through more efficient setup practices.</li>
       <li>Strengthened quality-control verification procedures, improving finished part accuracy by 15%.</li>
       <li>Operated and maintained CNC machinery to deliver consistent precision with minimal downtime.</li>
@@ -483,41 +513,41 @@ More about my work and education is on my [Resume](./resume/).
   <tr>
     <td width="50%" valign="top">
       <span class="skill-label">🛠️ Machines</span>
-      <p>Amada lasers: 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation</p>
+    <p>Amada lasers: 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation</p>
     </td>
     <td width="50%" valign="top">
       <span class="skill-label">🔩 Materials</span>
-      <p>Stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel</p>
+    <p>Stainless steel, aluminum, HRPO (hot rolled pickled and oiled) steel, galvanized steel, and cold rolled steel</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <span class="skill-label">📏 Thickness</span>
-      <p>Usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. Works within a shop tolerance of .003 inch.</p>
+    <p>Usually 22 gauge sheet up to 10 gauge, and plate from 1/8 inch to 1 1/4 inch. Works within a shop tolerance of .003 inch.</p>
     </td>
     <td width="50%" valign="top">
       <span class="skill-label">⚙️ Programming</span>
-      <p>CNC laser programming at <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a> (current); CAD/CAM programming at Victory Sign Industries</p>
+    <p>CNC laser programming and nesting in PEP at <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a> (current); CAD/CAM programming in Vectric Aspire at Victory Sign Industries</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <span class="skill-label">📐 CAD/CAM</span>
-      <p>CAD/CAM software (used at Victory Sign Industries to turn designs into accurate machine programs)</p>
+    <p>Vectric Aspire (used at Victory Sign Industries to turn designs into accurate, shop-ready machine programs)</p>
     </td>
     <td width="50%" valign="top">
       <span class="skill-label">🔧 Setup &amp; machining</span>
-      <p>CNC machine setup, CNC operation, CNC laser operation, manual machining</p>
+    <p>CNC machine setup, CNC operation, CNC laser operation, manual machining</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <span class="skill-label">🔍 Quality &amp; process</span>
-      <p>Quality control, workflow and process improvement, equipment maintenance</p>
+    <p>Quality control, workflow and process improvement, equipment maintenance</p>
     </td>
     <td width="50%" valign="top">
       <span class="skill-label">👥 Leadership</span>
-      <p>Training new operators, production supervision, inventory control</p>
+    <p>Training new operators, production supervision, inventory control</p>
     </td>
   </tr>
 </table>
@@ -530,11 +560,12 @@ More about my work and education is on my [Resume](./resume/).
 
 
 <a id="hiring-faq"></a>
-## ❓ Hiring FAQ
+<a id="faq"></a>
+## ❓ Quick Facts &amp; FAQ
 
 <details>
 <summary>What is your current role?</summary>
-<p>I am a CNC Laser Programmer &amp; Operator at Metalworking Solutions, where I handle CNC laser programming and operate automated Amada laser systems.</p>
+<p>I am a CNC Laser Programmer &amp; Operator at Metalworking Solutions, where I handle CNC laser programming in PEP and operate automated Amada laser systems on 2nd shift — running 30 to 70 full sheets (60 × 120 in. or 72 × 120 in.) per 10-hour shift.</p>
 </details>
 
 <details>
