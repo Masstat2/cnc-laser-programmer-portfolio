@@ -1,6 +1,6 @@
 ---
-title: "Project Showcase"
-description: "Real parts I programmed and cut on Amada CNC lasers as a CNC Laser Programmer & Operator, in HRPO, galvanized, stainless and cold-rolled steel."
+title: "Project Showcase — Production Parts Cut on Amada Lasers"
+description: "Real production parts programmed and cut on automated Amada CNC lasers in HRPO, galvanized, 304 stainless, and cold-rolled steel — held within a .003-inch shop tolerance."
 permalink: /projects/
 image:
   path: /assets/share/projects.jpg
