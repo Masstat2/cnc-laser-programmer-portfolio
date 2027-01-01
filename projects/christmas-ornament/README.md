@@ -1,6 +1,6 @@
 ---
-title: "Christmas Ornament"
-description: "A company logo Christmas ornament cut from 3/16\" stainless steel on the laser, then run through the Costa for a textured finish."
+title: "3/16\" Stainless Steel Ornament — Case Study"
+description: "Laser-engraved and cut 3/16\" stainless steel ornament produced on an Amada FOL 3015 AJ 4kW, sequenced for low heat input and finished through the Costa."
 permalink: /projects/christmas-ornament/
 image:
   path: /assets/share/christmas-ornament.jpg

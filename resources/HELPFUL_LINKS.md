@@ -1,6 +1,11 @@
 ---
-title: "Helpful Links"
-description: "Free resources I find useful for CNC laser cutting, nesting, sheet metal and shop safety, shared by a CNC Laser Programmer & Operator."
+title: "Helpful Links — CNC Laser, Nesting & Sheet-Metal Resources"
+description: "Curated free guides and manufacturer resources on CNC laser cutting, sheet-metal nesting, material properties, and shop safety."
+image:
+  path: /assets/share/machines.jpg
+  width: 1200
+  height: 630
+  alt: "Full view of the red Amada FO 4020NT laser cutter in the shop, with its operator console on the left"
 ---
 
 <a id="top"></a>

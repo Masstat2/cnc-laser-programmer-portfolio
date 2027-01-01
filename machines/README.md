@@ -1,6 +1,6 @@
 ---
-title: "Machines I Run"
-description: "The Amada CNC lasers I program and run as a CNC Laser Programmer & Operator: 3015 and 4020 beds, 4kW, 6kW and 15kW, F1, with full automation."
+title: "Machines I Run — Amada CNC Lasers & Automated Towers"
+description: "The automated Amada CNC laser lineup Jason Vines programs and runs on 2nd shift: 3015 and 4020 beds (4kW, 6kW, and 15kW), F1, and AS LUL / AMS load-unload towers."
 permalink: /machines/
 image:
   path: /assets/share/machines.jpg

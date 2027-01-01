@@ -1,6 +1,6 @@
 ---
-title: "HRPO Slotted Panel"
-description: "A slotted panel laser cut from 11 gauge HRPO steel (hot rolled, pickled and oiled) on an Amada CNC laser."
+title: "11 Gauge HRPO Slotted Panel — Case Study"
+description: "Multi-slot 11 gauge HRPO steel panel programmed and cut on an Amada CNC laser with sequenced part marking and clean knockout removal within .003-inch tolerance."
 permalink: /projects/slotted-panel/
 image:
   path: /assets/share/slotted-panel.jpg

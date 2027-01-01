@@ -1,7 +1,12 @@
 ---
-title: "Materials I Cut"
-description: "Metals I cut on Amada CNC lasers: 304 stainless, 5052 aluminum, HRPO, galvanized and cold-rolled steel, usually 22 gauge sheet up to 10 gauge, with photos."
+title: "Materials I Cut — 22 Gauge Sheet to 1 1/4 Inch Plate"
+description: "Metals cut on automated Amada CNC lasers: 304 stainless steel, 5052 aluminum, HRPO, galvanized, and cold-rolled steel — usually 22 gauge sheet up to 10 gauge, plus plate from 1/8 inch to 1 1/4 inch."
 permalink: /materials/
+image:
+  path: /assets/share/projects.jpg
+  width: 1269
+  height: 666
+  alt: "Formed channels with laser-cut holes, slots, and notches, 14 ga HRPO"
 ---
 
 <a id="top"></a>

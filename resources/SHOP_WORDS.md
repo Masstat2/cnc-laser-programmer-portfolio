@@ -1,6 +1,11 @@
 ---
-title: "Shop Words Explained"
-description: "Simple definitions of CNC laser and sheet-metal shop terms used on this site, like HRPO, gauge, nest and kerf, for readers new to laser cutting."
+title: "Shop Words Explained — CNC Laser & Sheet-Metal Glossary"
+description: "Plain-English definitions of CNC laser and sheet-metal shop terms used across this showcase — including HRPO, gauge, nest, micro-joints, and kerf."
+image:
+  path: /assets/share/how-it-works.jpg
+  width: 1200
+  height: 630
+  alt: "Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table"
 ---
 <a id="top"></a>
 <p align="center">
@@ -10,7 +15,7 @@ description: "Simple definitions of CNC laser and sheet-metal shop terms used on
 <a id="shop-words-explained"></a>
 # 📖 Shop Words Explained
 
-A plain-English glossary of sheet-metal and CNC laser fabrication terminology referenced throughout this portfolio — written to make technical concepts accessible to recruiters, hiring managers, and readers new to laser cutting. Definitions reflect general manufacturing usage rather than any single shop or machine brand.
+A plain-English glossary of sheet-metal and CNC laser fabrication terminology referenced throughout this portfolio — written to make technical concepts accessible to shop visitors, apprentices, and readers new to laser cutting. Definitions reflect general manufacturing usage rather than any single shop or machine brand.
 
 For longer guides from other sources, see [Helpful Links](./HELPFUL_LINKS.md).
 

@@ -1,7 +1,12 @@
 ---
-title: "Sheet Calculator"
-description: "Type a sheet size, a part size and the spacing to see how many rectangular parts fit on the sheet. A simple estimate that uses only the numbers you type."
+title: "Sheet Calculator — Quick Rectangular Sheet-Metal Estimator"
+description: "Interactive sheet-metal layout estimator: enter sheet dimensions, part size, and kerf/web spacing to estimate parts per sheet and material utilization."
 permalink: /sheet-calculator/
+image:
+  path: /assets/share/how-it-works.jpg
+  width: 1200
+  height: 630
+  alt: "Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table"
 ---
 
 <link rel="stylesheet" href="../assets/css/sheet-calculator.css">
