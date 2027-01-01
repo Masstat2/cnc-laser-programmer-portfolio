@@ -2902,3 +2902,329 @@ body:has(.btn-print) .markdown-body table img[src*="galvanized-knockouts-14ga-de
     flex: 54.50 1 calc(54.50% - 7.73px);
   }
 }
+
+/* ---------- Dec 31 Top-Tier Polish Pass ---------- */
+.markdown-body .hero-x .hero-x-eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ember);
+}
+.markdown-body .hero-x .hero-x-role {
+  margin-top: 0.55rem;
+  font-size: clamp(0.98rem, 2.2vw, 1.14rem);
+  font-weight: 500;
+  line-height: 1.48;
+  color: var(--text);
+}
+.markdown-body .hero-x .hero-x-role strong {
+  color: var(--text);
+  font-weight: 700;
+}
+.markdown-body .hero-x .hero-x-chips {
+  margin: 0.85rem 0 0;
+  gap: 7px;
+}
+.markdown-body .hero-x .hero-x-buttons {
+  margin-top: 1rem;
+  gap: 10px;
+}
+.markdown-body .hero-x .hero-x-quiet-links {
+  margin: 0.7rem 0 0;
+  font-size: 0.86rem;
+  color: var(--muted-bright);
+  line-height: 1.4;
+}
+.markdown-body .hero-x .hero-x-quiet-links a {
+  color: var(--muted-bright);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.markdown-body .hero-x .hero-x-quiet-links a:hover,
+.markdown-body .hero-x .hero-x-quiet-links a:focus {
+  color: var(--ember-hot);
+}
+
+/* "What Sets My Work Apart" 4-card craft showcase strip */
+.markdown-body .craft-strip {
+  margin: 1rem 0 1.25rem;
+}
+.markdown-body .craft-strip .craft-strip-heading {
+  margin: 0 0 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--steel-hairline);
+  font-family: var(--font-heading, var(--font-sans));
+  font-size: clamp(1.35rem, 3vw, 1.7rem);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.markdown-body .craft-strip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.markdown-body .craft-card {
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-top: 3px solid var(--ember);
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+.markdown-body .craft-card-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ember);
+  margin-bottom: 0.25rem;
+}
+.markdown-body .craft-card .craft-card-title {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-heading, var(--font-sans));
+  font-size: 1.18rem;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  color: var(--text);
+  border: 0;
+  padding: 0;
+}
+.markdown-body .craft-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.48;
+  color: var(--muted-bright);
+}
+.markdown-body .craft-card strong {
+  color: var(--text);
+}
+@media (max-width: 680px) {
+  .markdown-body .craft-strip-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .markdown-body .hero-x .hero-x-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .markdown-body .hero-x a.hero-x-btn {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 0.92rem;
+  }
+}
+
+/* Balanced 6-tile stats row (3x2 on desktop, 2x3 on phone) */
+.markdown-body .stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+@media (max-width: 600px) {
+  .markdown-body .stats-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Page-end showcase CTA band (every page except 404, hidden in print) */
+.page-cta {
+  margin: 2rem 0 0.5rem;
+  padding: 1.15rem 1.35rem;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-left: 4px solid var(--ember);
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+}
+.page-cta-copy {
+  min-width: 200px;
+}
+.page-cta-kicker {
+  margin: 0 0 0.15rem !important;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ember);
+}
+.page-cta-title {
+  margin: 0 !important;
+  font-family: var(--font-heading, var(--font-sans));
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.2;
+}
+.page-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+a.page-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--steel-edge);
+}
+a.page-cta-btn-primary {
+  background: var(--ember);
+  border-color: var(--ember);
+  color: #14171b !important;
+}
+[data-theme="light"] a.page-cta-btn-primary {
+  color: #fff !important;
+}
+a.page-cta-btn:hover,
+a.page-cta-btn:focus {
+  border-color: var(--ember);
+  color: var(--ember-hot);
+}
+a.page-cta-btn-primary:hover,
+a.page-cta-btn-primary:focus {
+  background: var(--ember-hot);
+  border-color: var(--ember-hot);
+  color: #14171b !important;
+}
+[data-theme="light"] a.page-cta-btn-primary:hover,
+[data-theme="light"] a.page-cta-btn-primary:focus {
+  color: #fff !important;
+}
+.page-cta-quiet {
+  width: 100%;
+  margin: 0 !important;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--steel-hairline);
+  font-size: 0.84rem;
+  color: var(--muted-bright);
+}
+.page-cta-quiet a {
+  color: var(--muted-bright);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.page-cta-quiet a:hover,
+.page-cta-quiet a:focus {
+  color: var(--ember-hot);
+}
+
+/* Polished industrial footer */
+.site-footer {
+  max-width: 1012px;
+  margin: -1rem auto 2.25rem;
+  padding: 0 16px;
+  border-top: 0;
+}
+.site-footer-inner {
+  padding: 16px 20px;
+  background: var(--steel-plate);
+  border: 1px solid var(--steel-edge);
+  border-top: 3px solid var(--ember);
+  border-radius: 10px;
+  text-align: center;
+}
+.site-footer-brand {
+  margin: 0 0 4px;
+  font-weight: 700;
+  color: var(--text);
+}
+.site-footer-brand a,
+.site-footer-links a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.site-footer-meta {
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+  color: var(--muted-bright);
+}
+.site-footer-links {
+  margin: 0;
+  font-size: 0.86rem;
+}
+
+/* Subtle, tasteful motion — strictly off under prefers-reduced-motion */
+@media (prefers-reduced-motion: no-preference) {
+  .markdown-body .craft-card,
+  .markdown-body .equip-card,
+  .markdown-body .stat-tile,
+  a.page-cta-btn {
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .markdown-body .craft-card:hover,
+  .markdown-body .equip-card:hover,
+  .markdown-body .stat-tile:hover {
+    transform: translateY(-2px);
+    border-color: var(--ember);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+  }
+  a.page-cta-btn:hover {
+    transform: translateY(-1px);
+  }
+}
+
+@media print {
+  .page-cta,
+  .site-footer {
+    display: none !important;
+  }
+}
+
+.markdown-body .hero-x .hero-x-quip {
+  margin: 0.45rem 0 0;
+  font-size: 0.88rem;
+  font-style: italic;
+  color: var(--muted-bright);
+}
+.markdown-body .craft-strip .craft-strip-sub {
+  margin: -0.35rem 0 0.8rem;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--muted-bright);
+}
+.site-footer-quip {
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+  font-style: italic;
+  color: var(--muted-bright);
+}
+
+@media screen and (min-width: 1024px) {
+  .markdown-body .hero-split .hero-x .hero-x-eyebrow { grid-row: 1; }
+  .markdown-body .hero-split .hero-x .hero-x-name { grid-row: 2; }
+  .markdown-body .hero-split .hero-x .hero-x-role { grid-row: 3; }
+  .markdown-body .hero-split .hero-x .hero-x-quip { grid-row: 4; margin-top: 0.35rem; }
+  .markdown-body .hero-split .hero-x .hero-x-chips { grid-row: 5; margin-top: 0.7rem; }
+  .markdown-body .hero-split .hero-clip-wrap {
+    grid-column: 2;
+    grid-row: 1 / 6;
+    align-self: center;
+  }
+  .markdown-body .hero-split .hero-clip {
+    max-width: 185px;
+    max-height: 315px;
+  }
+  .markdown-body .hero-split .hero-x .hero-x-buttons {
+    grid-column: 1 / -1;
+    grid-row: 6;
+    margin-top: 14px;
+  }
+  .markdown-body .hero-split .hero-x .hero-x-quiet-links {
+    grid-column: 1 / -1;
+    grid-row: 7;
+    margin-top: 8px;
+  }
+}
