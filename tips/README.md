@@ -1,7 +1,12 @@
 ---
-title: "Laser Cutting Quick Reference"
-description: "A short reference for sheet-metal gauges and everyday CNC laser programming and nesting habits, from a CNC Laser Programmer & Operator."
+title: "Laser Cutting Quick Reference — Gauges & Nesting Habits"
+description: "Practical reference covering nominal sheet-metal gauge conversions and everyday CNC laser programming and nesting habits from the shop floor."
 permalink: /tips/
+image:
+  path: /assets/share/projects.jpg
+  width: 1269
+  height: 666
+  alt: "Formed channels with laser-cut holes, slots, and notches, 14 ga HRPO"
 ---
 
 <a id="top"></a>
